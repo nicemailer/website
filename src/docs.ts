@@ -1,5 +1,5 @@
-import { getCollection, type CollectionEntry } from 'astro:content';
-import type { Lang } from './i18n';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { href, type Lang } from './i18n';
 
 /**
  * The pages of the user guide of a language, in reading order.
@@ -24,4 +24,78 @@ export async function docPaths(lang: Lang) {
     { params: { slug: undefined }, props: { id: null } },
     ...list.map((e) => ({ params: { slug: slugOf(e) }, props: { id: e.id } })),
   ];
+}
+
+export interface SearchRecord {
+  url: string;
+  title: string;
+  section: string;
+  text: string;
+}
+
+function cleanMarkdown(raw: string): string {
+  return raw
+    .replace(/^import\s+.*$/gm, '')
+    .replace(/<[A-Z][^>]*\/>/g, '')
+    .replace(/```[\s\S]*?```/g, (block) => block.replace(/```[^\n]*\n?/, '').replace(/```$/, ''))
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/[`*_~>#|]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Compact static search index for a language's documentation: one record per
+ * page intro and one per H2/H3 section, using Astro's exact heading slugs.
+ */
+export async function searchIndexOf(lang: Lang): Promise<SearchRecord[]> {
+  const list = await docsOf(lang);
+  const records: SearchRecord[] = [];
+
+  for (const entry of list) {
+    const baseUrl = href(lang, `/docs/${slugOf(entry)}/`);
+    const { headings } = await render(entry);
+    const body = entry.body ?? '';
+    const lines = body.split('\n');
+
+    let headingIndex = 0;
+    let currentSection = '';
+    let currentAnchor = '';
+    let buffer: string[] = [];
+
+    const flush = () => {
+      const text = cleanMarkdown(buffer.join('\n'));
+      if (!text && !currentSection) return;
+      records.push({
+        url: currentAnchor ? `${baseUrl}#${currentAnchor}` : baseUrl,
+        title: entry.data.title,
+        section: currentSection,
+        text: currentSection ? text : `${entry.data.description} ${text}`.trim(),
+      });
+    };
+
+    for (const line of lines) {
+      const match = line.match(/^(#{2,3})\s+(.+)$/);
+      if (match) {
+        flush();
+        buffer = [];
+        const depth = match[1].length;
+        const matchedHeading = headings.slice(headingIndex).find((h) => h.depth === depth);
+        if (matchedHeading) {
+          headingIndex = headings.indexOf(matchedHeading) + 1;
+          currentSection = matchedHeading.text;
+          currentAnchor = matchedHeading.slug;
+        } else {
+          currentSection = cleanMarkdown(match[2]);
+          currentAnchor = '';
+        }
+      } else {
+        buffer.push(line);
+      }
+    }
+    flush();
+  }
+
+  return records;
 }

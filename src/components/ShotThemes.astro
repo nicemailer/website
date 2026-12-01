@@ -2,7 +2,7 @@
 // The switch of the theme of the screenshots: four segments, one per theme
 // of the app. A click shows every screenshot of the page in that theme,
 // and the browser remembers it for the next pages (src/shots.ts).
-import { t, type Lang } from '../i18n';
+import { t, href, type Lang } from '../i18n';
 import { SHOT_THEMES, SHOT_THEME_NAMES, DEFAULT_SHOT_THEME } from '../shots';
 
 interface Props {
@@ -12,20 +12,23 @@ const { lang } = Astro.props;
 const s = t(lang).shot;
 ---
 
-<div class="shot-themes" role="radiogroup" aria-label={s.themes}>
-  {
-    SHOT_THEMES.map((theme) => (
-      <button
-        type="button"
-        role="radio"
-        data-shot-theme={theme}
-        aria-checked={theme === DEFAULT_SHOT_THEME ? 'true' : 'false'}
-        tabindex={theme === DEFAULT_SHOT_THEME ? 0 : -1}
-      >
-        {SHOT_THEME_NAMES[theme]}
-      </button>
-    ))
-  }
+<div class="shot-themes-wrap">
+  <a class="shot-themes-label" href={href(lang, '/docs/themes/')}>{s.themeLabel}</a>
+  <div class="shot-themes" role="radiogroup" aria-label={s.themes}>
+    {
+      SHOT_THEMES.map((theme) => (
+        <button
+          type="button"
+          role="radio"
+          data-shot-theme={theme}
+          aria-checked={theme === DEFAULT_SHOT_THEME ? 'true' : 'false'}
+          tabindex={theme === DEFAULT_SHOT_THEME ? 0 : -1}
+        >
+          {SHOT_THEME_NAMES[theme]}
+        </button>
+      ))
+    }
+  </div>
 </div>
 
 <script>
@@ -79,6 +82,22 @@ const s = t(lang).shot;
 </script>
 
 <style>
+  .shot-themes-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.7rem;
+  }
+  .shot-themes-label {
+    font-size: 0.9rem;
+    color: var(--ink-2);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .shot-themes-label:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
   .shot-themes {
     display: inline-flex;
     flex: none;

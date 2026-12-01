@@ -9,13 +9,13 @@ description: Tout ce qui rend NiceMailer rapide, reposant et sécurisant.
 
 Ouvrir un dossier prend quelques millisecondes, même pendant le téléchargement du nouveau mail. Filtrer 400 000 mails pour ne garder que ceux écrits par de vraies personnes prend 2 ms. NiceMailer a été construit et testé sur des boîtes de centaines de milliers de mails, dès la première ligne de code.
 
-### Tout peut se faire au clavier, si vous le souhaitez.
+### Tout peut se faire au clavier, si vous le souhaitez
 
 Vous n'utilisez jamais de raccourcis ? Aucun problème : tout fonctionne à la souris.
 
 Mais si vous aimez les raccourcis clavier, vous êtes au bon endroit. Des touches inspirées de Vim pour lire, répondre, ranger, étiqueter et chercher sans lever les mains du clavier : <kbd>j</kbd> et <kbd>k</kbd> pour avancer, <kbd>d</kbd> pour archiver, <kbd>r</kbd> pour répondre, <kbd>/</kbd> pour chercher, <kbd>z</kbd> pour annuler. <kbd>?</kbd> affiche toutes les touches, à tout moment.
 
-### Ne cherchez plus : Trouvez enfin !
+### Ne cherchez plus : trouvez enfin !
 
 Filtrez instantanément tous vos mails, sur tous vos comptes. Combinez tous les critères : texte intégral, date, expéditeur, destinataire, échanges avec une personne, non lus, drapeau, pièces jointes, avec votre réponse, qui a écrit le dernier, expéditeur personne ou robot, tag, groupe de contacts. Chaque filtre peut être inversé (« pas de @boutique.fr »), les dates se tapent comme on y pense (« après 1/10/2026 », « il y a plus de 6 mois »), et tout reste instantané.
 
@@ -37,7 +37,7 @@ Chaque mail a un lien permanent, du type `[Objet du mail](nicemailer://m/3f9a0c2
 
 ### Les inconnus patientent en quarantaine
 
-Le mail des personnes qui ne vous ont jamais écrit reste hors de votre Inbox, en Quarantaine. Là, une touche décide où va chaque expéditeur : votre Inbox, Paperwork, Newsletter, ou banni pour de bon. Tout se passe sur votre Mac et fonctionne avec votre compte IMAP actuel, afin de retourner cela sur votre téléphone.
+Le mail des personnes qui ne vous ont jamais écrit reste hors de votre Inbox, en Quarantaine. Là, une touche décide où va chaque expéditeur : votre Inbox, Paperwork, Newsletter, ou banni pour de bon. Tout se passe sur votre Mac et fonctionne avec votre compte IMAP actuel, afin de retrouver cela sur votre téléphone.
 
 Paperwork contient la paperasse (factures, etc.) qu'on ne lit pas mais qu'on doit garder. Newsletter contient les lettres d'information qu'on sera content de lire quand on aura le temps.  
 
@@ -51,9 +51,9 @@ Chaque mail de votre Inbox n'a besoin d'être vu, lu et traité qu'une seule foi
 
 - **Archive** : plus rien à faire ;
 - **Todo** : une action est nécessaire ;
-- **Waiting** : les mails dont il faudra contrôler la suite sous peu. Un mail reçu de quelqu’un annonçant "revenir vers vous très vite" ; le mail que vous avez envoyé à un prospect et dont vous attendez la réponse. La conversation revient d'elle-même dans votre Inbox quand la réponse arrive.
+- **Waiting** : les mails dont il faudra contrôler la suite sous peu. Un mail reçu de quelqu’un annonçant « revenir vers vous très vite » ; le mail que vous avez envoyé à un prospect et dont vous attendez la réponse. La conversation revient d'elle-même dans votre Inbox quand la réponse arrive.
 
-Inbox, Todo et Waiting sont réunis dans "Work" pour avoir une vision globale. Une petite flèche dans la liste (« → Alice ») montre d'un coup d'œil qui attend qui. 
+Inbox, Todo et Waiting sont réunis dans « Work » pour avoir une vision globale. Une petite flèche dans la liste (« → Alice ») montre d'un coup d'œil qui attend qui.
 
 ### Aller vite, sans crainte
 

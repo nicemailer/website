@@ -18,7 +18,8 @@ export const GET: APIRoute = async ({ site }) => {
     const fr = url(href('fr', path));
     const alternates =
       `    <xhtml:link rel="alternate" hreflang="en" href="${en}"/>\n` +
-      `    <xhtml:link rel="alternate" hreflang="fr" href="${fr}"/>\n`;
+      `    <xhtml:link rel="alternate" hreflang="fr" href="${fr}"/>\n` +
+      `    <xhtml:link rel="alternate" hreflang="x-default" href="${en}"/>\n`;
     return [en, fr].map((loc) => `  <url>\n    <loc>${loc}</loc>\n${alternates}  </url>`).join('\n');
   });
 

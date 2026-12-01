@@ -1,10 +1,16 @@
 /* Fonts are served by the site itself (@fontsource packages, OFL): no
-   request goes to a font service, which would see every visitor. */
-@import '@fontsource/space-grotesk/500.css';
-@import '@fontsource/space-grotesk/700.css';
-@import '@fontsource/source-sans-3/400.css';
-@import '@fontsource/source-sans-3/400-italic.css';
-@import '@fontsource/source-sans-3/600.css';
+   request goes to a font service, which would see every visitor. Only the
+   latin and latin-ext subsets (for French œ, «, ») are loaded. */
+@import '@fontsource/space-grotesk/latin-500.css';
+@import '@fontsource/space-grotesk/latin-ext-500.css';
+@import '@fontsource/space-grotesk/latin-700.css';
+@import '@fontsource/space-grotesk/latin-ext-700.css';
+@import '@fontsource/source-sans-3/latin-400.css';
+@import '@fontsource/source-sans-3/latin-ext-400.css';
+@import '@fontsource/source-sans-3/latin-400-italic.css';
+@import '@fontsource/source-sans-3/latin-ext-400-italic.css';
+@import '@fontsource/source-sans-3/latin-600.css';
+@import '@fontsource/source-sans-3/latin-ext-600.css';
 
 /* The colours of the app icon (design/icon in the app repository):
    leaf #8AA581, forest #2E4630, paper #F7F3E8. The page backgrounds lean
@@ -122,7 +128,7 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 2px solid var(--leaf);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -296,6 +302,64 @@ pre code {
 .prose img {
   border-radius: 10px;
   border: 1px solid var(--shot-border);
+}
+.prose :is(h2, h3)[id] {
+  scroll-margin-top: 1.5rem;
+}
+.heading-anchor {
+  margin-left: 0.4em;
+  color: var(--ink-2);
+  text-decoration: none;
+  font-weight: 500;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.prose :is(h2, h3):hover .heading-anchor,
+.prose :is(h2, h3):focus-within .heading-anchor,
+.heading-anchor:focus-visible {
+  opacity: 0.8;
+}
+.heading-anchor:hover {
+  color: var(--ink);
+  opacity: 1;
+}
+.code-wrap {
+  position: relative;
+}
+.code-wrap pre {
+  padding-right: 3rem;
+}
+.copy-code {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.copy-code:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.copy-code .icon-check {
+  display: none;
+}
+.copy-code[data-copied='true'] {
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.copy-code[data-copied='true'] .icon-copy {
+  display: none;
+}
+.copy-code[data-copied='true'] .icon-check {
+  display: block;
 }
 
 @media (prefers-reduced-motion: no-preference) {

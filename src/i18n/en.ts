@@ -8,6 +8,7 @@ export default {
     ogAlt: 'NiceMailer, a free and open-source email client for the Mac: its tagline beside the Inbox.',
   },
   nav: {
+    main: 'Main navigation',
     features: 'Features',
     docs: 'Docs',
     changelog: 'Changelog',
@@ -16,12 +17,18 @@ export default {
     download: 'Download',
     otherLanguage: 'Français',
     skip: 'Skip to content',
+    themeToggle: 'Switch between light and dark appearance',
+    themeLight: 'Light mode',
+    themeDark: 'Dark mode',
   },
   download: {
     button: 'Download for Mac',
     version: (v: string) => `Version ${v}`,
     requirements: 'macOS 14 or later, Apple Silicon',
     license: 'Free and open source, AGPLv3',
+    homebrew: 'Or with Homebrew',
+    copy: 'Copy',
+    copied: 'Copied',
   },
   hero: {
     title: 'Fast to use. Calm to live with. Yours to keep.',
@@ -118,7 +125,7 @@ export default {
         },
         {
           title: 'AI that asks first',
-          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it.',
+          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server (read and drafts only).',
         },
       ],
     },
@@ -207,12 +214,19 @@ export default {
   },
   docs: {
     title: 'Documentation',
-    onThisPage: 'Guide',
+    onThisPage: 'On this page',
+    pagination: 'Guide pagination',
     edit: 'Something unclear or wrong? Open an issue.',
     prev: 'Previous',
     next: 'Next',
     contents: 'Pages of the guide',
     lead: 'How to install NiceMailer, connect your email accounts, and use it every day.',
+    searchPlaceholder: 'Search the guide…',
+    searchLabel: 'Search the documentation',
+    searchEmpty: 'No matching sections.',
+    copy: 'Copy',
+    copied: 'Copied',
+    anchorLabel: 'Link to section',
   },
   changelog: {
     title: 'Changelog',
@@ -224,7 +238,15 @@ export default {
   shot: {
     pending: 'Screenshot coming soon',
     zoom: 'Show this screenshot larger',
-    close: 'Close (Escape)',
+    close: 'Close',
+    closeLabel: 'Close full-screen screenshot',
     themes: 'Theme of the screenshots',
+    themeLabel: 'App theme',
+  },
+  notFound: {
+    title: 'Page not found',
+    lead: 'This page does not exist, or has moved.',
+    home: 'Back to home',
+    docs: 'Browse the guide',
   },
 };

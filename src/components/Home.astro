@@ -8,12 +8,14 @@ import Download from './Download.astro';
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { t, href, REPO, type Lang } from '../i18n';
+import { latestRelease } from '../release';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const s = t(lang);
+const release = await latestRelease();
 
 const LINKEDIN = 'https://www.linkedin.com/in/achille/';
 const X = 'https://x.com/achilleberes';
@@ -23,9 +25,52 @@ const X = 'https://x.com/achilleberes';
 // time, so a missing file gives an empty object, not a build error.
 const portraits = import.meta.glob<{ default: ImageMetadata }>('../assets/author.{jpg,png}', { eager: true });
 const photo = Object.values(portraits)[0]?.default;
+
+const pageUrl = new URL(href(lang, '/'), Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'SoftwareApplication',
+      name: 'NiceMailer',
+      url: pageUrl,
+      description: s.meta.description,
+      applicationCategory: 'CommunicationApplication',
+      operatingSystem: 'macOS 14 or later (Apple Silicon)',
+      ...(release.version ? { softwareVersion: release.version } : {}),
+      downloadUrl: release.url,
+      license: 'https://www.gnu.org/licenses/agpl-3.0.html',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      author: {
+        '@type': 'Person',
+        name: s.author.name,
+        sameAs: [LINKEDIN, X],
+      },
+      codeRepository: REPO,
+      inLanguage: lang,
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: s.faq.items.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+  ],
+};
 ---
 
 <Base lang={lang} title={s.meta.title} description={s.meta.description}>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="hero wrap">
     <h1>{s.hero.title}</h1>
     <p class="lead">{s.hero.lead}</p>
@@ -90,9 +135,9 @@ const photo = Object.values(portraits)[0]?.default;
     </div>
   </section>
 
-  <section class="wrap duo">
+  <section class="wrap duo" aria-labelledby="opensource-title">
     <div>
-      <h2>{s.openSource.title}</h2>
+      <h2 id="opensource-title">{s.openSource.title}</h2>
       <p>{s.openSource.text}</p>
       <p><a href={REPO}>{s.openSource.link}</a></p>
     </div>
@@ -103,7 +148,7 @@ const photo = Object.values(portraits)[0]?.default;
         {photo && <Image src={photo} alt="" width={96} height={96} class="portrait" />}
         <p>
           <strong>{s.author.name}</strong>, {s.author.role}<br />
-          <a href={LINKEDIN}>LinkedIn</a> · <a href={X}>X</a>
+          <a href={LINKEDIN} rel="me">LinkedIn</a> · <a href={X} rel="me">X</a>
         </p>
       </div>
     </div>
@@ -125,8 +170,8 @@ const photo = Object.values(portraits)[0]?.default;
     </div>
   </section>
 
-  <section class="wrap final">
-    <h2>{s.final.title}</h2>
+  <section class="wrap final" aria-labelledby="final-title">
+    <h2 id="final-title">{s.final.title}</h2>
     <Download lang={lang} />
   </section>
 </Base>

@@ -16,15 +16,24 @@ interface Props {
   lang: Lang;
   title: string;
   description: string;
+  noindex?: boolean;
 }
 
-const { lang, title, description } = Astro.props;
+const { lang, title, description, noindex = false } = Astro.props;
 const s = t(lang);
 const release = await latestRelease();
 const path = Astro.url.pathname;
 const other = switchLang(lang, path);
 const otherLang: Lang = lang === 'en' ? 'fr' : 'en';
 const canonical = new URL(path, Astro.site);
+const enUrl = new URL(lang === 'en' ? path : other, Astro.site);
+const headerDownloadTitle = [
+  s.download.button,
+  release.version ? s.download.version(release.version) : null,
+  s.download.requirements,
+]
+  .filter(Boolean)
+  .join(' — ');
 const nav = [
   { label: s.nav.features, to: href(lang, '/features/') },
   { label: s.nav.docs, to: href(lang, '/docs/') },
@@ -41,10 +50,19 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang={lang} href={canonical} />
-    <link rel="alternate" hreflang={otherLang} href={new URL(other, Astro.site)} />
+    {noindex ? (
+      <meta name="robots" content="noindex" />
+    ) : (
+      <>
+        <link rel="canonical" href={canonical} />
+        <link rel="alternate" hreflang={lang} href={canonical} />
+        <link rel="alternate" hreflang={otherLang} href={new URL(other, Astro.site)} />
+        <link rel="alternate" hreflang="x-default" href={enUrl} />
+      </>
+    )}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f2f5ef" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#111813" media="(prefers-color-scheme: dark)" />
@@ -62,11 +80,14 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@achilleberes" />
     <link rel="alternate" type="application/rss+xml" title="NiceMailer releases" href="/changelog.xml" />
-    <!-- The theme of the screenshots chosen on an earlier page
-         (ShotThemes.astro), set before the page is drawn so that the
-         default theme does not flash first. -->
+    <slot name="head" />
+    <!-- The colour appearance and the screenshot theme chosen on an earlier
+         page, set before the page is drawn so nothing flashes first. -->
     <script is:inline>
       try {
+        var colorTheme = localStorage.getItem('theme');
+        if (colorTheme === 'light' || colorTheme === 'dark')
+          document.documentElement.dataset.theme = colorTheme;
         var shotTheme = localStorage.getItem('shotTheme');
         if (shotTheme === 'clean' || shotTheme === 'regular' || shotTheme === 'geek' || shotTheme === 'minimal')
           document.documentElement.dataset.shotTheme = shotTheme;
@@ -94,14 +115,20 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
       )
     }
   </head>
-  <body>
+  <body
+    data-copy={s.docs.copy}
+    data-copied={s.docs.copied}
+    data-anchor-label={s.docs.anchorLabel}
+    data-theme-light={s.nav.themeLight}
+    data-theme-dark={s.nav.themeDark}
+  >
     <a class="skip" href="#content">{s.nav.skip}</a>
     <header class="site-header wrap">
       <a class="brand" href={href(lang, '/')}>
         <img src="/icon.svg" alt="" width="34" height="34" />
         <span>NiceMailer</span>
       </a>
-      <nav aria-label="Main">
+      <nav aria-label={s.nav.main}>
         <ul>
           {
             nav.map((item) => (
@@ -120,11 +147,24 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
             </a>
           </li>
           <li>
-            <a href={other} hreflang={otherLang} lang={otherLang} data-choose-lang={otherLang}>{s.nav.otherLanguage}</a>
+            <button type="button" class="nav-theme" aria-label={s.nav.themeToggle} title={s.nav.themeToggle}>
+              <svg class="icon-sun" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="3.6" />
+                <path d="M10 2.5v1.8M10 15.7v1.8M2.5 10h1.8M15.7 10h1.8M4.7 4.7l1.3 1.3M14 14l1.3 1.3M15.3 4.7 14 6M6 14l-1.3 1.3" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16.5 12.2A6.8 6.8 0 0 1 7.8 3.5a6.8 6.8 0 1 0 8.7 8.7Z" />
+              </svg>
+            </button>
           </li>
+          {!noindex && (
+            <li>
+              <a href={other} hreflang={otherLang} lang={otherLang} data-choose-lang={otherLang}>{s.nav.otherLanguage}</a>
+            </li>
+          )}
         </ul>
       </nav>
-      <a class="header-download" href={release.url}>{s.nav.download}</a>
+      <a class="header-download" href={release.url} title={headerDownloadTitle} aria-label={headerDownloadTitle}>{s.nav.download}</a>
     </header>
     <main id="content">
       <slot />
@@ -148,14 +188,110 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
       </div>
     </footer>
     <script is:inline>
-      // Remember the language chosen with the language link.
-      document.querySelectorAll('[data-choose-lang]').forEach(function (link) {
-        link.addEventListener('click', function () {
-          try {
-            localStorage.setItem('lang', link.getAttribute('data-choose-lang'));
-          } catch (e) {}
+      (function () {
+        // Remember the language chosen with the language link.
+        document.querySelectorAll('[data-choose-lang]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            try {
+              localStorage.setItem('lang', link.getAttribute('data-choose-lang'));
+            } catch (e) {}
+          });
         });
-      });
+
+        // Light / dark appearance toggle, kept in sync with screenshot <source> media.
+        var root = document.documentElement;
+        var darkQuery = matchMedia('(prefers-color-scheme: dark)');
+        var toggle = document.querySelector('.nav-theme');
+
+        function effectiveMode() {
+          var t = root.dataset.theme;
+          if (t === 'dark' || t === 'light') return t;
+          return darkQuery.matches ? 'dark' : 'light';
+        }
+
+        function syncAppearance() {
+          var manual = root.dataset.theme;
+          var media = manual === 'dark' ? 'all' : manual === 'light' ? 'not all' : '(prefers-color-scheme: dark)';
+          document.querySelectorAll('source[data-shot-mode="dark"]').forEach(function (src) {
+            src.media = media;
+          });
+          if (toggle) {
+            var isDark = effectiveMode() === 'dark';
+            var label = isDark ? document.body.dataset.themeLight : document.body.dataset.themeDark;
+            toggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+            if (label) {
+              toggle.setAttribute('aria-label', label);
+              toggle.setAttribute('title', label);
+            }
+          }
+        }
+
+        syncAppearance();
+        darkQuery.addEventListener('change', syncAppearance);
+
+        if (toggle) {
+          toggle.addEventListener('click', function () {
+            var next = effectiveMode() === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = next;
+            try {
+              localStorage.setItem('theme', next);
+            } catch (e) {}
+            syncAppearance();
+          });
+        }
+
+        // Progressive enhancements for Markdown pages: clickable section anchors
+        // and copy buttons on code blocks.
+        var anchorLabel = document.body.dataset.anchorLabel || 'Link to section';
+        document.querySelectorAll('.prose h2[id], .prose h3[id]').forEach(function (heading) {
+          var a = document.createElement('a');
+          a.className = 'heading-anchor';
+          a.href = '#' + heading.id;
+          a.textContent = '#';
+          a.setAttribute('aria-label', anchorLabel + ': ' + heading.textContent.trim());
+          heading.appendChild(a);
+        });
+
+        var copyText = document.body.dataset.copy || 'Copy';
+        var copiedText = document.body.dataset.copied || 'Copied';
+        var copySvg =
+          '<svg class="icon-copy" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          '<rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>' +
+          '<path d="M10.5 5.5V3.75A1.25 1.25 0 0 0 9.25 2.5h-5.5A1.25 1.25 0 0 0 2.5 3.75v5.5A1.25 1.25 0 0 0 3.75 10.5H5.5"></path>' +
+          '</svg>' +
+          '<svg class="icon-check" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          '<path d="M3.5 8.5 6.5 11.5 12.5 4.5"></path>' +
+          '</svg>';
+        if (navigator.clipboard) {
+          document.querySelectorAll('.prose pre').forEach(function (pre) {
+            var wrap = document.createElement('div');
+            wrap.className = 'code-wrap';
+            pre.parentNode.insertBefore(wrap, pre);
+            wrap.appendChild(pre);
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'copy-code';
+            btn.title = copyText;
+            btn.setAttribute('aria-label', copyText);
+            btn.innerHTML = copySvg;
+            var timer;
+            btn.addEventListener('click', function () {
+              navigator.clipboard.writeText(pre.textContent.replace(/\n$/, '')).then(function () {
+                btn.title = copiedText;
+                btn.setAttribute('aria-label', copiedText);
+                btn.dataset.copied = 'true';
+                clearTimeout(timer);
+                timer = setTimeout(function () {
+                  btn.title = copyText;
+                  btn.setAttribute('aria-label', copyText);
+                  delete btn.dataset.copied;
+                }, 1600);
+              }).catch(function () {});
+            });
+            wrap.appendChild(btn);
+          });
+        }
+      })();
     </script>
   </body>
 </html>
@@ -201,10 +337,38 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
   nav a[aria-current='page'] {
     color: var(--ink);
   }
-  .nav-github {
+  .nav-github,
+  .nav-theme {
     display: flex;
+    align-items: center;
     padding: 0.25rem;
     margin: -0.25rem;
+  }
+  .nav-theme {
+    border: 0;
+    background: none;
+    color: var(--ink-2);
+    cursor: pointer;
+  }
+  .nav-theme:hover {
+    color: var(--ink);
+  }
+  .nav-theme .icon-sun {
+    display: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .nav-theme .icon-sun {
+      display: block;
+    }
+    :global(:root:not([data-theme='light'])) .nav-theme .icon-moon {
+      display: none;
+    }
+  }
+  :global(:root[data-theme='dark']) .nav-theme .icon-sun {
+    display: block;
+  }
+  :global(:root[data-theme='dark']) .nav-theme .icon-moon {
+    display: none;
   }
   nav a[aria-current='page'] {
     text-decoration: underline;

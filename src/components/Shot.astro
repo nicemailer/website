@@ -46,8 +46,6 @@ const find = (theme: string, mode: string) =>
 // The page is at most about 1,150 CSS pixels wide; the widths cover phones
 // up to large Retina screens.
 const sizes = '(min-width: 74rem) 70rem, 94vw';
-// The large view fills the screen, so the browser picks a bigger file.
-const bigSizes = '96vw';
 const s = t(lang).shot;
 const options = { format: 'webp' as const, quality: 82, widths: [640, 1024, 1440, 1920, 2560] };
 
@@ -73,40 +71,35 @@ const width = probe ? Math.round(probe.width / 2) : 1280;
 const height = probe ? Math.round(probe.height / 2) : 800;
 ---
 
-<figure class:list={['shot', { 'with-switch': themeSwitch }]}>
+<figure class:list={['shot', { 'with-switch': themeSwitch }]} data-close={s.close} data-close-label={s.closeLabel}>
   {
     variants.length ? (
-      <>
-        <button type="button" class="zoom" aria-label={`${s.zoom}: ${alt}`} aria-haspopup="dialog">
-          {variants.map((v) => (
-            <picture class:list={{ variant: !theme }} data-shot={v.theme}>
-              {v.light && v.dark && <source type="image/webp" media="(prefers-color-scheme: dark)" srcset={v.dark.srcSet.attribute} sizes={sizes} />}
-              <img
-                src={v.main.src}
-                srcset={v.main.srcSet.attribute}
+      <button type="button" class="zoom" aria-label={`${s.zoom}: ${alt}`} aria-haspopup="dialog" data-alt={alt}>
+        {variants.map((v) => (
+          <picture class:list={{ variant: !theme }} data-shot={v.theme}>
+            {v.light && v.dark && (
+              <source
+                type="image/webp"
+                data-shot-mode="dark"
+                media="(prefers-color-scheme: dark)"
+                srcset={v.dark.srcSet.attribute}
                 sizes={sizes}
-                alt={alt}
-                width={width}
-                height={height}
-                loading={eager && (theme || v.theme === DEFAULT_SHOT_THEME) ? 'eager' : 'lazy'}
-                fetchpriority={eager && (theme || v.theme === DEFAULT_SHOT_THEME) ? 'high' : undefined}
-                decoding="async"
               />
-            </picture>
-          ))}
-        </button>
-        {/* The large view. A closed dialog is not displayed, so its lazy
-            images are only downloaded when the visitor opens it. */}
-        <dialog class="viewer" aria-label={alt}>
-          {variants.map((v) => (
-            <picture class:list={{ variant: !theme }} data-shot={v.theme}>
-              {v.light && v.dark && <source type="image/webp" media="(prefers-color-scheme: dark)" srcset={v.dark.srcSet.attribute} sizes={bigSizes} />}
-              <img src={v.main.src} srcset={v.main.srcSet.attribute} sizes={bigSizes} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
-            </picture>
-          ))}
-          <span class="hint">{s.close}</span>
-        </dialog>
-      </>
+            )}
+            <img
+              src={v.main.src}
+              srcset={v.main.srcSet.attribute}
+              sizes={sizes}
+              alt={alt}
+              width={width}
+              height={height}
+              loading={eager && (theme || v.theme === DEFAULT_SHOT_THEME) ? 'eager' : 'lazy'}
+              fetchpriority={eager && (theme || v.theme === DEFAULT_SHOT_THEME) ? 'high' : undefined}
+              decoding="async"
+            />
+          </picture>
+        ))}
+      </button>
     ) : (
       <div class="pending" role="img" aria-label={alt}>
         <span>{s.pending}</span>
@@ -124,18 +117,70 @@ const height = probe ? Math.round(probe.height / 2) : 800;
 
 <script>
   // TypeScript note: Astro bundles this script once for the page, however
-  // many screenshots there are, so it wires every one of them.
-  //
-  // A click on a screenshot opens its large view in a modal <dialog>: the
-  // browser then closes it on Escape by itself, keeps the keyboard inside,
-  // and gives the focus back to the screenshot. A click anywhere in the
-  // large view closes it too.
+  // many screenshots there are, so one shared modal <dialog> serves every
+  // screenshot without duplicating <picture> tags in the HTML.
+  import { DEFAULT_SHOT_THEME } from '../shots';
+
+  let dialog: HTMLDialogElement | null = null;
+  let stage: HTMLDivElement | null = null;
+  let closeBtn: HTMLButtonElement | null = null;
+
+  function ensureDialog(): HTMLDialogElement {
+    if (dialog) return dialog;
+    dialog = document.createElement('dialog');
+    dialog.className = 'shot-viewer';
+    closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'shot-close';
+    closeBtn.addEventListener('click', (event) => {
+      event.stopPropagation();
+      dialog?.close();
+    });
+    stage = document.createElement('div');
+    stage.className = 'shot-stage';
+    dialog.append(closeBtn, stage);
+    dialog.addEventListener('click', () => dialog?.close());
+    document.body.appendChild(dialog);
+    return dialog;
+  }
+
   for (const figure of document.querySelectorAll<HTMLElement>('.shot')) {
     const button = figure.querySelector<HTMLButtonElement>('.zoom');
-    const viewer = figure.querySelector<HTMLDialogElement>('.viewer');
-    if (!button || !viewer) continue;
-    button.addEventListener('click', () => viewer.showModal());
-    viewer.addEventListener('click', () => viewer.close());
+    if (!button) continue;
+    button.addEventListener('click', () => {
+      const theme = document.documentElement.dataset.shotTheme || DEFAULT_SHOT_THEME;
+      const picture =
+        button.querySelector<HTMLPictureElement>('picture:not(.variant)') ??
+        button.querySelector<HTMLPictureElement>(`picture[data-shot="${theme}"]`) ??
+        button.querySelector<HTMLPictureElement>('picture');
+      if (!picture) return;
+
+      const viewer = ensureDialog();
+      viewer.setAttribute('aria-label', button.dataset.alt || '');
+      if (closeBtn) {
+        closeBtn.textContent = figure.dataset.close || 'Close';
+        closeBtn.setAttribute('aria-label', figure.dataset.closeLabel || closeBtn.textContent);
+      }
+
+      const clone = picture.cloneNode(true) as HTMLPictureElement;
+      clone.classList.remove('variant');
+      const manual = document.documentElement.dataset.theme;
+      const media = manual === 'dark' ? 'all' : manual === 'light' ? 'not all' : '(prefers-color-scheme: dark)';
+      for (const source of clone.querySelectorAll<HTMLSourceElement>('source')) {
+        source.sizes = '96vw';
+        if (source.dataset.shotMode === 'dark') source.media = media;
+      }
+      const img = clone.querySelector<HTMLImageElement>('img');
+      if (img) {
+        img.sizes = '96vw';
+        img.loading = 'eager';
+      }
+
+      if (stage) {
+        stage.replaceChildren(clone);
+      }
+      viewer.showModal();
+    });
   }
 </script>
 
@@ -220,46 +265,64 @@ const height = probe ? Math.round(probe.height / 2) : 800;
     outline: 3px solid var(--accent, currentColor);
     outline-offset: 4px;
   }
-  .viewer {
+  :global(.shot-viewer) {
     max-width: none;
     max-height: none;
     width: 100vw;
     height: 100vh;
     margin: 0;
-    padding: 2vh 2vw;
+    padding: 3.2rem 2vw 2vh;
     border: 0;
     background: transparent;
     cursor: zoom-out;
   }
-  .viewer[open] {
+  :global(.shot-viewer[open]) {
     display: grid;
     place-items: center;
   }
-  .viewer::backdrop {
+  :global(.shot-viewer::backdrop) {
     background: rgba(12, 20, 14, 0.88);
   }
-  .viewer img {
+  :global(.shot-viewer .shot-stage) {
+    display: grid;
+    place-items: center;
+  }
+  :global(.shot-viewer img) {
     display: block;
     width: auto;
     height: auto;
     max-width: 96vw;
-    max-height: 92vh;
+    max-height: 90vh;
     border-radius: 10px;
   }
-  .hint {
+  :global(.shot-close) {
     position: fixed;
-    top: 0.8rem;
+    top: 0.85rem;
     right: 1rem;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid rgba(242, 245, 239, 0.3);
+    border-radius: 999px;
+    background: rgba(17, 24, 19, 0.78);
     color: #f2f5ef;
-    font-family: var(--font-body);
+    font-family: var(--font-display);
+    font-weight: 500;
     font-size: 0.9rem;
-    opacity: 0.8;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  :global(.shot-close:hover) {
+    background: rgba(17, 24, 19, 0.95);
+    border-color: rgba(242, 245, 239, 0.65);
+  }
+  :global(.shot-close:focus-visible) {
+    outline: 2px solid #f2f5ef;
+    outline-offset: 2px;
   }
   @media (prefers-reduced-motion: no-preference) {
-    .viewer[open] img {
-      animation: grow 160ms ease-out;
+    :global(.shot-viewer[open] img) {
+      animation: shot-grow 160ms ease-out;
     }
-    @keyframes grow {
+    @keyframes shot-grow {
       from {
         transform: scale(0.96);
         opacity: 0.6;

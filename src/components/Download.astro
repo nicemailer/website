@@ -1,6 +1,6 @@
 ---
 // The download button, with what the visitor must know before clicking:
-// the version, the Macs it runs on, the license.
+// the version, the Macs it runs on, the license, and the Homebrew one-liner.
 import { t, type Lang } from '../i18n';
 import { latestRelease } from '../release';
 
@@ -10,24 +10,84 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang);
 const release = await latestRelease();
+const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
 ---
 
 <div class="download">
-  <a class="button" href={release.url}>
-    <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16.5h12"></path>
-    </svg>
-    {s.download.button}
-  </a>
-  <p class="meta">
-    {release.version && <span>{s.download.version(release.version)}</span>}
-    <span>{s.download.requirements}</span>
-    <span>{s.download.license}</span>
-  </p>
+  <div class="download-main">
+    <a class="button" href={release.url}>
+      <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16.5h12"></path>
+      </svg>
+      {s.download.button}
+    </a>
+    <p class="meta">
+      {release.version && <span>{s.download.version(release.version)}</span>}
+      <span>{s.download.requirements}</span>
+      <span>{s.download.license}</span>
+    </p>
+  </div>
+  <div class="brew">
+    <span class="brew-label">{s.download.homebrew}</span>
+    <span class="brew-box">
+      <code>{BREW_CMD}</code>
+      <button
+        type="button"
+        class="brew-copy"
+        data-cmd={BREW_CMD}
+        data-copy={s.download.copy}
+        data-copied={s.download.copied}
+        title={s.download.copy}
+        aria-label={`${s.download.copy}: ${BREW_CMD}`}
+      >
+        <svg class="icon-copy" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>
+          <path d="M10.5 5.5V3.75A1.25 1.25 0 0 0 9.25 2.5h-5.5A1.25 1.25 0 0 0 2.5 3.75v5.5A1.25 1.25 0 0 0 3.75 10.5H5.5"></path>
+        </svg>
+        <svg class="icon-check" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3.5 8.5 6.5 11.5 12.5 4.5"></path>
+        </svg>
+      </button>
+    </span>
+  </div>
 </div>
+
+<script>
+  if (navigator.clipboard) {
+    for (const btn of document.querySelectorAll<HTMLButtonElement>('.brew-copy')) {
+      let timer: number | undefined;
+      btn.addEventListener('click', () => {
+        const cmd = btn.dataset.cmd;
+        if (!cmd) return;
+        const copyLabel = btn.dataset.copy ?? 'Copy';
+        const copiedLabel = btn.dataset.copied ?? 'Copied';
+        navigator.clipboard
+          .writeText(cmd)
+          .then(() => {
+            btn.title = copiedLabel;
+            btn.setAttribute('aria-label', copiedLabel);
+            btn.dataset.copiedState = 'true';
+            window.clearTimeout(timer);
+            timer = window.setTimeout(() => {
+              btn.title = copyLabel;
+              btn.setAttribute('aria-label', `${copyLabel}: ${cmd}`);
+              delete btn.dataset.copiedState;
+            }, 1600);
+          })
+          .catch(() => {});
+      });
+    }
+  }
+</script>
 
 <style>
   .download {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .download-main {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -39,5 +99,62 @@ const release = await latestRelease();
     font-size: 0.95rem;
     line-height: 1.4;
     color: var(--ink-2);
+  }
+  .brew {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.75rem;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+    max-width: 100%;
+  }
+  .brew-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.35rem 0.25rem 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--bg-2);
+    max-width: 100%;
+  }
+  .brew-box code {
+    background: none;
+    padding: 0;
+    font-size: 0.84rem;
+    color: var(--ink);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .brew-copy {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.3rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--ink-2);
+    cursor: pointer;
+  }
+  .brew-copy:hover {
+    color: var(--ink);
+    border-color: var(--accent);
+  }
+  .brew-copy .icon-check {
+    display: none;
+  }
+  .brew-copy[data-copied-state='true'] {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-color: var(--accent);
+  }
+  .brew-copy[data-copied-state='true'] .icon-copy {
+    display: none;
+  }
+  .brew-copy[data-copied-state='true'] .icon-check {
+    display: block;
   }
 </style>

@@ -1,0 +1,94 @@
+---
+// Custom 404 page served by GitHub Pages (dist/404.html).
+// Shows English by default, and switches smoothly to French if the requested
+// URL was under /fr/ or the visitor's browser prefers French.
+import Base from '../layouts/Base.astro';
+import { t, href } from '../i18n';
+
+const en = t('en');
+const fr = t('fr');
+---
+
+<Base lang="en" title={`${en.notFound.title} – NiceMailer`} description={en.notFound.lead} noindex>
+  <section class="wrap missing">
+    <p class="code" aria-hidden="true">404</p>
+    <div data-lang="en">
+      <h1>{en.notFound.title}</h1>
+      <p class="lead">{en.notFound.lead}</p>
+      <p class="actions">
+        <a class="button" href={href('en', '/')}>{en.notFound.home}</a>
+        <a href={href('en', '/docs/')}>{en.notFound.docs}</a>
+      </p>
+    </div>
+    <div data-lang="fr" lang="fr" hidden>
+      <h1>{fr.notFound.title}</h1>
+      <p class="lead">{fr.notFound.lead}</p>
+      <p class="actions">
+        <a class="button" href={href('fr', '/')}>{fr.notFound.home}</a>
+        <a href={href('fr', '/docs/')}>{fr.notFound.docs}</a>
+      </p>
+    </div>
+  </section>
+</Base>
+
+<script is:inline>
+  (function () {
+    var pathIsFr = location.pathname.startsWith('/fr/') || location.pathname === '/fr';
+    var chosen = null;
+    try {
+      chosen = localStorage.getItem('lang');
+    } catch (e) {}
+    var prefs = navigator.languages || [navigator.language || ''];
+    var browserFr = false;
+    for (var i = 0; i < prefs.length; i++) {
+      var code = String(prefs[i]).toLowerCase().slice(0, 2);
+      if (code === 'fr') { browserFr = true; break; }
+      if (code === 'en') break;
+    }
+    if (pathIsFr || (chosen !== 'en' && (chosen === 'fr' || browserFr))) {
+      var enEl = document.querySelector('.missing [data-lang="en"]');
+      var frEl = document.querySelector('.missing [data-lang="fr"]');
+      if (enEl && frEl) {
+        enEl.hidden = true;
+        frEl.hidden = false;
+        document.documentElement.lang = 'fr';
+        document.title = frEl.querySelector('h1').textContent + ' – NiceMailer';
+      }
+    }
+  })();
+</script>
+
+<style>
+  .missing {
+    padding-top: clamp(3rem, 8vw, 6rem);
+    max-width: var(--measure);
+  }
+  .code {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--ink-2);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.6rem;
+  }
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 3.8rem);
+    letter-spacing: -0.03em;
+  }
+  .lead {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    color: var(--ink-2);
+  }
+  .actions {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.8rem;
+  }
+  .actions a:not(.button) {
+    font-family: var(--font-display);
+    font-weight: 500;
+  }
+</style>
