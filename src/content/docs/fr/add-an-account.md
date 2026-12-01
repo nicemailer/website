@@ -21,6 +21,8 @@ NiceMailer trouve seul les serveurs de votre adresse, et ne demande davantage qu
 
 Pour le changer plus tard, par exemple après un nouveau mot de passe d'application, ouvrez la page du compte dans les Réglages.
 
+Quand un compte n'arrive pas à se connecter (le plus souvent, un mot de passe refusé), la barre de la fenêtre le signale en rouge jusqu'à ce qu'il se reconnecte. Un clic dessus ouvre ses réglages, pour saisir de nouveau le mot de passe.
+
 ### Outlook.com et Microsoft 365
 
 Microsoft n'accepte plus les mots de passe des applications de mail. Dès que vous tapez une adresse Outlook.com, Hotmail, Live ou Microsoft 365, le champ du mot de passe est remplacé par un bouton **Se connecter avec Microsoft**. Cliquez dessus, connectez-vous sur la page de Microsoft dans votre navigateur, et l'ajout reprend où il s'était arrêté.

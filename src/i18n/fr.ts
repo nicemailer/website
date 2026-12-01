@@ -62,6 +62,10 @@ const fr: Strings = {
           text: 'La touche l montre les liens, les pièces jointes, les numéros de téléphone et le code de confirmation d’un mail. Copiez le code, ouvrez le fichier ou appelez l’expéditeur avec votre iPhone.',
         },
         {
+          title: 'Toutes les pièces jointes, au même endroit',
+          text: ';F affiche tous les fichiers de votre boîte, reçus ou envoyés, sans les logos ni les doublons de chaque réponse. Trouvez-en un par son nom, son type ou la personne avec qui vous l’avez échangé, regardez-le avec Coup d’œil, allez à son mail, ou enregistrez toute une sélection en un zip.',
+        },
+        {
           title: 'Un lien (deeplink) vers chaque mail',
           text: 'Copiez en deux touches un lien permanent vers n’importe quel mail, et collez-le dans Obsidian, Notion ou Apple Notes. Un clic vous y ramène, des années plus tard.',
         },

@@ -17,6 +17,7 @@ Some keys are a **prefix**: <kbd>;</kbd>, <kbd>m</kbd>, <kbd>s</kbd> and <kbd>v<
 | <kbd>⌃</kbd> <kbd>j</kbd><br><kbd>⌃</kbd> <kbd>k</kbd> | Next, previous message of the conversation |
 | <kbd>;</kbd> then a letter | Go to a folder: <kbd>i</kbd> Inbox, <kbd>q</kbd> Quarantine, <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>a</kbd> Archive, <kbd>o</kbd> Work, <kbd>m</kbd> All Mail… |
 | <kbd>;</kbd> <kbd>T</kbd>, <kbd>;</kbd> <kbd>g</kbd> | The tags, the groups: <kbd>↩</kbd> opens their email, <kbd>r</kbd> renames, <kbd>d</kbd> deletes |
+| <kbd>;</kbd> <kbd>F</kbd> | Files: every attachment of the current list. See [Attachments](/docs/attachments/) |
 | <kbd>@</kbd> | Choose an account, or all of them |
 | <kbd>Esc</kbd> | Go back, close a panel, clear the marks |
 
@@ -35,6 +36,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>I</kbd> | Flag |
 | <kbd>t</kbd> | Add or remove a tag |
 | <kbd>g</kbd> | Add the person to a contact group, or remove them |
+| <kbd>⌃</kbd> <kbd>r</kbd> | Give the conversation a private title |
 | <kbd>⌘</kbd> <kbd>U</kbd> | Unsubscribe from the newsletter |
 
 ## Read
@@ -45,7 +47,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>T</kbd> | Show everything (quotes, signatures, folded messages), or the simple view again |
 | <kbd>S</kbd> | Skip to the text after the next quote |
 | <kbd>h</kbd> | Text or HTML view |
-| <kbd>v</kbd> <kbd>i</kbd> | Load the remote images |
+| <kbd>v</kbd> <kbd>i</kbd> | Images: load the remote images and preview the attached photos and documents |
 | <kbd>⌃</kbd> <kbd>c</kbd> | The sender's card in Contacts |
 | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> | Every email of the sender |
 
@@ -70,7 +72,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | Key | Action |
 | --- | --- |
 | <kbd>/</kbd> | Search everywhere |
-| <kbd>f</kbd> | Filter the current list: unread, flagged, from, to, date, attachments… |
+| <kbd>f</kbd> | Filter the current list: unread, flagged, from, to, with, date, attachments… |
 
 See [Search and filters](/docs/search/).
 

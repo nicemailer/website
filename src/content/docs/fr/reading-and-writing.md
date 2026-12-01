@@ -15,6 +15,14 @@ Quand vous ouvrez une conversation, chaque message ne montre que ce qu'il apport
 
 Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse point par point, restent. Rien n'est supprimé : chaque partie repliée affiche une ligne comme « ··· 24 lignes citées », et <kbd>T</kbd> montre tout d'un coup. Les messages plus anciens déjà lus sont repliés sur une ligne ; le dernier et les non lus sont ouverts.
 
+## Un titre à vous
+
+Quand un objet ne dit rien (« Re: suite »), <kbd>⌃</kbd> <kbd>r</kbd> donne à la conversation un titre privé, comme « Payer la facture de mars ».
+
+C'est ce qui fait de **Todo** une vraie liste de choses à faire. Un objet dit de quoi parle le mail ; votre titre dit ce que vous avez à faire. Nommez chaque conversation que vous rangez dans Todo par sa prochaine action (« Envoyer le devis signé à Alice », « Réserver l'hôtel pour Lyon »), et la liste se lit comme une liste de tâches, chacune prête à être traitée : vous l'ouvrez, vous la faites, vous la rangez.
+
+Les listes affichent le titre avec un petit crayon, et le lecteur l'affiche au-dessus de l'objet. Il reste sur votre Mac : les réponses, les transferts et les PDF enregistrés gardent l'objet du mail. <kbd>/</kbd> retrouve une conversation par son titre, <kbd>z</kbd> l'annule, et un titre vide rend l'objet.
+
 ## Tout ce que contient un mail en une touche
 
 <kbd>l</kbd> ouvre un panneau avec tout ce que contient le mail :
@@ -22,13 +30,20 @@ Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse p
 - le **code de vérification**, en premier, quand c'en est un (« Votre code : 610731 ») : Entrée le copie ;
 - les **liens**, chacun une fois, avec leur vraie destination quand une newsletter la cache derrière une adresse de pistage ;
 - les **numéros de téléphone** du mail et de la fiche de l'expéditeur dans Contacts : Entrée appelle avec votre iPhone ;
-- les **pièces jointes** : Entrée enregistre le fichier dans Téléchargements, <kbd>⌘</kbd> <kbd>↩</kbd> l'enregistre et l'ouvre ;
+- les **pièces jointes** : Entrée enregistre le fichier dans Téléchargements, <kbd>⌘</kbd> <kbd>↩</kbd> l'enregistre et l'ouvre (voir [Pièces jointes](/fr/docs/attachments/)) ;
 - un **lien vers le mail lui-même**, à coller dans vos notes.
 
 ## Des liens vers vos notes
 
 La première ligne de <kbd>l</kbd> copie un lien vers le mail, comme `[Facture d'octobre](nicemailer://m/3f9a0c2b7e41)`. Collez-le dans Obsidian, Notion ou n'importe quelle note : un clic ouvre NiceMailer sur ce mail, où qu'il ait été rangé depuis.
 
+## Pièces jointes
+
+<kbd>l</kbd> liste les fichiers d'un mail, <kbd>i</kbd> les prévisualise, <kbd>s</kbd> <kbd>a</kbd> les enregistre tous, et <kbd>;</kbd> <kbd>F</kbd> rassemble tous les fichiers de votre boîte dans un écran, pour retrouver n'importe lequel en quelques secondes. Voir [Pièces jointes](/fr/docs/attachments/).
+
+## Enregistrer un mail
+
+Le menu Enregistrer, <kbd>s</kbd>, enregistre le mail en .eml, texte, Markdown ou PDF, dans Téléchargements ou [le dossier de votre choix](/fr/docs/attachments/#où-vont-les-fichiers-enregistrés). Pour garder un mail comme preuve, enregistrez-le en **PDF avec informations techniques** (<kbd>s</kbd> <kbd>i</kbd>) : après le mail, il imprime sa fiche technique, avec son Message-ID, son lien NiceMailer (`nicemailer://m/…`) et sa date.
 
 ## Texte ou HTML
 
@@ -38,13 +53,21 @@ Qu'un mail s'ouvre d'abord en texte propre ou en HTML dépend du [thème](/fr/do
 
 Beaucoup de mails contiennent des pixels espions, des images invisibles qui disent à l'expéditeur quand et où vous les avez ouverts. NiceMailer les retire à l'arrivée, et la ligne de titre du mail en indique le nombre. Les autres images distantes ne se chargent que si vous choisissez **images** (ou <kbd>v</kbd> <kbd>i</kbd>), pour ce mail ou pour cet expéditeur désormais.
 
+Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et documents joints : voir [Pièces jointes](/fr/docs/attachments/#i-pour-les-prévisualiser).
+
 ## Écrire et envoyer
 
 <kbd>r</kbd> répond à tous, <kbd>R</kbd> à l'expéditeur seul, <kbd>F</kbd> transfère, <kbd>c</kbd> écrit un nouveau mail ; la ligne de titre du mail propose les mêmes actions en boutons, avec le drapeau. Les commandes d'une réponse (envoyer, joindre, expéditeur, format…) sont des boutons sous son objet. La réponse s'ouvre à la place du mail, dans un champ de texte qui se comporte comme n'importe quel champ de texte du Mac, avec vos raccourcis d'édition habituels. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> bascule entre texte seul et texte mis en forme, pour cette réponse et les suivantes, jusqu'à ce que vous appuyiez de nouveau. Joignez des fichiers en les déposant sur la réponse, en collant des fichiers copiés dans le Finder, ou avec <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Votre texte est enregistré pendant que vous tapez : un plantage en perd au plus une demi-seconde.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> envoie, après cinq secondes : la barre d'état affiche « Envoi dans 5 s », et <kbd>z</kbd> fait revenir la réponse si vous changez d'avis. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> demande d'abord où ranger la conversation une fois envoyée : Archive, Waiting, Todo.
 
-<kbd>Échap</kbd> ferme la réponse et garde le brouillon, dans Drafts (<kbd>;</kbd> <kbd>r</kbd>) et sur votre serveur.
+<kbd>Échap</kbd> ferme la réponse et garde le brouillon, dans Drafts (<kbd>;</kbd> <kbd>r</kbd>) et sur votre serveur. Si vous avez changé l'adresse d'envoi (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), le brouillon va dans les Drafts du compte de cette adresse.
+
+## NiceMailer, l'app de mail de votre Mac
+
+Choisissez **NiceMailer › Faire de NiceMailer l'app de mail par défaut…** et confirmez dans la fenêtre que macOS affiche. Dès lors, les liens `mailto:` sur lesquels vous cliquez, dans Safari ou dans une autre app, ouvrent un nouveau mail dans NiceMailer, avec leurs destinataires, leur objet et leur texte. Un lien qui demande de joindre un fichier n'est pas suivi, et NiceMailer le dit.
+
+Quelle que soit votre app de mail par défaut, les liens `mailto:` de vos mails, et le désabonnement par mail, ouvrent un nouveau mail dans NiceMailer.
 
 ## Se désabonner
 

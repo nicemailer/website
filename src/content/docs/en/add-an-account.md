@@ -21,6 +21,8 @@ NiceMailer finds the servers of your address by itself, and asks for more only w
 
 To change it later, for example after a new app password, open the account's page in the Settings.
 
+When an account cannot connect (a refused password, most often), the window's bar says so in red until it connects again. A click there opens its settings, to type the password again.
+
 ### Outlook.com and Microsoft 365
 
 Microsoft no longer accepts passwords from mail apps. As soon as you type an Outlook.com, Hotmail, Live or Microsoft 365 address, the password field is replaced by a **Sign in with Microsoft** button. Click it, sign in on Microsoft's page in your browser, and the adding resumes where it stopped.

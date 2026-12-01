@@ -41,6 +41,10 @@ What to expect:
 - **It stays on your Mac.** An archive account has no server: nothing is sent anywhere, and filing its emails only changes your Mac.
 - **The people you wrote to are remembered.** Their next emails, on any account, go straight to your Inbox instead of Quarantine.
 
+### An exchange across two accounts
+
+When an exchange moved from one account to another (an old address kept as an archive, then the new one), a line under the title leads to its other part: "Earlier in old-job · 9 mails", or "Continued in work". A click, or Return on its row in <kbd>l</kbd>, opens it.
+
 ## Your whole Apple Mail library
 
 Apple Mail keeps a copy of every account it ever had, even after you removed the account or the server closed. NiceMailer can bring that whole library over in one go, every account and every folder, including the ones whose server no longer exists (whereas Apple Mail's own export fails on them).

@@ -55,6 +55,8 @@ Anyone can write any name and address in the "From" of an email. NiceMailer chec
 
 ## Emptying the Inbox
 
+Replying to an email takes it out of the Inbox. But there are other ways to empty it, each with a shortcut:
+
 | Key                       | Destination | When                                               |
 | ------------------------- | ----------- | -------------------------------------------------- |
 | <kbd>d</kbd>              | Archive     | Nothing left to do                                 |
@@ -62,11 +64,11 @@ Anyone can write any name and address in the "From" of an email. NiceMailer chec
 | <kbd>m</kbd> <kbd>w</kbd> | Waiting     | You are waiting for an answer or need to follow up |
 | <kbd>Delete</kbd>         | Deleted     | You don't want it                                  |
 
-And of course, replying to an email takes it out of the Inbox.
+When you move a conversation to Todo, give it a title that says what you have to do, with <kbd>⌃</kbd> <kbd>r</kbd> ("Send the signed quote to Alice"): Todo then reads as a real to-do list. See [A title of your own](/docs/reading-and-writing/#a-title-of-your-own).
 
 <kbd>m</kbd> opens a menu of every destination allowed from the current folder. A conversation in **Waiting** comes back to your Inbox by itself when someone answers. When you reply, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> sends and files the conversation in one step, for example in Waiting.
 
-In the list, an arrow before the name ("→ Alice") means you wrote last: the conversation is waiting on the other person.
+In the list, an arrow before the name ("→ Alice") means you wrote last: the conversation is waiting on the other person. The **My last word** filter (<kbd>f</kbd>) keeps exactly these conversations, the ones to follow up.
 
 ## Tags and groups
 

@@ -15,6 +15,14 @@ When you open a conversation, each message shows only what it adds. NiceMailer f
 
 Quotes inside an answer, which give the context of point-by-point replies, stay. Nothing is removed: each folded part shows a line such as "··· 24 quoted lines", and <kbd>T</kbd> shows everything at once. Older messages you have read are folded to one line; the latest one and the unread ones are open.
 
+## A title of your own
+
+When a subject says nothing ("Re: next steps"), <kbd>⌃</kbd> <kbd>r</kbd> gives the conversation a private title, such as "Pay the March invoice".
+
+This is what turns **Todo** into a real to-do list. A subject says what the email is about; your title says what you have to do. Name each conversation you move to Todo by its next action ("Send the signed quote to Alice", "Book the hotel for Lyon"), and the list reads as a list of tasks, each one ready to act on: open it, do it, file it.
+
+The lists show the title with a small pencil, and the reader shows it above the subject. It stays on your Mac: replies, forwards and saved PDFs keep the subject of the email. <kbd>/</kbd> finds a conversation by its title, <kbd>z</kbd> undoes it, and an empty title gives the subject back.
+
 ## Everything an email holds, in one key
 
 <kbd>l</kbd> opens a panel with everything the email holds:
@@ -22,12 +30,20 @@ Quotes inside an answer, which give the context of point-by-point replies, stay.
 - the **verification code**, first, when the email is one ("Your code: 610731"): Return copies it;
 - the **links**, each one once, with where it really leads when a newsletter hides it behind a tracking address;
 - the **phone numbers** of the email and of the sender's card in Contacts: Return calls through your iPhone;
-- the **attachments**: Return saves the file to Downloads, <kbd>⌘</kbd> <kbd>↩</kbd> saves and opens it;
+- the **attachments**: Return saves the file to Downloads, <kbd>⌘</kbd> <kbd>↩</kbd> saves and opens it (see [Attachments](/docs/attachments/));
 - a **link to the email itself**, to paste into your notes.
 
 ## Links to your notes
 
 The first row of <kbd>l</kbd> copies a link to the email, such as `[Invoice for October](nicemailer://m/3f9a0c2b7e41)`. Paste it into Obsidian, Notion or any note: a click opens NiceMailer on that email, wherever it was filed since.
+
+## Attachments
+
+<kbd>l</kbd> lists the files of an email, <kbd>i</kbd> previews them, <kbd>s</kbd> <kbd>a</kbd> saves them all, and <kbd>;</kbd> <kbd>F</kbd> gathers every file of your mailbox in one screen, to find any of them in seconds. See [Attachments](/docs/attachments/).
+
+## Save an email
+
+The Save menu, <kbd>s</kbd>, saves the email as .eml, text, Markdown or PDF, in Downloads or [the folder of your choice](/docs/attachments/#where-saved-files-go). To keep an email as evidence, save it as **PDF with technical information** (<kbd>s</kbd> <kbd>i</kbd>): after the email, it prints its technical record, with its Message-ID, its NiceMailer link (`nicemailer://m/…`) and its date.
 
 ## Text or HTML
 
@@ -37,13 +53,21 @@ Whether an email first opens as clean text or as HTML depends on the [theme](/do
 
 Many emails contain tracking pixels, invisible images that tell the sender when and where you opened them. NiceMailer removes them when the email arrives, and the title line of the email shows how many. Other remote images load only when you choose **images** (or <kbd>v</kbd> <kbd>i</kbd>), for this email or for this sender from now on.
 
+The **images** mode (<kbd>i</kbd>) also previews the attached photos and documents: see [Attachments](/docs/attachments/#i-to-preview-them).
+
 ## Write and send
 
 <kbd>r</kbd> replies to all, <kbd>R</kbd> to the sender only, <kbd>F</kbd> forwards, <kbd>c</kbd> writes a new email; the title line of the email has the same actions as buttons, with flag. The commands of a reply (send, attach, from, format…) are buttons under its subject. The reply opens in place of the email, in a text field that behaves like any Mac text field, with your usual editing shortcuts. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> switches between plain and formatted text, for this reply and the next ones, until you press it again. Attach files by dropping them on the reply, by pasting files copied in the Finder, or with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Your text is saved as you type: a crash loses at most half a second of it.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> sends, after five seconds: the status bar says "Sending in 5 s", and <kbd>z</kbd> brings the reply back if you change your mind. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> first asks where the conversation should go once sent: Archive, Waiting, Todo.
 
-<kbd>Esc</kbd> closes the reply and keeps the draft, in Drafts (<kbd>;</kbd> <kbd>r</kbd>) and on your server.
+<kbd>Esc</kbd> closes the reply and keeps the draft, in Drafts (<kbd>;</kbd> <kbd>r</kbd>) and on your server. If you changed the sending address (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), the draft goes to the Drafts of that address's account.
+
+## NiceMailer as your Mac's mail app
+
+Choose **NiceMailer › Make NiceMailer the Default Mail App…** and confirm in the window macOS shows. From then on, the `mailto:` links you click anywhere, in Safari or in another app, open a new email in NiceMailer, with their recipients, subject and text. A link that asks to attach a file is not followed, and NiceMailer says so.
+
+Whatever your default mail app, the `mailto:` links of your emails, and unsubscribing by email, open a new email in NiceMailer.
 
 ## Unsubscribe
 

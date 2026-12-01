@@ -17,7 +17,13 @@ But if you love keyboard shortcuts, you've come to the right place. Keys inspire
 
 ### Don't search. Find.
 
-Filter all your email instantly, across all your accounts. Combine every criterion: full text, date, sender, recipient, unread, flagged, with attachments, with your reply, sender is a person or a robot, tag, contact group. Every filter can be inverted ("not from @shop.com"), dates can be typed the way you think of them ("after 1/10/2026", "older than 6 months"), and everything stays instant.
+Filter all your email instantly, across all your accounts. Combine every criterion: full text, date, sender, recipient, exchanges with a person, unread, flagged, with attachments, with your reply, who wrote last, sender is a person or a robot, tag, contact group. Every filter can be inverted ("not from @shop.com"), dates can be typed the way you think of them ("after 1/10/2026", "older than 6 months"), and everything stays instant.
+
+### Every attachment, in one place
+
+That quote someone sent you last spring: which email was it in? You don't need to know. One key, <kbd>;</kbd> <kbd>F</kbd>, lists every file of your mailbox, received or sent, one row each, without the logos and without the copies attached again to every reply. Every filter of the list applies: the files exchanged with a person, the PDFs you sent this year, the spreadsheets of your accountant. Find one by its name or its kind, even when it was sent without its proper type. Look at it with Quick Look, save it, jump to its email, or save a whole selection as a single zip.
+
+In the email itself, photos, PDFs, Word documents and slides show as previews, between the text and the attachments. See [Attachments](/docs/attachments/).
 
 ### Everything in an email, one key away
 
@@ -63,7 +69,7 @@ Most of the email we receive is written by machines. NiceMailer tells them apart
 
 ### Conversations you can actually read
 
-Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, repeated signatures and copies of earlier messages are folded away, one key away if you need them.
+Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, repeated signatures and copies of earlier messages are folded away, one key away if you need them. And when a subject says nothing ("Re: next steps"), give the conversation a title of your own, which only you see.
 
 ### Easy on your eyes
 
@@ -77,7 +83,7 @@ Four themes come built in: **Clean**, the default; **Regular**, a Mac window wit
 
 ### Phishing stays out
 
-Anyone can write any name in the "From" of an email. NiceMailer checks that each email really comes from who it claims to be (SPF, DKIM, DMARC), and is not fooled by forged results. An email pretending to come from your bank doesn't get past Quarantine just because it borrowed a known name, and banning a forger never bans the real sender.
+Anyone can write any name in the "From" of an email. NiceMailer checks that each email really comes from who it claims to be (SPF, DKIM, DMARC), and is not fooled by forged results. An email pretending to come from your bank doesn't get past Quarantine just because it borrowed a known name, and banning a forger never bans the real sender. Make NiceMailer your default mail app: the `mailto:` links you click anywhere open a new email in NiceMailer, and a link that tries to attach one of your files is refused.
 
 ### Nobody knows when you read their email
 

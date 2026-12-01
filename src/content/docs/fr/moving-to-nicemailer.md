@@ -41,6 +41,10 @@ Puis, dans le Terminal (NiceMailer doit être lancé) :
 - **Tout reste sur votre Mac.** Un compte d'archive n'a pas de serveur : rien n'est envoyé nulle part, et ranger ses mails ne change que votre Mac.
 - **Les gens à qui vous avez écrit sont retenus.** Leurs prochains mails, sur n'importe quel compte, arrivent directement dans votre Inbox au lieu de la Quarantaine.
 
+### Un échange sur deux comptes
+
+Quand un échange est passé d'un compte à un autre (une ancienne adresse gardée en archive, puis la nouvelle), une ligne sous le titre mène à son autre partie : « Avant, dans ancien-job · 9 mails », ou « Suite dans travail ». Un clic, ou Entrée sur sa ligne dans <kbd>l</kbd>, l'ouvre.
+
 ## Toute votre bibliothèque Apple Mail
 
 Apple Mail garde une copie de chaque compte qu'il a connu, même après sa suppression ou la fermeture du serveur. NiceMailer peut reprendre d'un coup toute cette bibliothèque, chaque compte et chaque dossier, y compris ceux dont le serveur n'existe plus (tandis que l'export d'Apple Mail lui-même échoue dans ce cas).

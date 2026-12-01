@@ -19,18 +19,20 @@ Press <kbd>f</kbd> (or click the magnifier in the status bar) to filter the curr
 | Unread, Read | Conversations with an unread email, or none |
 | Flagged, Not flagged | Flagged conversations, or the others |
 | From…, To… | Email from or to a person, an address or a whole domain (`@shop.com`) |
+| With… | The exchanges with a person: email from them, or to them |
 | Subject…, Text… | Words of the subject, or of the subject and text |
 | Conversation date…, Mail date… | Today, the last 7 or 30 days, this year, before or after a date |
 | With attachments | Conversations with a file |
 | With my reply | Conversations you answered |
+| My last word, Their last word | Conversations whose latest email you wrote (to follow up), or someone else did |
 | Human, Robot | Conversations with a real person, or only machines |
 | Tag…, Group… | Email with a tag, or from a member of a contact group |
 
-You don't have to scroll: type a few letters of a filter. `un` reaches Unread, `nf` reaches Not flagged (its initials), `fr` reaches From….
+You don't have to scroll: type a few letters of a filter. `un` reaches Unread, `nf` reaches Not flagged (its initials), `fr` reaches From…, `wi` With… and `wa` With attachments.
 
 ## Exclude
 
-Every filter can be turned around. Yes-or-no filters have their opposite (Not flagged, Without attachments). In From…, To…, Subject… and Text…, start the value with a dash: `-@shop.com` keeps everything that is not from that shop.
+Every filter can be turned around. Yes-or-no filters have their opposite (Not flagged, Without attachments). In From…, To…, With…, Subject… and Text…, start the value with a dash: `-@shop.com` keeps everything that is not from that shop.
 
 An example: emails that talk about acme.com, but neither from nor to acme.com. <kbd>f</kbd> Text… `acme.com`; <kbd>f</kbd> From… `-@acme.com`; <kbd>f</kbd> To… `-@acme.com`.
 

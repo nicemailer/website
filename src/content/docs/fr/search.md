@@ -19,18 +19,20 @@ Appuyez sur <kbd>f</kbd> (ou cliquez sur la loupe de la barre d'état) pour filt
 | Non lus, Lus | Les conversations avec un mail non lu, ou aucun |
 | Drapeau, Sans drapeau | Les conversations marquées d'un drapeau, ou les autres |
 | De…, À… | Le mail d'une personne, d'une adresse ou d'un domaine entier (`@boutique.fr`), ou vers eux |
+| Avec… | Les échanges avec une personne : le mail d'elle, ou vers elle |
 | Sujet…, Texte… | Des mots de l'objet, ou de l'objet et du texte |
 | Date conversation…, Date mail… | Aujourd'hui, les 7 ou 30 derniers jours, cette année, avant ou après une date |
 | Pièce jointe | Les conversations avec un fichier |
 | Avec ma réponse | Les conversations auxquelles vous avez répondu |
+| Mon dernier mot, Leur dernier mot | Les conversations dont vous avez écrit le dernier mail (à relancer), ou quelqu'un d'autre |
 | Humain, Robot | Les conversations avec une vraie personne, ou seulement des machines |
 | Tag…, Groupe… | Le mail portant un tag, ou d'un membre d'un groupe de contacts |
 
-Pas besoin de faire défiler : tapez quelques lettres d'un filtre. `no` atteint Non lus, `sd` Sans drapeau (ses initiales), `de` De….
+Pas besoin de faire défiler : tapez quelques lettres d'un filtre. `no` atteint Non lus, `sd` Sans drapeau (ses initiales), `de` De…, `av` Avec… et `am` Avec ma réponse.
 
 ## Exclure
 
-Chaque filtre peut être inversé. Les filtres oui ou non ont leur contraire (Sans drapeau, Sans pièce jointe). Dans De…, À…, Sujet… et Texte…, commencez la valeur par un tiret : `-@boutique.fr` garde tout ce qui ne vient pas de cette boutique.
+Chaque filtre peut être inversé. Les filtres oui ou non ont leur contraire (Sans drapeau, Sans pièce jointe). Dans De…, À…, Avec…, Sujet… et Texte…, commencez la valeur par un tiret : `-@boutique.fr` garde tout ce qui ne vient pas de cette boutique.
 
 Un exemple : les mails qui parlent d'acme.fr, mais ni de ni vers acme.fr. <kbd>f</kbd> Texte… `acme.fr` ; <kbd>f</kbd> De… `-@acme.fr` ; <kbd>f</kbd> À… `-@acme.fr`.
 

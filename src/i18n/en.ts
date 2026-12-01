@@ -61,6 +61,10 @@ export default {
           text: 'Press l to see the links, attachments, phone numbers and confirmation code of an email. Copy the code, open the file or call the sender through your iPhone.',
         },
         {
+          title: 'Every attachment, in one place',
+          text: 'Press ;F to see every file of your mailbox, received or sent, without the logos or the copies attached again to each reply. Find one by its name, its kind or the person you exchanged it with, look at it with Quick Look, jump to its email, or save a whole selection as a zip.',
+        },
+        {
           title: 'A deep link to every email',
           text: 'Copy a permanent link to any email in two keystrokes and paste it into Obsidian, Notion or Apple Notes. One click brings you back to it, years later.',
         },

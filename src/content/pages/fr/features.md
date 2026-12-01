@@ -17,7 +17,13 @@ Mais si vous aimez les raccourcis clavier, vous êtes au bon endroit. Des touche
 
 ### Ne cherchez plus : Trouvez enfin !
 
-Filtrez instantanément tous vos mails, sur tous vos comptes. Combinez tous les critères : texte intégral, date, expéditeur, destinataire, non lus, drapeau, pièces jointes, avec votre réponse, expéditeur personne ou robot, tag, groupe de contacts. Chaque filtre peut être inversé (« pas de @boutique.fr »), les dates se tapent comme on y pense (« après 1/10/2026 », « il y a plus de 6 mois »), et tout reste instantané.
+Filtrez instantanément tous vos mails, sur tous vos comptes. Combinez tous les critères : texte intégral, date, expéditeur, destinataire, échanges avec une personne, non lus, drapeau, pièces jointes, avec votre réponse, qui a écrit le dernier, expéditeur personne ou robot, tag, groupe de contacts. Chaque filtre peut être inversé (« pas de @boutique.fr »), les dates se tapent comme on y pense (« après 1/10/2026 », « il y a plus de 6 mois »), et tout reste instantané.
+
+### Toutes les pièces jointes, au même endroit
+
+Ce devis qu'on vous a envoyé au printemps dernier : dans quel mail était-il ? Inutile de le savoir. Une touche, <kbd>;</kbd> <kbd>F</kbd>, liste tous les fichiers de votre boîte, reçus ou envoyés, un par ligne, sans les logos et sans les doublons de chaque réponse. Tous les filtres de la liste s'appliquent : les fichiers échangés avec une personne, les PDF envoyés cette année, les tableurs de votre comptable. Trouvez-en un par son nom ou par son type, même envoyé sans son vrai type. Regardez-le avec Coup d'œil, enregistrez-le, allez à son mail, ou enregistrez toute une sélection en un seul zip.
+
+Dans le mail lui-même, les photos, les PDF, les documents Word et les diapositives s'affichent en aperçu, entre le texte et les pièces jointes. Voir [Pièces jointes](/fr/docs/attachments/).
 
 ### Tout le contenu d'un e-mail, en une seule touche
 
@@ -63,7 +69,7 @@ La plupart des mails que nous recevons sont écrits par des machines. NiceMailer
 
 ### Des conversations enfin lisibles
 
-Les longues conversations sont un mur de citations répétées, de signatures et de « Envoyé de mon iPhone ». NiceMailer montre chaque message avec seulement ce qu'il apporte : l'historique cité, les signatures répétées et les copies des messages précédents sont repliés, à une touche si vous en avez besoin.
+Les longues conversations sont un mur de citations répétées, de signatures et de « Envoyé de mon iPhone ». NiceMailer montre chaque message avec seulement ce qu'il apporte : l'historique cité, les signatures répétées et les copies des messages précédents sont repliés, à une touche si vous en avez besoin. Et quand un objet ne dit rien (« Re: suite »), donnez à la conversation un titre à vous, que vous seul voyez.
 
 ### Reposant pour les yeux
 
@@ -77,7 +83,7 @@ Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre
 
 ### Le phishing reste dehors
 
-N'importe qui peut écrire n'importe quel nom dans le « De » d'un mail. NiceMailer vérifie que chaque mail vient bien de qui il prétend venir (SPF, DKIM, DMARC) et ne se laisse pas tromper par des résultats falsifiés. Un mail qui se fait passer pour votre banque ne sort pas de la Quarantaine parce qu'il a emprunté un nom connu, et bannir un faussaire ne bannit jamais le vrai expéditeur.
+N'importe qui peut écrire n'importe quel nom dans le « De » d'un mail. NiceMailer vérifie que chaque mail vient bien de qui il prétend venir (SPF, DKIM, DMARC) et ne se laisse pas tromper par des résultats falsifiés. Un mail qui se fait passer pour votre banque ne sort pas de la Quarantaine parce qu'il a emprunté un nom connu, et bannir un faussaire ne bannit jamais le vrai expéditeur. Faites de NiceMailer votre app de mail par défaut : les liens `mailto:` sur lesquels vous cliquez ouvrent un nouveau mail dans NiceMailer, et un lien qui tente d'y joindre un de vos fichiers est refusé.
 
 ### Personne ne sait quand vous lisez vos mails
 

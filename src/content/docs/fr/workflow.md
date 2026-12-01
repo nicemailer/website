@@ -55,6 +55,8 @@ N'importe qui peut écrire n'importe quel nom et adresse dans le « De » d'un m
 
 ## Vider l'Inbox
 
+Répondre à un mail le sort de l'Inbox. Mais il y a d'autres façons de la vider, chacune avec un raccourci :
+
 | Touche                    | Destination | Quand                                       |
 | ------------------------- | ----------- | ------------------------------------------- |
 | <kbd>d</kbd>              | Archive     | Il n'y a plus rien à faire                  |
@@ -62,11 +64,11 @@ N'importe qui peut écrire n'importe quel nom et adresse dans le « De » d'un m
 | <kbd>m</kbd> <kbd>w</kbd> | Waiting     | Vous attendez une réponse ou devez relancer |
 | <kbd>Suppr</kbd>          | Deleted     | Vous n'en voulez pas                        |
 
-Et bien sûr, répondre à un mail le sort de l'Inbox.
+Quand vous rangez une conversation dans Todo, donnez-lui un titre qui dit ce que vous avez à faire, avec <kbd>⌃</kbd> <kbd>r</kbd> (« Envoyer le devis signé à Alice ») : Todo se lit alors comme une vraie liste de choses à faire. Voir [Un titre à vous](/fr/docs/reading-and-writing/#un-titre-à-vous).
 
 <kbd>m</kbd> ouvre un menu de toutes les destinations permises depuis le dossier courant. Une conversation en **Waiting** revient d'elle-même dans l'Inbox quand quelqu'un répond. Quand vous répondez, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> envoie et range la conversation d'un coup, par exemple dans Waiting.
 
-Dans la liste, une flèche devant le nom (« → Alice ») signifie que vous avez écrit le dernier : la conversation attend l'autre personne.
+Dans la liste, une flèche devant le nom (« → Alice ») signifie que vous avez écrit le dernier : la conversation attend l'autre personne. Le filtre **Mon dernier mot** (<kbd>f</kbd>) garde exactement ces conversations, celles à relancer.
 
 ## Tags et groupes
 

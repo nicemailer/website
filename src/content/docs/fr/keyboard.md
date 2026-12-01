@@ -17,6 +17,7 @@ Certaines touches sont un **préfixe** : <kbd>;</kbd>, <kbd>m</kbd>, <kbd>s</kbd
 | <kbd>⌃</kbd> <kbd>j</kbd><br><kbd>⌃</kbd> <kbd>k</kbd> | Message suivant, précédent de la conversation |
 | <kbd>;</kbd> puis une lettre | Aller à un dossier : <kbd>i</kbd> Inbox, <kbd>q</kbd> Quarantaine, <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>a</kbd> Archive, <kbd>o</kbd> Travail, <kbd>m</kbd> All Mail… |
 | <kbd>;</kbd> <kbd>T</kbd>, <kbd>;</kbd> <kbd>g</kbd> | Les tags, les groupes : <kbd>↩</kbd> ouvre leurs mails, <kbd>r</kbd> renomme, <kbd>d</kbd> supprime |
+| <kbd>;</kbd> <kbd>F</kbd> | Fichiers : toutes les pièces jointes de la liste courante. Voir [Pièces jointes](/fr/docs/attachments/) |
 | <kbd>@</kbd> | Choisir un compte, ou tous |
 | <kbd>Échap</kbd> | Revenir, fermer un panneau, effacer les marques |
 
@@ -35,6 +36,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>I</kbd> | Drapeau |
 | <kbd>t</kbd> | Ajouter ou retirer un tag |
 | <kbd>g</kbd> | Ajouter la personne à un groupe de contacts, ou l'en retirer |
+| <kbd>⌃</kbd> <kbd>r</kbd> | Donner à la conversation un titre privé |
 | <kbd>⌘</kbd> <kbd>U</kbd> | Se désabonner de la newsletter |
 
 ## Lire
@@ -45,7 +47,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>T</kbd> | Tout afficher (citations, signatures, messages repliés), ou revenir à la vue simple |
 | <kbd>S</kbd> | Sauter au texte après la prochaine citation |
 | <kbd>h</kbd> | Vue texte ou HTML |
-| <kbd>v</kbd> <kbd>i</kbd> | Charger les images distantes |
+| <kbd>v</kbd> <kbd>i</kbd> | Images : charger les images distantes et l'aperçu des photos et documents joints |
 | <kbd>⌃</kbd> <kbd>c</kbd> | La fiche de l'expéditeur dans Contacts |
 | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> | Tous les mails de l'expéditeur |
 
@@ -70,7 +72,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | Touche | Action |
 | --- | --- |
 | <kbd>/</kbd> | Chercher partout |
-| <kbd>f</kbd> | Filtrer la liste : non lus, drapeau, de, à, date, pièces jointes… |
+| <kbd>f</kbd> | Filtrer la liste : non lus, drapeau, de, à, avec, date, pièces jointes… |
 
 Voir [Recherche et filtres](/fr/docs/search/).
 
