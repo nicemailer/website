@@ -132,7 +132,9 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-brand">
-          <img src="/icon.svg" alt="" width="28" height="28" />
+          <a class="footer-home" href={href(lang, '/')}>
+            <img src="/icon.svg" alt="NiceMailer" width="28" height="28" />
+          </a>
           <p>
             {s.footer.license}<br />
             {s.footer.noTracking}
@@ -254,8 +256,10 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
     align-items: flex-start;
     max-width: 30rem;
   }
-  .footer-brand img {
+  .footer-home {
     flex: none;
+    display: block;
+    line-height: 0;
     margin-top: 0.1rem;
   }
   .site-footer ul {
