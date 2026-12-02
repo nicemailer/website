@@ -22,6 +22,7 @@
 - [Apple Mail Alternative (EN)](https://nicemailer.org/apple-mail-alternative/) / [Alternative à Apple Mail (FR)](https://nicemailer.org/fr/apple-mail-alternative/): Comparing NiceMailer with Apple Mail on large mailboxes (100k–400k emails), thread readability, attachment management, and mbox migration.
 - [HEY Alternative (EN)](https://nicemailer.org/hey-alternative/) / [Alternative à HEY (FR)](https://nicemailer.org/fr/hey-alternative/): Open-source IMAP Screener (Quarantine), Paperwork, Newsletters, tracker blocking, and HEY mbox import without a subscription.
 - [Superhuman, Mimestream & Spark Alternative (EN)](https://nicemailer.org/superhuman-mimestream-spark-alternative/) / [Alternative à Superhuman, Mimestream et Spark (FR)](https://nicemailer.org/fr/superhuman-mimestream-spark-alternative/): 100% Vim-inspired keyboard control, 2 ms local speed, zero subscription, and direct IMAP storage without a cloud proxy.
+- [Thunderbird Alternative (EN)](https://nicemailer.org/thunderbird-alternative/) / [Alternative à Thunderbird (FR)](https://nicemailer.org/fr/thunderbird-alternative/): Open source and local-first like Thunderbird, but native on macOS (Keychain, Contacts, Quick Look), uncluttered (4 themes), 2 ms speed, IMAP tag compatibility, and mbox import.
 - [Privacy](https://nicemailer.org/privacy/): Every network connection the app makes and what stays on your Mac.
 - [Changelog](https://nicemailer.org/changelog/): Release notes, release by release (also available as [RSS](https://nicemailer.org/changelog.xml)).
 
