@@ -212,6 +212,7 @@ const fr: Strings = {
   footer: {
     appleMailAlternative: 'Alternative à Apple Mail',
     heyAlternative: 'Alternative à HEY',
+    superhumanAlternative: 'Superhuman, Mimestream, Spark',
     issues: 'Signaler un problème',
     license: 'NiceMailer est créé en France, sous licence libre GNU AGPLv3.',
     noTracking: 'Ce site n’a ni cookie, ni statistiques, ni pisteur.',
