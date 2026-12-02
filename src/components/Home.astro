@@ -92,7 +92,9 @@ const jsonLd = {
   <section class="hero wrap">
     <h1>
       <span class="hero-eyebrow">{s.hero.eyebrow}</span>{' '}
-      {s.hero.title}
+      {s.hero.title.split('\n').map((line) => (
+        <span class="hero-line">{line} </span>
+      ))}
     </h1>
     <p class="lead">{s.hero.lead}</p>
     <Download lang={lang} />
@@ -213,7 +215,11 @@ const jsonLd = {
   .hero h1 {
     font-size: clamp(2.6rem, 7.2vw, 5.4rem);
     letter-spacing: -0.035em;
-    max-width: 14ch;
+    max-width: none;
+    text-wrap: wrap;
+  }
+  .hero-line {
+    display: block;
   }
   .hero-eyebrow {
     display: block;
@@ -229,6 +235,7 @@ const jsonLd = {
     max-width: var(--measure);
     font-size: clamp(1.15rem, 1.8vw, 1.35rem);
     color: var(--ink-2);
+    text-wrap: wrap;
   }
   .hero :global(.download) {
     margin-top: 2rem;
