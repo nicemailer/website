@@ -19,7 +19,7 @@ Vos réglages sont dans `~/.config/nicemailer/`, et vos mots de passe dans le tr
 
 ## Les mails bruts ne changent jamais
 
-Chaque mail est écrit une fois, sous un nom calculé à partir de son contenu, et n'est plus jamais modifié. Tout le reste de ce que stocke NiceMailer peut être reconstruit à partir de ces fichiers : le texte, l'index de recherche, et même ce qu'une version améliorée de NiceMailer saura y lire. Votre mail survit à toutes les versions de l'application.
+Chaque mail est écrit une fois, sous un nom calculé à partir de son contenu, et n'est plus jamais modifié. Tout le reste de ce que stocke NiceMailer peut être reconstruit à partir de ces fichiers : le texte, l'index de recherche, et même ce qu'une version améliorée de NiceMailer saura y lire. Votre mail survit à toutes les versions de l'application. Pour les détails techniques (SHA-256, `zstd`, `F_FULLFSYNC`, ramasse-miettes), voir [Pourquoi stocker ses mails dans des fichiers immuables en local](/fr/blog/immutable-local-email-storage/).
 
 ## Sauvegarder
 

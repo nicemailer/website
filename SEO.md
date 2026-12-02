@@ -80,7 +80,7 @@ Le SEO technique seul ne suffit pas à positionner un site de ~16 pages sur des 
 
 - [x] Publier un premier article de fond (section `/blog/` et `/fr/blog/` avec `BlogPosting` JSON-LD) :
   - [x] *Comment filtrer 400 000 mails en 2 ms sur macOS* (`/blog/filtering-400k-emails-in-2ms/` et `/fr/blog/filtering-400k-emails-in-2ms/`, basé sur `schema.sql`, `queries.rs`, `pool.rs`, `bench.sh` et `volume-test`).
-  - [ ] *Pourquoi stocker ses mails dans des fichiers immuables en local*.
+  - [x] *Pourquoi stocker ses mails dans des fichiers immuables en local* (`/blog/immutable-local-email-storage/` et `/fr/blog/immutable-local-email-storage/`, basé sur `stockage-brut.md`, `raw.rs`, `gc.rs`, `ingestion.md` et `backup.md`).
   - [ ] *Connecter un agent IA (MCP) à une boîte mail sans compromettre la sécurité (lecture et brouillons uniquement)*.
 
 ---
