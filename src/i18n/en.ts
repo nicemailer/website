@@ -209,6 +209,7 @@ export default {
     title: 'Give your email the client it deserves.',
   },
   footer: {
+    appleMailAlternative: 'Apple Mail alternative',
     issues: 'Report a problem',
     license: 'Made in France. Free software under the GNU AGPLv3.',
     noTracking: 'This site has no cookies, no analytics and no tracking.',

@@ -15,7 +15,7 @@ const docs = defineCollection({
   }),
 });
 
-// Long pages (Features, Privacy), one file per language:
+// Long pages (Features, Privacy, comparison pages), one file per language:
 // src/content/pages/<lang>/<slug>.md.
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
@@ -23,6 +23,16 @@ const pages = defineCollection({
     title: z.string(),
     seoTitle: z.string().optional(),
     description: z.string(),
+    showDownload: z.boolean().optional(),
+    faqTitle: z.string().optional(),
+    faq: z
+      .array(
+        z.object({
+          q: z.string(),
+          a: z.string(),
+        }),
+      )
+      .optional(),
   }),
 });
 

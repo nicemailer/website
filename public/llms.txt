@@ -19,6 +19,7 @@
 - [Home (English)](https://nicemailer.org/): Overview, benchmarks, workflow pillars, and FAQ.
 - [Accueil (Français)](https://nicemailer.org/fr/): Présentation en français.
 - [Features](https://nicemailer.org/features/): Complete list of NiceMailer features.
+- [Apple Mail Alternative (EN)](https://nicemailer.org/apple-mail-alternative/) / [Alternative à Apple Mail (FR)](https://nicemailer.org/fr/apple-mail-alternative/): Comparing NiceMailer with Apple Mail on large mailboxes (100k–400k emails), thread readability, attachment management, and mbox migration.
 - [Privacy](https://nicemailer.org/privacy/): Every network connection the app makes and what stays on your Mac.
 - [Changelog](https://nicemailer.org/changelog/): Release notes, release by release (also available as [RSS](https://nicemailer.org/changelog.xml)).
 

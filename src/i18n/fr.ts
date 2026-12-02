@@ -210,6 +210,7 @@ const fr: Strings = {
     title: 'Offrez à vos mails le client qu’ils méritent.',
   },
   footer: {
+    appleMailAlternative: 'Alternative à Apple Mail',
     issues: 'Signaler un problème',
     license: 'NiceMailer est créé en France, sous licence libre GNU AGPLv3.',
     noTracking: 'Ce site n’a ni cookie, ni statistiques, ni pisteur.',
