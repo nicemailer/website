@@ -25,6 +25,8 @@
 - [Thunderbird Alternative (EN)](https://nicemailer.org/thunderbird-alternative/) / [Alternative à Thunderbird (FR)](https://nicemailer.org/fr/thunderbird-alternative/): Open source and local-first like Thunderbird, but native on macOS (Keychain, Contacts, Quick Look), uncluttered (4 themes), 2 ms speed, IMAP tag compatibility, and mbox import.
 - [Privacy](https://nicemailer.org/privacy/): Every network connection the app makes and what stays on your Mac.
 - [Changelog](https://nicemailer.org/changelog/): Release notes, release by release (also available as [RSS](https://nicemailer.org/changelog.xml)).
+- [Engineering Notes](https://nicemailer.org/blog/) / [Notes techniques](https://nicemailer.org/fr/blog/): Deep dives into NiceMailer's architecture and benchmarks.
+  - [How we filter 400,000 emails in 2 ms on macOS](https://nicemailer.org/blog/filtering-400k-emails-in-2ms/) / [Comment filtrer 400 000 mails en 2 ms sur macOS](https://nicemailer.org/fr/blog/filtering-400k-emails-in-2ms/): Two-database SQLite split, WAL read pool, partial indexes on `thread`, adaptive unread query plans, FTS5 literal handling, `EXPLAIN QUERY PLAN` tests, `make bench`, and `make volume-test`.
 
 ## Documentation
 

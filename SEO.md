@@ -78,10 +78,10 @@ Le SEO technique seul ne suffit pas à positionner un site de ~16 pages sur des 
 
 ### Articles techniques (aimants à backlinks)
 
-- [ ] Publier quelques articles de fond (section `/blog/` ou `/notes/`), par exemple :
-  - *Comment filtrer 400 000 mails en 2 ms sur macOS* (avec la méthodologie de benchmark).
-  - *Pourquoi stocker ses mails dans des fichiers immuables en local*.
-  - *Connecter un agent IA (MCP) à une boîte mail sans compromettre la sécurité (lecture et brouillons uniquement)*.
+- [x] Publier un premier article de fond (section `/blog/` et `/fr/blog/` avec `BlogPosting` JSON-LD) :
+  - [x] *Comment filtrer 400 000 mails en 2 ms sur macOS* (`/blog/filtering-400k-emails-in-2ms/` et `/fr/blog/filtering-400k-emails-in-2ms/`, basé sur `schema.sql`, `queries.rs`, `pool.rs`, `bench.sh` et `volume-test`).
+  - [ ] *Pourquoi stocker ses mails dans des fichiers immuables en local*.
+  - [ ] *Connecter un agent IA (MCP) à une boîte mail sans compromettre la sécurité (lecture et brouillons uniquement)*.
 
 ---
 

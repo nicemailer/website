@@ -36,4 +36,17 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { docs, pages };
+// Technical articles / engineering blog, one file per language:
+// src/content/blog/<lang>/<slug>.md.
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string().optional(),
+    description: z.string(),
+    date: z.coerce.date(),
+    author: z.string().optional(),
+  }),
+});
+
+export const collections = { docs, pages, blog };
