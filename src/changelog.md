@@ -1,3 +1,17 @@
+## 0.3.2 — 2026-12-02
+
+Account settings have been redesigned to edit each account's display name, account name, and active/inactive state directly in `accounts.toml`, with status indicators in the sidebar, a collapsed password section, a one-time correspondents action, and a clear banner if configuration is refused. Wide HTML mails now fit cleanly without horizontal scrolling, the folder column in three-column view is resizable, and **Help > NiceMailer Help** opens the online documentation.
+
+### Added
+
+- **Accounts:** In Settings, each account's page is now organized into four sections: read-only address, editable settings saved directly to `accounts.toml` (name shown in "From", account name in the accounts list, and an Active / Inactive toggle that comments out or uncomments the account's IMAP and SMTP sections), a password section collapsed behind a **Change password** button until clicked, and a one-time **Correspondents** section shown only when Sent correspondents were not already accepted during setup, activation or mbox import (hiding once done, without changing existing decisions). A colored indicator in the accounts sidebar shows at a glance which accounts are active, inactive, or failing to connect, and a banner at the top of Settings (and in the window bar) explains when `config.toml` or `accounts.toml` is refused. Also available from the CLI as `nicemailer account set <key>` and `nicemailer account correspondents <key>`.
+- **Layout:** In the three-column mail view (`v3`), drag the separator beside the folder list to resize the folder column; its width is remembered across launches, and `v r` resets it along with the mail list.
+- **Help:** **Help > NiceMailer Help** opens the online documentation in your default browser (in French when the app runs in French, in English otherwise).
+
+### Fixed
+
+- **Reader:** In the HTML view, a mail wider than the theme's reading column (such as a 600 px newsletter in Clean) now widens its centered frame into the available reader space, and scales down to fit when the pane itself is narrower, instead of clipping on the right with a horizontal scrollbar.
+
 ## 0.3.1 — 2026-12-01
 
 NiceMailer now has a Files screen (`;F`) that gathers every attachment of your mail, to find, preview and save them, and it can become your Mac's mail app, so that `mailto:` links open a new mail in NiceMailer. The images mode also previews attached photos, PDFs and Office documents, and many fixes make long or unusual mails display in full, with their signatures and quoted history folded away.
