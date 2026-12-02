@@ -23,8 +23,8 @@ const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
     </a>
     <p class="meta">
       {release.version && <span>{s.download.version(release.version)}</span>}
-      <span>{s.download.requirements}</span>
       <span>{s.download.license}</span>
+      <span>{s.download.requirements}</span>
     </p>
   </div>
   <div class="brew">
@@ -114,7 +114,8 @@ const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
     align-items: center;
     gap: 0.5rem;
     padding: 0.25rem 0.35rem 0.25rem 0.65rem;
-    border: 1px solid var(--line);
+    border: 1px solid var(--shot-border);
+    border-color: color-mix(in srgb, var(--line) 55%, transparent);
     border-radius: 8px;
     background: var(--bg-2);
     max-width: 100%;
@@ -129,19 +130,22 @@ const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
   }
   .brew-copy {
     flex: none;
+    appearance: none;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     padding: 0.3rem;
-    border: 1px solid var(--line);
+    border: 1px solid transparent;
     border-radius: 6px;
-    background: var(--bg);
+    background: transparent;
     color: var(--ink-2);
     cursor: pointer;
   }
-  .brew-copy:hover {
+  .brew-copy:hover,
+  .brew-copy:focus-visible {
     color: var(--ink);
-    border-color: var(--accent);
+    background: var(--bg);
+    border-color: color-mix(in srgb, var(--line) 80%, transparent);
   }
   .brew-copy .icon-check {
     display: none;

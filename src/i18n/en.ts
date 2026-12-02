@@ -32,7 +32,7 @@ export default {
   },
   hero: {
     eyebrow: 'Free, open-source email client for Mac',
-    title: 'Fast to use. Calm to live with. Yours to keep.',
+    title: 'Fast to use.\nCalm to live with.\nYours to keep.',
     lead:
       'NiceMailer is an email client for the Mac. It stays instant with hundreds of thousands of emails, lets into your inbox only the people you chose, and keeps your mail on your Mac for decades, with your privacy intact.',
     shotAlt: 'The NiceMailer window: the list of conversations on the left, an open email on the right.',
