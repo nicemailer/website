@@ -44,7 +44,7 @@ A decision applies to the sender, not to one email: every email they sent you be
 
 The same decision can be taken later from any folder: moving a conversation to Newsletter, Paperwork or Banned decides for its sender too. The **Contacts** screen (<kbd>;</kbd> <kbd>c</kbd>) lists every sender with its decision, which you can change there.
 
-Before each name in Quarantine, a silhouette means a person wrote the email, a gear means a machine did. A person is usually the one who deserves your Inbox.
+Before each name in Quarantine, a silhouette means a person wrote the email, a gear means a machine did. A person is usually the one who deserves your Inbox. Coming from HEY? See [An open-source alternative to HEY](/hey-alternative/).
 
 ## Forged senders
 

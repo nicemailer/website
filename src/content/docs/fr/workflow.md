@@ -44,7 +44,7 @@ Une décision porte sur l'expéditeur, pas sur un mail : tout ce qu'il vous a en
 
 La même décision peut se prendre plus tard depuis n'importe quel dossier : déplacer une conversation dans Newsletter, Paperwork ou Banned décide aussi pour son expéditeur. L'écran **Contacts** (<kbd>;</kbd> <kbd>c</kbd>) liste chaque expéditeur avec sa décision, que vous pouvez y changer.
 
-Devant chaque nom en Quarantaine, une silhouette indique qu'une personne a écrit le mail, un engrenage qu'une machine l'a fait. C'est en général la personne qui mérite votre Inbox.
+Devant chaque nom en Quarantaine, une silhouette indique qu'une personne a écrit le mail, un engrenage qu'une machine l'a fait. C'est en général la personne qui mérite votre Inbox. Si vous venez de HEY, voir aussi [Alternative open source à HEY](/fr/hey-alternative/).
 
 ## Les expéditeurs falsifiés
 
