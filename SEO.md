@@ -64,7 +64,7 @@ Le SEO technique seul ne suffit pas à positionner un site de ~16 pages sur des 
 
 ### Pages « Alternatives / Comparatifs » (honnêtes et factuelles)
 
-- [ ] **Alternative rapide à Apple Mail** : cibler les utilisateurs dont Apple Mail rame sur de grosses boîtes (100 000+ mails), avec mise en avant des benchmarks (2 ms) et de l'import `mbox`.
+- [x] **Alternative rapide à Apple Mail** : pages dédiées `/apple-mail-alternative/` et `/fr/apple-mail-alternative/` (benchmarks 2 ms sur 400 000 mails, rendu des conversations, gestion des pièces jointes, import `mbox` et bibliothèque Apple Mail, FAQ + JSON-LD, maillage interne footer/doc/sitemap/llms.txt).
 - [ ] **Alternative open source à HEY (Screener / Quarantaine en IMAP)** : cibler les utilisateurs qui aiment le concept de Screener sans vouloir changer d'adresse ni payer un abonnement propriétaire.
 - [ ] **Alternative gratuite et locale à Superhuman, Mimestream ou Spark sur Mac** : mettre l'accent sur le 100 % clavier (Vim), le zéro abonnement et le stockage local sans serveur cloud intermédiaire.
 - [ ] **Alternative native à Thunderbird sur Mac** : vitesse, intégration macOS, interface épurée.

@@ -55,7 +55,7 @@ Cela se fait avec deux scripts du [code source](https://github.com/nicemailer/ni
 1. `scripts/export-apple-mail.py` lit votre bibliothèque Apple Mail sans la modifier et écrit un fichier mbox par compte et par dossier local, pièces jointes comprises.
 2. `scripts/import-mail-export.py` les importe tous dans NiceMailer, en ne demandant que ce qu'il ne peut pas deviner, comme le nom d'un compte.
 
-Les scripts sont décrits dans la documentation du code source (`docs/import-mbox.md`, « Importing all of Apple Mail »).
+Les scripts sont décrits dans la documentation du code source (`docs/import-mbox.md`, « Importing all of Apple Mail »). Voir aussi le comparatif [Alternative rapide à Apple Mail](/fr/apple-mail-alternative/).
 
 ## Revenir en arrière
 

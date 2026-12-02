@@ -3,38 +3,89 @@
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Download from './Download.astro';
-import { href, type Lang } from '../i18n';
+import { t, href, type Lang } from '../i18n';
+import { lastModified } from '../git';
 
 interface Props {
   lang: Lang;
   slug: string;
 }
 const { lang, slug } = Astro.props;
+const s = t(lang);
 const entry = await getEntry('pages', `${lang}/${slug}`);
 if (!entry) throw new Error(`Missing page src/content/pages/${lang}/${slug}.md`);
 const { Content } = await render(entry);
 
 const homeUrl = new URL(href(lang, '/'), Astro.site).href;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
-const breadcrumbJsonLd = {
+const modified = lastModified(`src/content/pages/${lang}/${slug}.md`);
+const faqItems = entry.data.faq ?? [];
+const showDownload = entry.data.showDownload ?? slug === 'features';
+
+const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'NiceMailer', item: homeUrl },
-    { '@type': 'ListItem', position: 2, name: entry.data.title, item: pageUrl },
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'NiceMailer', item: homeUrl },
+        { '@type': 'ListItem', position: 2, name: entry.data.title, item: pageUrl },
+      ],
+    },
+    {
+      '@type': 'WebPage',
+      name: entry.data.seoTitle ?? entry.data.title,
+      description: entry.data.description,
+      url: pageUrl,
+      inLanguage: lang,
+      ...(modified ? { dateModified: modified } : {}),
+      isPartOf: { '@type': 'WebSite', name: 'NiceMailer', url: homeUrl },
+    },
+    ...(faqItems.length
+      ? [
+          {
+            '@type': 'FAQPage',
+            mainEntity: faqItems.map((item) => ({
+              '@type': 'Question',
+              name: item.q,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: item.a,
+              },
+            })),
+          },
+        ]
+      : []),
   ],
 };
 ---
 
 <Base lang={lang} title={`${entry.data.seoTitle ?? entry.data.title} – NiceMailer`} description={entry.data.description}>
-  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <article class="wrap page">
     <h1>{entry.data.title}</h1>
     <p class="page-lead">{entry.data.description}</p>
     <div class="prose">
       <Content />
     </div>
-    {slug === 'features' && <div class="end"><Download lang={lang} /></div>}
+    {
+      faqItems.length > 0 && (
+        <section class="page-faq" aria-labelledby="page-faq-title">
+          <h2 id="page-faq-title">{entry.data.faqTitle ?? s.faq.title}</h2>
+          <div class="faq-list">
+            {faqItems.map((item) => (
+              <details>
+                <summary>{item.q}</summary>
+                {item.a.split('\n\n').map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+              </details>
+            ))}
+          </div>
+        </section>
+      )
+    }
+    {showDownload && <div class="end"><Download lang={lang} /></div>}
   </article>
 </Base>
 
@@ -57,6 +108,52 @@ const breadcrumbJsonLd = {
     font-size: clamp(1.9rem, 4vw, 2.6rem);
     margin-top: 4rem;
     letter-spacing: -0.03em;
+  }
+  .page-faq {
+    margin-top: 4rem;
+  }
+  .page-faq h2 {
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    letter-spacing: -0.03em;
+  }
+  .faq-list {
+    margin-top: 1.2rem;
+    max-width: 46rem;
+    border-top: 1px solid var(--line);
+  }
+  .page-faq details {
+    border-bottom: 1px solid var(--line);
+  }
+  .page-faq summary {
+    cursor: pointer;
+    padding-block: 0.95rem;
+    font-family: var(--font-display);
+    font-weight: 500;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .page-faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .page-faq summary::after {
+    content: '+';
+    color: var(--ink-2);
+    font-weight: 500;
+  }
+  .page-faq details[open] summary::after {
+    content: '−';
+  }
+  .page-faq details p {
+    color: var(--ink-2);
+    max-width: var(--measure);
+  }
+  .page-faq details p + p {
+    margin-top: 0.5em;
+  }
+  .page-faq details p:last-child {
+    padding-bottom: 1.1rem;
   }
   .end {
     margin-top: 4rem;
