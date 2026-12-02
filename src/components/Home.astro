@@ -3,7 +3,7 @@
 // It follows the pitch: what the app is, the proof, the three pillars, the
 // objections lifted (trying, moving, trusting), the questions, the button.
 import Base from '../layouts/Base.astro';
-import Shot from './Shot.astro';
+import DemoVideo from './DemoVideo.astro';
 import Download from './Download.astro';
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
@@ -76,7 +76,7 @@ const jsonLd = {
     <p class="lead">{s.hero.lead}</p>
     <Download lang={lang} />
     <div class="hero-shot">
-      <Shot lang={lang} name="inbox" alt={s.hero.shotAlt} caption={s.hero.caption} captionEnd themeSwitch eager />
+      <DemoVideo lang={lang} name="reading" fallbackShot="inbox" alt={s.hero.shotAlt} caption={s.hero.caption} captionEnd themeSwitch eager />
     </div>
   </section>
 
@@ -104,7 +104,7 @@ const jsonLd = {
         </header>
         <div class="pillar-body">
           <div class="pillar-shot">
-            <Shot lang={lang} name={p.shot} alt={p.shotAlt} caption={p.caption} />
+            <DemoVideo lang={lang} name={p.id} fallbackShot={p.shot} alt={p.shotAlt} caption={p.caption} />
           </div>
           <dl class="points">
             {p.points.map((pt) => (

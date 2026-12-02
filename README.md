@@ -54,6 +54,17 @@ It then makes the share images, `public/og.png` and `public/og-fr.png`, with `no
 
 Your own mailbox, settings and Keychain are never touched. To change what a screenshot shows, change the content files or the scenario; the scenario language is described in `apps/NiceMailer/UITests/README.md` of the app repository.
 
+## Presentation videos
+
+`demo/make-videos.sh` uses the same isolated demo mailbox and UI script runner to capture storyboard frames off screen across all four app themes (`clean`, `regular`, `geek`, `minimal`), composite crisp studio framing and keycap overlays with `sharp`, and encode lightweight MP4 (H.264) and WebP posters with `ffmpeg` into `public/videos/<lang>/<theme>/`:
+
+```sh
+demo/make-videos.sh                           # both languages, all 4 themes, all scenarios (light + dark)
+THEMES="clean" SCENARIOS="speed" MODES="light" demo/make-videos.sh fr
+```
+
+The scenarios (`speed`, `calm`, `reading`) and their timings/keycaps are defined once in `demo/videos.mjs` and compiled by `demo/build-videos.mjs`. You can verify the overlay and `ffmpeg` pipeline alone with `node demo/build-videos.mjs --smoke-test`. When the video files exist in `public/videos/<lang>/<theme>/`, `DemoVideo.astro` adds a translucent Play button over the existing multi-theme screenshot and opens the matching video (language, app theme and light/dark appearance) on click.
+
 ## Publishing
 
 `.github/workflows/deploy.yml` builds and publishes on each push to `main`, once a day, and by hand. In the repository settings, Pages › Source must be **GitHub Actions**, and the custom domain `nicemailer.org` (also in `public/CNAME`).

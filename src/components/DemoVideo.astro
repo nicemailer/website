@@ -1,0 +1,426 @@
+---
+// Keeps the existing multi-theme static screenshot (all 4 app themes, light &
+// dark) as a crisp, informative thumbnail, and overlays a translucent Play
+// arrow button when a presentation video exists in public/videos/<lang>/.
+//
+// Clicking Play opens the studio video in a large modal <dialog> (matching
+// light/dark appearance), so zero video bytes are downloaded until requested
+// and the page stays completely calm. Falls back to Shot.astro when no video
+// has been generated yet for this slot.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Shot from './Shot.astro';
+import ShotThemes from './ShotThemes.astro';
+import { t, type Lang } from '../i18n';
+import { SHOT_THEMES, DEFAULT_SHOT_THEME } from '../shots';
+
+interface Props {
+  lang: Lang;
+  name: string;
+  alt: string;
+  eager?: boolean;
+  caption?: string;
+  captionEnd?: boolean;
+  themeSwitch?: boolean;
+  fallbackShot?: string;
+}
+
+const { lang, name, alt, eager = false, caption, captionEnd = false, themeSwitch = false, fallbackShot } = Astro.props;
+const shotName = fallbackShot ?? name;
+const s = t(lang);
+
+const publicDir = join(process.cwd(), 'public');
+const resolveAsset = (theme: string, file: string): string | null => {
+  const candidates =
+    lang === 'fr'
+      ? [
+          `/videos/fr/${theme}/${file}`,
+          `/videos/en/${theme}/${file}`,
+          `/videos/fr/${DEFAULT_SHOT_THEME}/${file}`,
+          `/videos/en/${DEFAULT_SHOT_THEME}/${file}`,
+          `/videos/fr/${file}`,
+          `/videos/en/${file}`,
+        ]
+      : [
+          `/videos/en/${theme}/${file}`,
+          `/videos/en/${DEFAULT_SHOT_THEME}/${file}`,
+          `/videos/en/${file}`,
+        ];
+  for (const rel of candidates) {
+    if (existsSync(join(publicDir, rel))) return rel;
+  }
+  return null;
+};
+
+type ModeAssets = { mp4: string; poster: string };
+type ThemeVideoMap = Record<string, { light: ModeAssets; dark: ModeAssets }>;
+
+const videoMap: ThemeVideoMap = {};
+let hasVideo = false;
+for (const theme of SHOT_THEMES) {
+  const lightMp4 = resolveAsset(theme, `${name}-light.mp4`);
+  const lightPoster = resolveAsset(theme, `${name}-light.webp`);
+  const darkMp4 = resolveAsset(theme, `${name}-dark.mp4`) ?? lightMp4;
+  const darkPoster = resolveAsset(theme, `${name}-dark.webp`) ?? lightPoster;
+  if (lightMp4 || darkMp4) {
+    hasVideo = true;
+    videoMap[theme] = {
+      light: { mp4: lightMp4 ?? '', poster: lightPoster ?? '' },
+      dark: { mp4: darkMp4 ?? '', poster: darkPoster ?? '' },
+    };
+  }
+}
+
+// Resolve the existing static screenshot variants (same logic as Shot.astro)
+// so the thumbnail stays informative and respects the 4-theme switcher.
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/screens/*/*/*.png', { eager: true });
+const at = (l: string, theme: string, mode: string) =>
+  files[`../assets/screens/${l}/${theme}/${shotName}-${mode}.png`]?.default;
+const find = (theme: string, mode: string) =>
+  at(lang, theme, mode) ?? at('en', theme, mode) ?? at(lang, DEFAULT_SHOT_THEME, mode) ?? at('en', DEFAULT_SHOT_THEME, mode);
+
+const sizes = '(min-width: 74rem) 70rem, 94vw';
+const options = { format: 'webp' as const, quality: 82, widths: [640, 1024, 1440, 1920, 2560] };
+
+const variants = hasVideo
+  ? (
+      await Promise.all(
+        SHOT_THEMES.map(async (variant) => {
+          const lightSrc = find(variant, 'light');
+          const darkSrc = find(variant, 'dark');
+          const light = lightSrc ? await getImage({ src: lightSrc, ...options }) : null;
+          const dark = darkSrc ? await getImage({ src: darkSrc, ...options }) : null;
+          const main = light ?? dark;
+          return main ? { theme: variant, light, dark, main, probe: lightSrc ?? darkSrc } : null;
+        }),
+      )
+    ).filter((v) => v !== null)
+  : [];
+
+const probe = variants[0]?.probe;
+const width = probe ? Math.round(probe.width / 2) : 1280;
+const height = probe ? Math.round(probe.height / 2) : 800;
+---
+
+{
+  hasVideo && variants.length ? (
+    <figure class:list={['demo-video', { 'with-switch': themeSwitch }]} data-close={s.shot.close} data-close-label={s.shot.closeLabel}>
+      <button
+        type="button"
+        class="video-trigger"
+        aria-label={`${s.video.play}: ${alt}`}
+        aria-haspopup="dialog"
+        data-alt={alt}
+        data-videos={JSON.stringify(videoMap)}
+      >
+        {variants.map((v) => (
+          <picture class="variant" data-shot={v.theme}>
+            {v.light && v.dark && (
+              <source
+                type="image/webp"
+                data-shot-mode="dark"
+                media="(prefers-color-scheme: dark)"
+                srcset={v.dark.srcSet.attribute}
+                sizes={sizes}
+              />
+            )}
+            <img
+              src={v.main.src}
+              srcset={v.main.srcSet.attribute}
+              sizes={sizes}
+              alt={alt}
+              width={width}
+              height={height}
+              loading={eager && v.theme === DEFAULT_SHOT_THEME ? 'eager' : 'lazy'}
+              fetchpriority={eager && v.theme === DEFAULT_SHOT_THEME ? 'high' : undefined}
+              decoding="async"
+            />
+          </picture>
+        ))}
+        <span class="play-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor">
+            <path d="M8.5 5.5v13l10.5-6.5L8.5 5.5Z" />
+          </svg>
+        </span>
+      </button>
+      {themeSwitch && (
+        <div class="switch">
+          <ShotThemes lang={lang} />
+        </div>
+      )}
+      {caption && <figcaption class:list={{ end: captionEnd }}>{caption}</figcaption>}
+    </figure>
+  ) : (
+    <Shot lang={lang} name={shotName} alt={alt} caption={caption} captionEnd={captionEnd} themeSwitch={themeSwitch} eager={eager} />
+  )
+}
+
+<script>
+  import { DEFAULT_SHOT_THEME } from '../shots';
+
+  const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+
+  function currentMode(): 'light' | 'dark' {
+    const manual = document.documentElement.dataset.theme;
+    if (manual === 'light' || manual === 'dark') return manual;
+    return darkQuery.matches ? 'dark' : 'light';
+  }
+
+  let dialog: HTMLDialogElement | null = null;
+  let videoEl: HTMLVideoElement | null = null;
+  let closeBtn: HTMLButtonElement | null = null;
+
+  function ensureDialog(): HTMLDialogElement {
+    if (dialog) return dialog;
+    dialog = document.createElement('dialog');
+    dialog.className = 'video-viewer';
+
+    closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'video-close';
+    closeBtn.addEventListener('click', (event) => {
+      event.stopPropagation();
+      dialog?.close();
+    });
+
+    videoEl = document.createElement('video');
+    videoEl.controls = true;
+    videoEl.loop = true;
+    videoEl.muted = true;
+    videoEl.playsInline = true;
+    videoEl.width = 1408;
+    videoEl.height = 976;
+    videoEl.addEventListener('click', (event) => event.stopPropagation());
+
+    dialog.append(closeBtn, videoEl);
+    dialog.addEventListener('click', () => dialog?.close());
+    dialog.addEventListener('close', () => {
+      if (!videoEl) return;
+      videoEl.pause();
+      videoEl.replaceChildren();
+      videoEl.removeAttribute('poster');
+      videoEl.load();
+    });
+    document.body.appendChild(dialog);
+    return dialog;
+  }
+
+  type ModeAssets = { mp4: string; poster: string };
+  type ThemeVideoMap = Record<string, { light: ModeAssets; dark: ModeAssets }>;
+
+  for (const figure of document.querySelectorAll<HTMLElement>('.demo-video')) {
+    const trigger = figure.querySelector<HTMLButtonElement>('.video-trigger');
+    if (!trigger) continue;
+
+    trigger.addEventListener('click', () => {
+      const viewer = ensureDialog();
+      if (!videoEl) return;
+
+      let map: ThemeVideoMap = {};
+      try {
+        map = JSON.parse(trigger.dataset.videos || '{}') as ThemeVideoMap;
+      } catch {
+        return;
+      }
+
+      const appTheme = document.documentElement.dataset.shotTheme || DEFAULT_SHOT_THEME;
+      const mode = currentMode();
+      const assets = (map[appTheme] ?? map[DEFAULT_SHOT_THEME] ?? Object.values(map)[0])?.[mode];
+      if (!assets?.mp4) return;
+
+      viewer.setAttribute('aria-label', trigger.dataset.alt || '');
+      if (closeBtn) {
+        closeBtn.textContent = figure.dataset.close || 'Close';
+        closeBtn.setAttribute('aria-label', figure.dataset.closeLabel || closeBtn.textContent);
+      }
+
+      const source = document.createElement('source');
+      source.src = assets.mp4;
+      source.type = 'video/mp4';
+
+      if (assets.poster) videoEl.poster = assets.poster;
+      videoEl.replaceChildren(source);
+      videoEl.load();
+      viewer.showModal();
+      void videoEl.play().catch(() => {});
+    });
+  }
+</script>
+
+<style>
+  :global(:where(.demo-video)) {
+    margin: 0;
+  }
+  .with-switch {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+  .with-switch > .video-trigger {
+    grid-column: 1 / -1;
+  }
+  .switch {
+    margin-top: 0.8rem;
+  }
+  .with-switch figcaption.end {
+    justify-self: end;
+  }
+  @media (max-width: 40rem) {
+    .with-switch {
+      grid-template-columns: 1fr;
+    }
+    .with-switch figcaption.end {
+      justify-self: start;
+      text-align: left;
+    }
+  }
+  .variant {
+    display: none;
+  }
+  .variant[data-shot='clean'] {
+    display: block;
+  }
+  :global(:root[data-shot-theme]) .variant[data-shot='clean'] {
+    display: none;
+  }
+  :global(:root[data-shot-theme='clean']) .variant[data-shot='clean'],
+  :global(:root[data-shot-theme='regular']) .variant[data-shot='regular'],
+  :global(:root[data-shot-theme='geek']) .variant[data-shot='geek'],
+  :global(:root[data-shot-theme='minimal']) .variant[data-shot='minimal'] {
+    display: block;
+  }
+
+  .video-trigger {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    border-radius: 12px;
+  }
+  .video-trigger:focus-visible {
+    outline: 3px solid var(--accent, currentColor);
+    outline-offset: 4px;
+  }
+  .video-trigger img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--shot-border);
+    box-shadow: 0 30px 60px -30px rgba(20, 40, 24, 0.45);
+  }
+
+  /* Translucent circular Play button centered over the static screenshot. */
+  .play-badge {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: clamp(4.2rem, 7.5vw, 5.4rem);
+    height: clamp(4.2rem, 7.5vw, 5.4rem);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(27, 40, 30, 0.42);
+    border: 2px solid rgba(247, 243, 232, 0.78);
+    color: rgba(247, 243, 232, 0.94);
+    box-shadow: 0 12px 32px rgba(11, 20, 13, 0.34);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition:
+      transform 160ms ease,
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+  .play-badge svg {
+    width: 46%;
+    height: 46%;
+    transform: translateX(2px);
+  }
+  .video-trigger:hover .play-badge,
+  .video-trigger:focus-visible .play-badge {
+    transform: scale(1.07);
+    background: rgba(46, 70, 48, 0.72);
+    border-color: #f7f3e8;
+    color: #f7f3e8;
+  }
+
+  figcaption {
+    margin: 0.9rem 0.25rem 0;
+    max-width: 44rem;
+    color: var(--ink-2);
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  figcaption.end {
+    margin-left: auto;
+    text-align: right;
+  }
+
+  /* Full-size modal video player */
+  :global(.video-viewer) {
+    max-width: none;
+    max-height: none;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 3.4rem 2vw 2vh;
+    border: 0;
+    background: transparent;
+  }
+  :global(.video-viewer[open]) {
+    display: grid;
+    place-items: center;
+  }
+  :global(.video-viewer::backdrop) {
+    background: rgba(12, 20, 14, 0.88);
+  }
+  :global(.video-viewer video) {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(74rem, 94vw);
+    max-height: 88vh;
+    border-radius: 12px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+    background: #111813;
+  }
+  :global(.video-close) {
+    position: fixed;
+    top: 0.85rem;
+    right: 1rem;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid rgba(242, 245, 239, 0.3);
+    border-radius: 999px;
+    background: rgba(17, 24, 19, 0.78);
+    color: #f2f5ef;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  :global(.video-close:hover) {
+    background: rgba(17, 24, 19, 0.95);
+    border-color: rgba(242, 245, 239, 0.65);
+  }
+  :global(.video-close:focus-visible) {
+    outline: 2px solid #f2f5ef;
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.video-viewer[open] video) {
+      animation: video-grow 160ms ease-out;
+    }
+    @keyframes video-grow {
+      from {
+        transform: scale(0.96);
+        opacity: 0.6;
+      }
+    }
+  }
+</style>

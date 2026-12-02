@@ -244,6 +244,10 @@ const fr: Strings = {
     themes: 'Thème des captures d’écran',
     themeLabel: 'Thème de l’app',
   },
+  video: {
+    play: 'Lire la vidéo de démonstration',
+    pause: 'Mettre la vidéo en pause',
+  },
   notFound: {
     title: 'Page introuvable',
     lead: 'Cette page n’existe pas, ou a changé d’adresse.',

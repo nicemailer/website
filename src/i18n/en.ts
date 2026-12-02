@@ -243,6 +243,10 @@ export default {
     themes: 'Theme of the screenshots',
     themeLabel: 'App theme',
   },
+  video: {
+    play: 'Play demo video',
+    pause: 'Pause demo video',
+  },
   notFound: {
     title: 'Page not found',
     lead: 'This page does not exist, or has moved.',

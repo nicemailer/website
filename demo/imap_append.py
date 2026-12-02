@@ -35,7 +35,13 @@ def main() -> None:
     # Python 3.13+ also enforces RFC 5280 details the test authority lacks
     # (an Authority Key Identifier); the chain itself is still verified.
     ctx.verify_flags &= ~ssl.VERIFY_X509_STRICT
-    imap = imaplib.IMAP4_SSL(args.host, args.port, ssl_context=ctx)
+    try:
+        imap = imaplib.IMAP4_SSL(args.host, args.port, ssl_context=ctx, timeout=30)
+    except OSError as exc:
+        raise SystemExit(
+            f"Could not connect to test IMAP server {args.host}:{args.port} ({exc}). "
+            f"Try restarting it: make -C ../niceMailer imap-down imap-up"
+        ) from exc
     imap.login(args.user, args.password)
 
     existing = set()
