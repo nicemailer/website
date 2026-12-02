@@ -19,7 +19,7 @@ Your settings are in `~/.config/nicemailer/`, and your passwords in the macOS Ke
 
 ## The raw emails never change
 
-Each email is written once, under a name computed from its content, and never modified afterwards. Everything else NiceMailer stores can be rebuilt from these files: the text, the search index, even what an improved version of NiceMailer will learn to read in them. Your email outlives any version of the app.
+Each email is written once, under a name computed from its content, and never modified afterwards. Everything else NiceMailer stores can be rebuilt from these files: the text, the search index, even what an improved version of NiceMailer will learn to read in them. Your email outlives any version of the app. For the engineering details (SHA-256, `zstd`, `F_FULLFSYNC`, garbage collection), see [Why NiceMailer stores your email in immutable local files](/blog/immutable-local-email-storage/).
 
 ## Back it up
 
