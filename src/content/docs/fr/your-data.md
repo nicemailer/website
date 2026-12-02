@@ -1,5 +1,6 @@
 ---
 title: Vos données et sauvegardes
+seoTitle: "Stockage local des mails et sauvegarde Mac"
 description: Où votre mail est rangé sur votre Mac, comment le sauvegarder, et comment ouvrir une autre boîte.
 order: 9
 ---

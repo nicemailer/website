@@ -1,5 +1,6 @@
 ---
 title: AI and AI agents
+seoTitle: "Built-in AI & MCP Server for Claude"
 description: Turn on the AI assistant, see what it can do, and connect Claude Desktop or Claude Code to your mailbox.
 order: 8
 ---

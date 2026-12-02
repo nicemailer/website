@@ -1,0 +1,39 @@
+# NiceMailer
+
+> NiceMailer is a free and open-source (GNU AGPLv3) native email client for macOS (Apple Silicon, macOS 14 Sonoma or later). It stays instant even with hundreds of thousands of emails, screens unknown senders in Quarantine before they reach your Inbox, stores every email locally on your Mac in immutable files, removes tracking pixels, and includes optional AI features plus a built-in read/draft-only MCP server for Claude Desktop and Claude Code.
+
+## Key facts
+
+- **Platform**: macOS 14 Sonoma or later, Apple Silicon (M1 and later).
+- **License & price**: Free and open source under the GNU AGPLv3 (`https://github.com/nicemailer/nicemailer`).
+- **Protocols & providers**: Any IMAP/SMTP provider (Gmail, iCloud, Fastmail, Outlook.com, Microsoft 365, Infomaniak, European ISPs, corporate servers).
+- **Performance**: 2 ms to open a folder or filter 400,000 emails down to real people; 36 s to import a 10 GB / 45,000-email mbox archive (measured on a MacBook Pro M1).
+- **Privacy**: Zero telemetry, no account to create, tracking pixels stripped on arrival, remote images blocked by default, phishing checks, all mail stored locally on your Mac.
+- **Workflow**: Quarantine for unknown senders (decide once per sender: Inbox, Paperwork, Newsletters, or Ban), Inbox / Archive / Todo / Waiting, keyboard-first shortcuts inspired by Vim, instant multi-account filtering, unified attachment browser, deep links (`nicemailer://m/...`) for Obsidian/Notion/Apple Notes.
+- **AI & MCP**: Off by default; optional local/user-configured AI summaries, translations, reply drafts, and routing suggestions; built-in MCP server (read and drafts only) for Claude Desktop and Claude Code.
+- **Languages**: Available in 18+ languages (website in English and French).
+- **Author**: Achille Berès (independent developer in France).
+
+## Main pages
+
+- [Home (English)](https://nicemailer.org/): Overview, benchmarks, workflow pillars, and FAQ.
+- [Accueil (Français)](https://nicemailer.org/fr/): Présentation en français.
+- [Features](https://nicemailer.org/features/): Complete list of NiceMailer features.
+- [Privacy](https://nicemailer.org/privacy/): Every network connection the app makes and what stays on your Mac.
+- [Changelog](https://nicemailer.org/changelog/): Release notes, release by release (also available as [RSS](https://nicemailer.org/changelog.xml)).
+
+## Documentation
+
+- [Documentation Index](https://nicemailer.org/docs/): All pages of the user guide.
+- [Install NiceMailer](https://nicemailer.org/docs/install/): Download, Homebrew installation, first launch, and updates.
+- [Add your account](https://nicemailer.org/docs/add-an-account/): Connect an IMAP mailbox, including read-only "Only look for now" mode.
+- [Gmail, iCloud, Fastmail](https://nicemailer.org/docs/app-passwords/): Creating app passwords for two-factor accounts.
+- [Moving to NiceMailer](https://nicemailer.org/docs/moving-to-nicemailer/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
+- [The workflow](https://nicemailer.org/docs/workflow/): Quarantine, Inbox, Archive, Todo, Waiting, and deciding once per sender.
+- [Keyboard shortcuts](https://nicemailer.org/docs/keyboard/): Vim-inspired daily shortcuts.
+- [Search and filters](https://nicemailer.org/docs/search/): Instant full-text and attribute filtering across accounts.
+- [Reading and writing](https://nicemailer.org/docs/reading-and-writing/): Folded quotes/signatures, one-key extraction, tracker removal, and composing.
+- [Attachments](https://nicemailer.org/docs/attachments/): Unified attachment browser, Quick Look previews, and batch zip export.
+- [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal) and customization.
+- [AI and AI agents](https://nicemailer.org/docs/ai/): Optional AI assistant and built-in MCP server for Claude Desktop and Claude Code.
+- [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.

@@ -1,5 +1,6 @@
 ---
 title: Gmail, iCloud, Fastmail
+seoTitle: "Mots de passe d'application Gmail, iCloud, Fastmail"
 description: Créer en quelques minutes le mot de passe d'application que demandent Gmail, iCloud et Fastmail.
 order: 2.5
 ---

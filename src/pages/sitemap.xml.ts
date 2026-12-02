@@ -6,7 +6,19 @@
 // pages, all known here, and one dependency less.
 import type { APIRoute } from 'astro';
 import { docsOf, slugOf } from '../docs';
-import { href } from '../i18n';
+import { lastModified } from '../git';
+import { href, type Lang } from '../i18n';
+
+function sourcesFor(lang: Lang, path: string): string[] {
+  if (path === '/') return [`src/i18n/${lang}.ts`, 'src/components/Home.astro'];
+  if (path === '/features/') return [`src/content/pages/${lang}/features.md`];
+  if (path === '/privacy/') return [`src/content/pages/${lang}/privacy.md`];
+  if (path === '/changelog/') return ['src/changelog.md', `src/i18n/${lang}.ts`];
+  if (path === '/docs/') return [`src/content/docs/${lang}`, `src/i18n/${lang}.ts`];
+  const m = path.match(/^\/docs\/(.+)\/$/);
+  if (m) return [`src/content/docs/${lang}/${m[1]}.md`, `src/content/docs/${lang}/${m[1]}.mdx`];
+  return [];
+}
 
 export const GET: APIRoute = async ({ site }) => {
   const paths = ['/', '/features/', '/docs/', '/changelog/', '/privacy/'];
@@ -20,7 +32,18 @@ export const GET: APIRoute = async ({ site }) => {
       `    <xhtml:link rel="alternate" hreflang="en" href="${en}"/>\n` +
       `    <xhtml:link rel="alternate" hreflang="fr" href="${fr}"/>\n` +
       `    <xhtml:link rel="alternate" hreflang="x-default" href="${en}"/>\n`;
-    return [en, fr].map((loc) => `  <url>\n    <loc>${loc}</loc>\n${alternates}  </url>`).join('\n');
+    return (
+      [
+        { lang: 'en' as const, loc: en },
+        { lang: 'fr' as const, loc: fr },
+      ]
+        .map(({ lang, loc }) => {
+          const mod = lastModified(...sourcesFor(lang, path));
+          const lastmod = mod ? `    <lastmod>${mod}</lastmod>\n` : '';
+          return `  <url>\n    <loc>${loc}</loc>\n${lastmod}${alternates}  </url>`;
+        })
+        .join('\n')
+    );
   });
 
   const body =

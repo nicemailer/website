@@ -1,5 +1,6 @@
 ---
 title: Fonctionnalités
+seoTitle: "Fonctionnalités : client mail Mac rapide et privé"
 description: Tout ce qui rend NiceMailer rapide, reposant et sécurisant.
 ---
 

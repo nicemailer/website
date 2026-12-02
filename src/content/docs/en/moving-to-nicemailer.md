@@ -1,5 +1,6 @@
 ---
 title: Moving to NiceMailer
+seoTitle: "Import Mail from Apple Mail, Gmail & Thunderbird"
 description: Recover all your email, from your current accounts and from the archives of the ones you closed.
 order: 3
 ---

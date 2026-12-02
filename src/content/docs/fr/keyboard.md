@@ -1,5 +1,6 @@
 ---
 title: Les raccourcis clavier
+seoTitle: "Raccourcis clavier inspirés de Vim"
 description: Les raccourcis de tous les jours. Appuyez sur ? dans l'application pour les voir tous.
 order: 5
 ---

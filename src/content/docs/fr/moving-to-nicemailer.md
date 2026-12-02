@@ -1,5 +1,6 @@
 ---
 title: Passer à NiceMailer
+seoTitle: "Importer vos mails (Apple Mail, Gmail, mbox)"
 description: Récupérer tous vos mails, ceux de vos comptes actuels et les archives de ceux que vous avez fermés.
 order: 3
 ---
