@@ -28,6 +28,7 @@
 - [Engineering Notes](https://nicemailer.org/blog/) / [Notes techniques](https://nicemailer.org/fr/blog/): Deep dives into NiceMailer's architecture and benchmarks.
   - [How we filter 400,000 emails in 2 ms on macOS](https://nicemailer.org/blog/filtering-400k-emails-in-2ms/) / [Comment filtrer 400 000 mails en 2 ms sur macOS](https://nicemailer.org/fr/blog/filtering-400k-emails-in-2ms/): Two-database SQLite split, WAL read pool, partial indexes on `thread`, adaptive unread query plans, FTS5 literal handling, `EXPLAIN QUERY PLAN` tests, `make bench`, and `make volume-test`.
   - [Why NiceMailer stores your email in immutable local files](https://nicemailer.org/blog/immutable-local-email-storage/) / [Pourquoi stocker ses mails dans des fichiers immuables en local](https://nicemailer.org/fr/blog/immutable-local-email-storage/): Content-addressed SHA-256 `.eml.zst` blobs, zstd level 9, macOS `F_FULLFSYNC` batch barriers, `mmap` for 150 MB emails, APFS single-level fanout, and RAII-pinned garbage collection.
+  - [Connecting an AI agent (MCP) to your mailbox without compromising security](https://nicemailer.org/blog/secure-mcp-email-agent/) / [Connecter un agent IA (MCP) à sa boîte mail sans compromettre la sécurité](https://nicemailer.org/fr/blog/secure-mcp-email-agent/): Prompt injection defense, macOS code-signature verification, fail-closed `MCP_ALLOWED` allowlist in the Rust core, blocking `~/.ssh`/`.env`/`~/Library` draft attachments, and per-source socket rate limits.
 
 ## Documentation
 

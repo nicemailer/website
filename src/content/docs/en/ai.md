@@ -69,6 +69,6 @@ In NiceMailer, open the menu **NiceMailer › AI Agents**:
 
 ### What an agent may do
 
-An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts to review and send yourself. It **cannot send, move, mark, delete or unsubscribe**. These limits are enforced by NiceMailer's core, not by the agent, and are not a setting an agent could change. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…).
+An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts to review and send yourself. It **cannot send, move, mark, delete or unsubscribe**. These limits are enforced by NiceMailer's core, not by the agent, and are not a setting an agent could change. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…). For the engineering details, see [Connecting an AI agent (MCP) to your mailbox without compromising security](/blog/secure-mcp-email-agent/).
 
 Keep in mind that the AI app sends what it reads to its own provider, under that provider's terms.
