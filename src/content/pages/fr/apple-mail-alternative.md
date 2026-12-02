@@ -32,7 +32,20 @@ Là où Apple Mail s'appuie sur Spotlight et finit par s'essouffler sur les gros
 | Afficher toutes les listes d'un compte IMAP de 100 000 mails au premier ajout | **20 s** |
 | Importer une archive `mbox` de 10 Go et 45 000 mails | **36 s** |
 
-Tous les filtres se combinent instantanément sur l'ensemble de vos comptes : texte intégral, date (« après 1/10/2026 », « il y a plus de 6 mois »), expéditeur, destinataire, non lus, pièces jointes, personne ou robot, tag ou groupe de contacts. Et chaque filtre peut être inversé.
+## Une recherche beaucoup plus rapide et précise
+
+La recherche est souvent ce qui finit par faire quitter Apple Mail. Comme elle repose sur Spotlight, elle marque un temps d'arrêt sur les grosses boîtes, rate parfois un message pourtant bien présent, et rend pénible toute requête un peu fine dès qu'on veut croiser plusieurs critères ou exclure du bruit.
+
+NiceMailer maintient son propre index local et répond instantanément sur l'ensemble de vos comptes et archives, même hors ligne :
+
+- **Chercher partout en une touche (<kbd>/</kbd>).** NiceMailer cherche dans l'objet, l'expéditeur, les destinataires et tout le texte (hors corbeille, spam et bannis), par début de mot et sans tenir compte des accents (`factur` trouve « facture » et « factures »). Un tiret exclut un terme (`renouvellement -facture`).
+- **Combiner des filtres précis (<kbd>f</kbd>).** Empilez autant de critères que voulu, affichés en pastilles : **De…**, **À…** ou **Avec…** (une personne ou un domaine entier `@acme.fr`), **Sujet…**, **Texte…**, **Non lus**, **Drapeau**, **Pièce jointe**, **Avec ma réponse**, **Mon dernier mot** (toutes les conversations à relancer), **Tag…** et **Groupe…**.
+- **Inverser n'importe quel filtre.** Ajoutez un tiret devant une valeur (`-@boutique.fr`) ou choisissez son contraire pour écarter exactement ce qui pollue vos résultats — par exemple tous les mails qui mentionnent `acme.fr`, mais qui ne viennent ni ne partent d'`@acme.fr`.
+- **Séparer les humains des robots en 2 ms.** Le filtre **Humain** écarte instantanément des années de notifications automatiques et de newsletters pour ne garder que vos échanges avec de vraies personnes, même dans 400 000 mails.
+- **Taper les dates naturellement.** `1/10/2026`, `3s`, `6m`, `2 ans`, « avant » ou « après » : deux bornes découpent immédiatement un trimestre ou une année.
+- **Tout l'historique d'une personne en un raccourci.** <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> affiche tous les mails d'un expéditeur, dans tous vos comptes et dossiers.
+
+Voir le guide complet [Recherche et filtres](/fr/docs/search/).
 
 ## Des conversations enfin lisibles
 
@@ -67,7 +80,8 @@ Voir le guide complet [Pièces jointes](/fr/docs/attachments/).
 
 | | Apple Mail | NiceMailer |
 | --- | --- | --- |
-| **Grosses boîtes (100 000+ mails)** | Ralentissements et recherche Spotlight parfois incomplète | Instantané (2 ms), testé sur 400 000 mails |
+| **Grosses boîtes (100 000+ mails)** | Ralentissements et réindexations lourdes | Instantané (2 ms), testé sur 400 000 mails |
+| **Recherche & filtres** | Dépendant de Spotlight, parfois lent ou incomplet | Index dédié ultra-rapide, filtres combinables et inversables, filtre Humain/Robot |
 | **Rendu des conversations** | Citations empilées, signatures répétées, fils lourds | Seul ce que chaque message ajoute ; le reste replié à une touche |
 | **Pièces jointes** | Fichiers incrustés, logos mêlés aux vrais documents, pas de vue globale | Écran Fichiers (<kbd>;</kbd> <kbd>F</kbd>) sans doublons ni logos, Coup d'œil, export zip |
 | **Nouveaux expéditeurs** | Tout arrive dans la boîte de réception | [Quarantaine](/fr/docs/workflow/) : une décision unique par expéditeur |

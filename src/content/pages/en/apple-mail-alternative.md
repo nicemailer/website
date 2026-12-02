@@ -32,7 +32,20 @@ Instead of relying on Spotlight, NiceMailer maintains its own local index. Measu
 | Load every list of a 100,000-email IMAP account on first sync | **20 s** |
 | Import a 10 GB mbox archive of 45,000 emails | **36 s** |
 
-Every filter combines instantly across all your accounts: full text, date ("after 1/10/2026", "older than 6 months"), sender, recipient, unread, attachments, person or robot, tag, or contact group. Any filter can be inverted.
+## Much faster, far more precise search
+
+Search is often the final straw with Apple Mail. Because it relies on Spotlight, it hesitates on large mailboxes, occasionally fails to surface an email you know is there, and turns multi-criteria queries or exclusions into a chore.
+
+NiceMailer builds its own dedicated local index and responds instantly across all your accounts and archives, even offline:
+
+- **Search everywhere in one key (<kbd>/</kbd>).** NiceMailer searches subject, sender, recipients, and full body text (excluding trash, spam, and banned senders), matching word prefixes and ignoring accents (`factur` finds "facture" and "factures"). Prefix any word with a dash to exclude it (`renewal -invoice`).
+- **Stack precise filters (<kbd>f</kbd>).** Combine as many criteria as you need, shown as removable chips: **From…**, **To…**, or **With…** (a person or a whole domain like `@acme.com`), **Subject…**, **Text…**, **Unread**, **Flagged**, **With attachments**, **With my reply**, **My last word** (every thread waiting on someone else), **Tag…**, and **Group…**.
+- **Invert any filter.** Put a dash before any value (`-@shop.com`) or pick its opposite to strip out noise — for example, every email that mentions `acme.com`, but is neither from nor to `@acme.com`.
+- **Separate humans from robots in 2 ms.** The **Human** filter instantly strips away years of automated notifications and newsletters to leave only conversations with real people, even across 400,000 emails.
+- **Type dates the way you think of them.** `1/10/2026`, `3w`, `6m`, `2 years`, "after" or "before": two bounds immediately narrow down a quarter or a year.
+- **Every email from a person in one shortcut.** <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> shows the full history with a sender across all your accounts and folders.
+
+See the full [Search and filters](/docs/search/) guide.
 
 ## Conversations you can actually read
 
@@ -67,7 +80,8 @@ See the full [Attachments](/docs/attachments/) guide.
 
 | | Apple Mail | NiceMailer |
 | --- | --- | --- |
-| **Large mailboxes (100,000+ emails)** | Slowdowns and unreliable Spotlight search | Instant (2 ms), benchmarked on 400,000 emails |
+| **Large mailboxes (100,000+ emails)** | Slowdowns and heavy re-indexing | Instant (2 ms), benchmarked on 400,000 emails |
+| **Search & filters** | Spotlight-dependent, often slow or incomplete | Dedicated instant index, composable & invertible filters, Human/Robot filter |
 | **Conversation rendering** | Stacked quotes, repeated signatures, noisy threads | Shows only what each message adds; the rest one key away |
 | **Attachments** | Inline clutter, logos mixed with real files, no unified view | Dedicated Files view (<kbd>;</kbd> <kbd>F</kbd>), deduplicated, Quick Look, zip export |
 | **Unknown senders** | Everything lands in your inbox | [Quarantine](/docs/workflow/): decide once per sender |
