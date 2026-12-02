@@ -14,6 +14,7 @@ function sourcesFor(lang: Lang, path: string): string[] {
   if (path === '/features/') return [`src/content/pages/${lang}/features.md`];
   if (path === '/privacy/') return [`src/content/pages/${lang}/privacy.md`];
   if (path === '/apple-mail-alternative/') return [`src/content/pages/${lang}/apple-mail-alternative.md`];
+  if (path === '/hey-alternative/') return [`src/content/pages/${lang}/hey-alternative.md`];
   if (path === '/changelog/') return ['src/changelog.md', `src/i18n/${lang}.ts`];
   if (path === '/docs/') return [`src/content/docs/${lang}`, `src/i18n/${lang}.ts`];
   const m = path.match(/^\/docs\/(.+)\/$/);
@@ -22,7 +23,7 @@ function sourcesFor(lang: Lang, path: string): string[] {
 }
 
 export const GET: APIRoute = async ({ site }) => {
-  const paths = ['/', '/features/', '/apple-mail-alternative/', '/docs/', '/changelog/', '/privacy/'];
+  const paths = ['/', '/features/', '/apple-mail-alternative/', '/hey-alternative/', '/docs/', '/changelog/', '/privacy/'];
   for (const doc of await docsOf('en')) paths.push(`/docs/${slugOf(doc)}/`);
 
   const url = (path: string) => new URL(path, site).href;

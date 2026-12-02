@@ -210,6 +210,7 @@ export default {
   },
   footer: {
     appleMailAlternative: 'Apple Mail alternative',
+    heyAlternative: 'HEY alternative',
     issues: 'Report a problem',
     license: 'Made in France. Free software under the GNU AGPLv3.',
     noTracking: 'This site has no cookies, no analytics and no tracking.',
