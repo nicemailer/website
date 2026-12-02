@@ -1,5 +1,6 @@
 ---
 title: Le workflow
+seoTitle: "Quarantaine et workflow mail apaisé (IMAP)"
 description: Où va le mail, et pourquoi. Quarantaine, Inbox, Archive, Todo, Waiting, et une décision par expéditeur.
 order: 4
 ---

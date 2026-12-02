@@ -15,6 +15,7 @@ import Shot from './Shot.astro';
 import ShotThemes from './ShotThemes.astro';
 import { t, type Lang } from '../i18n';
 import { SHOT_THEMES, DEFAULT_SHOT_THEME } from '../shots';
+import { lastModified } from '../git';
 
 interface Props {
   lang: Lang;
@@ -102,11 +103,31 @@ const variants = hasVideo
 const probe = variants[0]?.probe;
 const width = probe ? Math.round(probe.width / 2) : 1280;
 const height = probe ? Math.round(probe.height / 2) : 800;
+
+const primaryVideo = (videoMap[DEFAULT_SHOT_THEME] ?? Object.values(videoMap)[0])?.light;
+const videoUploadDate = primaryVideo?.mp4 ? lastModified(`public${primaryVideo.mp4}`) : undefined;
+const videoJsonLd =
+  hasVideo && primaryVideo?.mp4 && Astro.site
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        name: `NiceMailer — ${alt}`,
+        description: caption ?? alt,
+        contentUrl: new URL(primaryVideo.mp4, Astro.site).href,
+        thumbnailUrl: new URL(
+          primaryVideo.poster || (lang === 'fr' ? '/og-fr.png' : '/og.png'),
+          Astro.site,
+        ).href,
+        ...(videoUploadDate ? { uploadDate: videoUploadDate } : {}),
+        inLanguage: lang,
+      }
+    : null;
 ---
 
 {
   hasVideo && variants.length ? (
     <figure class:list={['demo-video', { 'with-switch': themeSwitch }]} data-close={s.shot.close} data-close-label={s.shot.closeLabel}>
+      {videoJsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(videoJsonLd)} />}
       <button
         type="button"
         class="video-trigger"

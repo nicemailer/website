@@ -1,5 +1,6 @@
 ---
 title: Features
+seoTitle: "Features: Fast, Private Mac Email Client"
 description: Everything NiceMailer does to keep your email fast, calm and safe.
 ---
 

@@ -2,6 +2,8 @@
 // The home page, in both languages (src/pages/index.astro, fr/index.astro).
 // It follows the pitch: what the app is, the proof, the three pillars, the
 // objections lifted (trying, moving, trusting), the questions, the button.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import Base from '../layouts/Base.astro';
 import DemoVideo from './DemoVideo.astro';
 import Download from './Download.astro';
@@ -9,6 +11,7 @@ import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { t, href, REPO, type Lang } from '../i18n';
 import { latestRelease } from '../release';
+import { DEFAULT_SHOT_THEME } from '../shots';
 
 interface Props {
   lang: Lang;
@@ -27,16 +30,31 @@ const portraits = import.meta.glob<{ default: ImageMetadata }>('../assets/author
 const photo = Object.values(portraits)[0]?.default;
 
 const pageUrl = new URL(href(lang, '/'), Astro.site).href;
+const ogImageUrl = new URL(lang === 'fr' ? '/og-fr.png' : '/og.png', Astro.site).href;
+const screenshotUrls = ['reading', 'speed', 'calm']
+  .map((slot) => `/videos/${lang}/${DEFAULT_SHOT_THEME}/${slot}-light.webp`)
+  .filter((rel) => existsSync(join(process.cwd(), 'public', rel)))
+  .map((rel) => new URL(rel, Astro.site).href);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'SoftwareApplication',
+      '@type': 'WebSite',
+      '@id': `${pageUrl}#website`,
       name: 'NiceMailer',
       url: pageUrl,
       description: s.meta.description,
+      inLanguage: lang,
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'NiceMailer',
+      url: pageUrl,
+      image: ogImageUrl,
+      screenshot: screenshotUrls.length ? screenshotUrls : [ogImageUrl],
+      description: s.meta.description,
       applicationCategory: 'CommunicationApplication',
-      operatingSystem: 'macOS 14 or later (Apple Silicon)',
+      operatingSystem: s.download.requirements,
       ...(release.version ? { softwareVersion: release.version } : {}),
       downloadUrl: release.url,
       license: 'https://www.gnu.org/licenses/agpl-3.0.html',
@@ -44,7 +62,7 @@ const jsonLd = {
       offers: {
         '@type': 'Offer',
         price: '0',
-        priceCurrency: 'USD',
+        priceCurrency: lang === 'fr' ? 'EUR' : 'USD',
       },
       author: {
         '@type': 'Person',
@@ -72,7 +90,10 @@ const jsonLd = {
 <Base lang={lang} title={s.meta.title} description={s.meta.description}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="hero wrap">
-    <h1>{s.hero.title}</h1>
+    <h1>
+      <span class="hero-eyebrow">{s.hero.eyebrow}</span>{' '}
+      {s.hero.title}
+    </h1>
     <p class="lead">{s.hero.lead}</p>
     <Download lang={lang} />
     <div class="hero-shot">
@@ -193,6 +214,15 @@ const jsonLd = {
     font-size: clamp(2.6rem, 7.2vw, 5.4rem);
     letter-spacing: -0.035em;
     max-width: 14ch;
+  }
+  .hero-eyebrow {
+    display: block;
+    font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    line-height: 1.4;
+    color: var(--ink-2);
+    margin-bottom: 0.85rem;
   }
   .lead {
     margin-top: 1.4rem;

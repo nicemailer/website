@@ -1,5 +1,6 @@
 ---
 title: Privacy
+seoTitle: "Privacy: Local-First Mac Email, Zero Telemetry"
 description: What NiceMailer sends, to whom, and when. The short answer is nothing about you, to nobody, unless you ask.
 ---
 

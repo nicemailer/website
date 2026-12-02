@@ -1,5 +1,6 @@
 ---
 title: Confidentialité
+seoTitle: "Confidentialité : mail local, zéro télémétrie"
 description: Ce que NiceMailer envoie, à qui, et quand. En bref, rien sur vous, à personne, sauf si vous le demandez.
 ---
 

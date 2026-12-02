@@ -1,5 +1,6 @@
 ---
 title: Keyboard shortcuts
+seoTitle: "Vim-Inspired Keyboard Shortcuts for Email"
 description: The shortcuts you will use every day. Press ? in the app to see all of them.
 order: 5
 ---

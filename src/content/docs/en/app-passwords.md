@@ -1,5 +1,6 @@
 ---
 title: Gmail, iCloud, Fastmail
+seoTitle: "App Passwords for Gmail, iCloud & Fastmail"
 description: Create the app password that Gmail, iCloud and Fastmail ask for, in a few minutes.
 order: 2.5
 ---

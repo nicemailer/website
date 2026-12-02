@@ -1,5 +1,6 @@
 ---
 title: L'IA et les agents IA
+seoTitle: "IA intégrée et serveur MCP pour Claude"
 description: Activer l'assistant IA, voir ce qu'il sait faire, et brancher Claude Desktop ou Claude Code sur votre boîte.
 order: 8
 ---

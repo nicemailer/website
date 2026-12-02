@@ -3,7 +3,7 @@ import type { Strings } from './index';
 // Toutes les chaînes du site en français, avec la même forme que en.ts.
 const fr: Strings = {
   meta: {
-    title: 'NiceMailer : un client mail hyper rapide, reposant et sécurisant pour Mac',
+    title: 'NiceMailer : client mail rapide et libre pour Mac',
     description:
       'Client mail libre pour Mac. Hyper rapide, même avec énormément de mails. Tout reste en local. Votre IA intégrée, si vous le voulez.',
     ogAlt: 'NiceMailer, un client mail libre et gratuit pour Mac : son slogan à côté de l’Inbox.',
@@ -32,6 +32,7 @@ const fr: Strings = {
     copied: 'Copié',
   },
   hero: {
+    eyebrow: 'Client mail libre pour Mac',
     title: 'Rapide. Reposant. Sécurisant.',
     lead:
       'NiceMailer est un client mail pour Mac. Tout y est instantané, même avec des centaines de milliers de mails. Seules les personnes que vous avez choisies vont dans votre Inbox, et votre mail reste sur votre Mac : pour des décennies, sans rien sacrifier de votre vie privée.',
