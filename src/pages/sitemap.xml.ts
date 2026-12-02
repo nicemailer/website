@@ -17,6 +17,7 @@ function sourcesFor(lang: Lang, path: string): string[] {
   if (path === '/hey-alternative/') return [`src/content/pages/${lang}/hey-alternative.md`];
   if (path === '/superhuman-mimestream-spark-alternative/')
     return [`src/content/pages/${lang}/superhuman-mimestream-spark-alternative.md`];
+  if (path === '/thunderbird-alternative/') return [`src/content/pages/${lang}/thunderbird-alternative.md`];
   if (path === '/changelog/') return ['src/changelog.md', `src/i18n/${lang}.ts`];
   if (path === '/docs/') return [`src/content/docs/${lang}`, `src/i18n/${lang}.ts`];
   const m = path.match(/^\/docs\/(.+)\/$/);
@@ -31,6 +32,7 @@ export const GET: APIRoute = async ({ site }) => {
     '/apple-mail-alternative/',
     '/hey-alternative/',
     '/superhuman-mimestream-spark-alternative/',
+    '/thunderbird-alternative/',
     '/docs/',
     '/changelog/',
     '/privacy/',
