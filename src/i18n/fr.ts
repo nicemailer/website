@@ -218,6 +218,7 @@ const fr: Strings = {
     superhumanAlternative: 'vs Superhuman, Mimestream, Spark',
     thunderbirdAlternative: 'vs Thunderbird',
     rss: 'Flux RSS',
+    blog: 'Notes techniques',
     issues: 'Signaler un problème',
     license: 'NiceMailer est créé en France, sous licence libre GNU AGPLv3.',
     noTracking: 'Ce site n’a ni cookie, ni statistiques, ni pisteur.',
@@ -244,6 +245,15 @@ const fr: Strings = {
     lead: 'Ce qui change dans NiceMailer, version après version. « Unreleased » liste ce qui arrive dans la prochaine version.',
     rss: 'Suivre les versions par RSS',
     englishOnly: 'Les notes de version sont rédigées en anglais.',
+  },
+  blog: {
+    title: 'Notes techniques',
+    description: 'Architecture, plans d’exécution SQLite, benchmarks et choix techniques derrière NiceMailer.',
+    lead: 'Dans les coulisses de NiceMailer : modèle de données, plans SQLite, benchmarks réels et partis pris d’ingénierie.',
+    back: 'Tous les articles',
+    readingTime: (m: number) => `${m} min de lecture`,
+    ctaTitle: 'Tester NiceMailer sur votre propre boîte',
+    ctaLead: 'Gratuit et libre (AGPLv3) sur Mac. Ajoutez un compte en mode « Seulement regarder pour l’instant » pour mesurer la vitesse sans modifier un seul octet sur votre serveur.',
   },
   shot: {
     pending: 'Capture d’écran à venir',

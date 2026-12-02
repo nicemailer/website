@@ -23,7 +23,7 @@ NiceMailer est un client mail natif pour Mac, libre et gratuit (GNU AGPLv3), con
 
 ## Mesuré sur des centaines de milliers de mails
 
-Là où Apple Mail s'appuie sur Spotlight et finit par s'essouffler sur les gros historiques, NiceMailer maintient son propre index local. Voici les temps mesurés sur un MacBook Pro M1, avec des boîtes réelles et générées (la méthode est décrite dans le [code source](https://github.com/nicemailer/nicemailer)) :
+Là où Apple Mail s'appuie sur Spotlight et finit par s'essouffler sur les gros historiques, NiceMailer maintient son propre index local. Voici les temps mesurés sur un MacBook Pro M1, avec des boîtes réelles et générées (la méthode et les plans SQLite sont détaillés dans [Comment filtrer 400 000 mails en 2 ms sur macOS](/fr/blog/filtering-400k-emails-in-2ms/) et dans le [code source](https://github.com/nicemailer/nicemailer)) :
 
 | Action | Temps mesuré |
 | --- | --- |

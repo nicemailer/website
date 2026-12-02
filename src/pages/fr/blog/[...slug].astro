@@ -1,0 +1,9 @@
+---
+import BlogPage from '../../../components/BlogPage.astro';
+import { blogPaths } from '../../../blog';
+
+export const getStaticPaths = () => blogPaths('fr');
+const { id } = Astro.props;
+---
+
+<BlogPage lang="fr" id={id} />

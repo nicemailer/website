@@ -200,6 +200,7 @@ const current = (to: string) => path === to || (to.endsWith('/docs/') && path.st
           <div class="footer-col">
             <p class="footer-heading">{s.footer.project}</p>
             <ul>
+              <li><a href={href(lang, '/blog/')}>{s.footer.blog}</a></li>
               <li><a href={REPO}>{s.nav.source}</a></li>
               <li><a href={ISSUES}>{s.footer.issues}</a></li>
               <li><a href="/changelog.xml">{s.footer.rss}</a></li>

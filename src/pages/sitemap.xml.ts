@@ -5,6 +5,7 @@
 // Written by hand rather than with @astrojs/sitemap: the site has a dozen
 // pages, all known here, and one dependency less.
 import type { APIRoute } from 'astro';
+import { blogSlugOf, postsOf } from '../blog';
 import { docsOf, slugOf } from '../docs';
 import { lastModified } from '../git';
 import { href, type Lang } from '../i18n';
@@ -20,8 +21,11 @@ function sourcesFor(lang: Lang, path: string): string[] {
   if (path === '/thunderbird-alternative/') return [`src/content/pages/${lang}/thunderbird-alternative.md`];
   if (path === '/changelog/') return ['src/changelog.md', `src/i18n/${lang}.ts`];
   if (path === '/docs/') return [`src/content/docs/${lang}`, `src/i18n/${lang}.ts`];
+  if (path === '/blog/') return [`src/content/blog/${lang}`, `src/i18n/${lang}.ts`];
   const m = path.match(/^\/docs\/(.+)\/$/);
   if (m) return [`src/content/docs/${lang}/${m[1]}.md`, `src/content/docs/${lang}/${m[1]}.mdx`];
+  const b = path.match(/^\/blog\/(.+)\/$/);
+  if (b) return [`src/content/blog/${lang}/${b[1]}.md`, `src/content/blog/${lang}/${b[1]}.mdx`];
   return [];
 }
 
@@ -33,10 +37,12 @@ export const GET: APIRoute = async ({ site }) => {
     '/hey-alternative/',
     '/superhuman-mimestream-spark-alternative/',
     '/thunderbird-alternative/',
+    '/blog/',
     '/docs/',
     '/changelog/',
     '/privacy/',
   ];
+  for (const post of await postsOf('en')) paths.push(`/blog/${blogSlugOf(post)}/`);
   for (const doc of await docsOf('en')) paths.push(`/docs/${slugOf(doc)}/`);
 
   const url = (path: string) => new URL(path, site).href;

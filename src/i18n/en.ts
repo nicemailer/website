@@ -217,6 +217,7 @@ export default {
     superhumanAlternative: 'vs Superhuman, Mimestream, Spark',
     thunderbirdAlternative: 'vs Thunderbird',
     rss: 'RSS feed',
+    blog: 'Engineering blog',
     issues: 'Report a problem',
     license: 'Made in France. Free software under the GNU AGPLv3.',
     noTracking: 'This site has no cookies, no analytics and no tracking.',
@@ -243,6 +244,15 @@ export default {
     lead: 'What changes in NiceMailer, release by release. “Unreleased” lists what is coming in the next version.',
     englishOnly: '',
     rss: 'Follow the releases with RSS',
+  },
+  blog: {
+    title: 'Engineering notes',
+    description: 'Architecture, SQLite query plans, benchmarks, and design notes behind NiceMailer.',
+    lead: 'How NiceMailer is built: data model, SQLite query plans, real benchmarks, and design decisions.',
+    back: 'All articles',
+    readingTime: (m: number) => `${m} min read`,
+    ctaTitle: 'Try NiceMailer on your own mailbox',
+    ctaLead: 'Free and open source (AGPLv3) for Mac. Add an account in read-only mode to test the speed without changing a single byte on your server.',
   },
   shot: {
     pending: 'Screenshot coming soon',
