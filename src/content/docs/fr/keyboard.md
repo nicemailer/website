@@ -95,3 +95,5 @@ Tout fonctionne aussi à la souris. Un clic sélectionne une conversation, <kbd>
 ## Changer les touches
 
 Toutes les touches peuvent être changées, dans le fichier `~/.config/nicemailer/keymap.toml`. Chaque action y est expliquée par un commentaire : ouvrez-le, remplacez la touche, enregistrez.
+
+Si vous comparez NiceMailer à d'autres clients rapides sur Mac, voir [Alternative à Superhuman, Mimestream et Spark](/fr/superhuman-mimestream-spark-alternative/).

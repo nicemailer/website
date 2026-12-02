@@ -95,3 +95,5 @@ Everything works with the mouse too. A click selects a conversation, <kbd>⌘</k
 ## Change the keys
 
 Every key can be changed, in the file `~/.config/nicemailer/keymap.toml`. A comment explains each action in it: open it, replace the key, save.
+
+Comparing NiceMailer with other fast Mac email clients? See [A free, local alternative to Superhuman, Mimestream & Spark](/superhuman-mimestream-spark-alternative/).

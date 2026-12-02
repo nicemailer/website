@@ -66,7 +66,7 @@ Le SEO technique seul ne suffit pas à positionner un site de ~16 pages sur des 
 
 - [x] **Alternative rapide à Apple Mail** : pages dédiées `/apple-mail-alternative/` et `/fr/apple-mail-alternative/` (benchmarks 2 ms sur 400 000 mails, rendu des conversations, gestion des pièces jointes, import `mbox` et bibliothèque Apple Mail, FAQ + JSON-LD, maillage interne footer/doc/sitemap/llms.txt).
 - [x] **Alternative open source à HEY (Screener / Quarantaine en IMAP)** : pages dédiées `/hey-alternative/` et `/fr/hey-alternative/` (Quarantaine/Paperwork/Newsletter en IMAP, anti-phishing, Todo/Waiting, import `mbox` depuis HEY, FAQ + JSON-LD, maillage interne footer/doc/sitemap/llms.txt).
-- [ ] **Alternative gratuite et locale à Superhuman, Mimestream ou Spark sur Mac** : mettre l'accent sur le 100 % clavier (Vim), le zéro abonnement et le stockage local sans serveur cloud intermédiaire.
+- [x] **Alternative gratuite et locale à Superhuman, Mimestream ou Spark sur Mac** : pages dédiées `/superhuman-mimestream-spark-alternative/` et `/fr/superhuman-mimestream-spark-alternative/` (100 % clavier Vim, 2 ms, zéro abonnement, stockage local sans serveur cloud tiers, comparatif 4 colonnes, FAQ + JSON-LD, maillage interne footer/doc/sitemap/llms.txt).
 - [ ] **Alternative native à Thunderbird sur Mac** : vitesse, intégration macOS, interface épurée.
 
 ### Pages ou guides ciblant des besoins précis
