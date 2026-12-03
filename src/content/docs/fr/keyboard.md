@@ -33,7 +33,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>m</kbd> puis une lettre | Déplacer : <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>n</kbd> Newsletter, <kbd>p</kbd> Paperwork… |
 | <kbd>Suppr</kbd> | Mettre dans Deleted |
 | <kbd>z</kbd> | Annuler le dernier déplacement ou la dernière décision |
-| <kbd>u</kbd> | Lu ou non lu |
+| <kbd>u</kbd> | Lu ou non lu ; sur un seul mail, passer ensuite au suivant |
 | <kbd>I</kbd> | Drapeau |
 | <kbd>t</kbd> | Ajouter ou retirer un tag |
 | <kbd>g</kbd> | Ajouter la personne à un groupe de contacts, ou l'en retirer |
