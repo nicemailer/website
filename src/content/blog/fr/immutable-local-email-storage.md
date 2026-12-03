@@ -90,7 +90,7 @@ Mais le parseur MIME (`mail-parser`) a besoin d'une vue complète des octets bru
 - **en RAM jusqu'à 16 Mo** (`PLAIN_IN_MEMORY`, ce qui couvre la quasi-totalité des mails) ;
 - **au-delà de 16 Mo**, dans un second fichier temporaire **projeté en mémoire (`mmap`) puis supprimé aussitôt** (`unlink` sur fichier ouvert : le mapping maintient le fichier vivant jusqu'à la fin de l'analyse, sans rien laisser sur disque en cas de crash, et macOS gère les pages hors tas).
 
-Un test équipé d'un allocateur compteur (`crates/nm-store/tests/big_message.rs`) vérifie ce comportement à chaque build : un message de **150 Mo** (avec une pièce jointe de 110 Mo) reçu par morceaux de 1 Mo, compressé, analysé et inséré fait monter le tas de **26 Mo au maximum**.
+Un test équipé d'un allocateur compteur (`crates/nm-store/tests/big_message.rs`) vérifie ce comportement à chaque build : un message de **150 Mo** (avec une pièce jointe de 110 Mo) reçu par morceaux de 1 Mo, compressé, analysé et inséré consomme **au maximum 26 Mo de RAM**.
 
 ### Pourquoi un seul niveau de sous-dossiers (`ab/`) suffit pour 10 millions de mails
 
