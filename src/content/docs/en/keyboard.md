@@ -33,7 +33,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>m</kbd> then a letter | Move: <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>n</kbd> Newsletter, <kbd>p</kbd> Paperwork… |
 | <kbd>Delete</kbd> | Move to Deleted |
 | <kbd>z</kbd> | Undo the last move or decision |
-| <kbd>u</kbd> | Read or unread |
+| <kbd>u</kbd> | Read or unread; on a single email, then go to the next one |
 | <kbd>I</kbd> | Flag |
 | <kbd>t</kbd> | Add or remove a tag |
 | <kbd>g</kbd> | Add the person to a contact group, or remove them |
