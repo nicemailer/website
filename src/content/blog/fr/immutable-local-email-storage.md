@@ -88,7 +88,7 @@ Un mail IMAP peut peser 150 Mo. Le client réseau le lit en flux par morceaux de
 Mais le parseur MIME (`mail-parser`) a besoin d'une vue complète des octets bruts. `RawWriter` garde donc une copie en clair :
 
 - **en RAM jusqu'à 16 Mo** (`PLAIN_IN_MEMORY`, ce qui couvre la quasi-totalité des mails) ;
-- **au-delà de 16 Mo**, dans un second fichier temporaire **projeté en mémoire (`mmap`) puis supprimé aussitôt** (`unlink` sur fichier ouvert : le mapping maintient le fichier vivant jusqu'à la fin de l'analyse, sans rien laisser sur disque en cas de crash, et macOS gère les pages hors tas).
+- **au-delà de 16 Mo**, dans un second fichier temporaire **projeté en mémoire (`mmap`) puis supprimé aussitôt** (`unlink` sur fichier ouvert : le mapping maintient le fichier vivant jusqu'à la fin de l'analyse, sans rien laisser sur disque en cas de crash, et macOS le pagine en dehors de la mémoire allouée dynamiquement).
 
 Un test équipé d'un allocateur compteur (`crates/nm-store/tests/big_message.rs`) vérifie ce comportement à chaque build : un message de **150 Mo** (avec une pièce jointe de 110 Mo) reçu par morceaux de 1 Mo, compressé, analysé et inséré consomme **au maximum 26 Mo de RAM**.
 
