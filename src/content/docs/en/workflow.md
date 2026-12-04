@@ -27,6 +27,8 @@ Three views group several folders:
 - **All Mail** (<kbd>;</kbd> <kbd>m</kbd>) everything but Deleted, Junk and Banned, ideal for most searches;
 - **Everything** (<kbd>;</kbd> <kbd>e</kbd>) really everything.
 
+The names, keys and order of all these folders can be changed: see [Your folders, your way](#your-folders-your-way).
+
 ## Quarantine: deciding once per sender
 
 When someone writes to you for the first time, their email goes to Quarantine. There, a single key decides where the sender belongs:
@@ -96,3 +98,29 @@ Deleting a tag removes it from all its emails, on the server too, and can't be u
 ## The History
 
 Every change is recorded: the moves, the decisions, who made them (you, the sorting at arrival, an AI agent). The **History** screen (<kbd>;</kbd> <kbd>h</kbd>) shows them, newest first.
+
+## Your folders, your way
+
+Every folder can be set up to your liking: its name, its key and its place. Open **NiceMailer › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), tab **Folders**. Each folder, view and screen of the <kbd>;</kbd> menu (Contacts, Tags, Groups, Files, History) has a row:
+
+- **The name:** call Inbox "Réception", or Waiting "To chase". The name changes everywhere NiceMailer shows the folder: the folder column, the menus, the status bar, the "Filing" line of a reply.
+- **The key:** a folder has a single key in the whole app. Give Todo <kbd>f</kbd>, and <kbd>;</kbd> <kbd>f</kbd> goes to Todo, <kbd>m</kbd> <kbd>f</kbd> moves a conversation there. In Quarantine too, the choices take the key of their folder. The keys given on this page are the default ones.
+- **The order:** drag the rows, or move them with <kbd>↑</kbd> <kbd>↓</kbd>, and add or remove gaps between blocks. The order applies everywhere folders are listed, Quarantine's choices included.
+
+A key or a name already taken turns the row red as you type, and nothing is saved until it is fixed. Changes apply at once, with no button to press.
+
+The new name is only shown by NiceMailer: on the server, the folders keep the names they were created with, and the Terminal commands and AI agents still use the English ones.
+
+Rather edit files? The tab writes `[folder_names]` and `[folder_order]` in `~/.config/nicemailer/config.toml`, and the keys in `[menu.goto]` of `~/.config/nicemailer/keymap.toml`, keeping your comments. You can edit them by hand too:
+
+```toml
+[folder_names]
+inbox = "Réception"
+waiting = "To chase"
+
+[folder_order]
+folders = ["inbox", "todo", "waiting", "work", "|", "archive", "newsletter", "paperwork", "quarantine", "|", "sent", "drafts", "all_mail", "|", "deleted", "junk", "banned", "everything"]
+screens = ["contacts", "tags", "groups", "files", "|", "history"]
+```
+
+`"|"` is a gap between two blocks; a folder left out goes at the end.
