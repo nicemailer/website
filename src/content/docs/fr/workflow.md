@@ -27,6 +27,8 @@ Trois vues regroupent plusieurs dossiers :
 - **All Mail** (<kbd>;</kbd> <kbd>m</kbd>) tout sauf Deleted, Junk et Banned, idéal pour la plupart des recherches ; 
 - **Everything** (<kbd>;</kbd> <kbd>e</kbd>) vraiment tout.
 
+Le nom, la touche et l'ordre de tous ces dossiers se changent : voir [Des dossiers à votre façon](#des-dossiers-à-votre-façon).
+
 ## Quarantaine : une décision par expéditeur
 
 Quand quelqu'un vous écrit pour la première fois, son mail va en Quarantaine. Là, une seule touche décide où va l'expéditeur :
@@ -96,3 +98,29 @@ Supprimer un tag le retire de tous ses mails, sur le serveur aussi, et ne s'annu
 ## L'historique
 
 Chaque changement est consigné : les déplacements, les décisions, qui les a pris (vous, le tri à l'arrivée, un agent IA). L'écran **Historique** (<kbd>;</kbd> <kbd>h</kbd>) les montre, du plus récent au plus ancien.
+
+## Des dossiers à votre façon
+
+Chaque dossier se règle à votre goût : son nom, sa touche et sa place. Ouvrez **NiceMailer › Réglages…** (<kbd>⌘</kbd> <kbd>,</kbd>), onglet **Dossiers**. Chaque dossier, chaque vue et chaque écran du menu <kbd>;</kbd> (Contacts, Tags, Groupes, Fichiers, Historique) y a sa ligne :
+
+- **Le nom :** appelez l'Inbox « Réception », ou Waiting « À relancer ». Le nom change partout où NiceMailer affiche le dossier : la colonne des dossiers, les menus, la barre d'état, la ligne « Rangement » d'une réponse.
+- **La touche :** un dossier a une seule touche dans toute l'application. Donnez <kbd>f</kbd> à Todo, et <kbd>;</kbd> <kbd>f</kbd> va dans Todo, <kbd>m</kbd> <kbd>f</kbd> y range une conversation. En Quarantaine aussi, les choix prennent la touche de leur dossier. Les touches indiquées sur cette page sont celles par défaut.
+- **L'ordre :** faites glisser les lignes, ou déplacez-les avec <kbd>↑</kbd> <kbd>↓</kbd>, et ajoutez ou retirez des espaces entre les blocs. L'ordre vaut partout où les dossiers sont listés, choix de la Quarantaine compris.
+
+Une touche ou un nom déjà pris passe la ligne en rouge pendant la saisie, et rien n'est enregistré tant que ce n'est pas corrigé. Les changements s'appliquent tout de suite, sans bouton à presser.
+
+Le nouveau nom n'est affiché que par NiceMailer : sur le serveur, les dossiers gardent le nom donné à leur création, et les commandes du Terminal comme les agents IA utilisent toujours les noms anglais.
+
+Vous préférez les fichiers ? L'onglet écrit `[folder_names]` et `[folder_order]` dans `~/.config/nicemailer/config.toml`, et les touches dans `[menu.goto]` de `~/.config/nicemailer/keymap.toml`, en gardant vos commentaires. Vous pouvez aussi les modifier à la main :
+
+```toml
+[folder_names]
+inbox = "Réception"
+waiting = "À relancer"
+
+[folder_order]
+folders = ["inbox", "todo", "waiting", "work", "|", "archive", "newsletter", "paperwork", "quarantine", "|", "sent", "drafts", "all_mail", "|", "deleted", "junk", "banned", "everything"]
+screens = ["contacts", "tags", "groups", "files", "|", "history"]
+```
+
+`"|"` est un espace entre deux blocs ; un dossier oublié va à la fin.

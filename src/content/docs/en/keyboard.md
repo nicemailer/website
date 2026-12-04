@@ -94,6 +94,6 @@ Everything works with the mouse too. A click selects a conversation, <kbd>⌘</k
 
 ## Change the keys
 
-Every key can be changed, in the file `~/.config/nicemailer/keymap.toml`. A comment explains each action in it: open it, replace the key, save.
+Every key can be changed, in the file `~/.config/nicemailer/keymap.toml`. A comment explains each action in it: open it, replace the key, save. The keys of the folders are simpler to change in **Settings › Folders**: see [Your folders, your way](/docs/workflow/#your-folders-your-way).
 
 Comparing NiceMailer with other fast Mac email clients? See [A free, local alternative to Superhuman, Mimestream & Spark](/superhuman-mimestream-spark-alternative/).
