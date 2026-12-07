@@ -1,3 +1,13 @@
+## 0.3.5 — 2026-12-07
+
+A version updated by hand no longer refuses to open, and an account that cannot connect says why in Settings > Accounts too, even after a restart.
+
+### Fixed
+
+- **Updates:** A new version installed by hand (dragged into Applications rather than installed by the updater) no longer opens on "is not NiceMailer's core": the app restarts the core of the previous version on the new one, upgrading the mailbox if needed.
+- **Accounts:** An account that cannot connect (a refused password, a server out of reach, a pause for too many logins) shows its error in Settings > Accounts too, not only in the window's bar, and the bar no longer forgets it when another account changes or when the app is restarted. An account waiting out a pause the server imposed for too many logins says so, with the time of the next attempt, even after NiceMailer restarts.
+- **Accounts:** The same wrong password saved twice is said to be refused again, instead of the account then showing as connected.
+
 ## 0.3.4 — 2026-12-04
 
 Settings has a Folders tab to rename the folders, choose their keys and their order, and a reply now says where the conversation goes after sending. A folder now has a single key in the whole app: if you changed keys in the `[quarantine]` or `[menu.move]` tables of `keymap.toml`, set them in `[menu.goto]` instead.
