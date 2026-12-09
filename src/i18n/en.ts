@@ -24,7 +24,8 @@ export default {
   download: {
     button: 'Download for Mac',
     version: (v: string) => `Version ${v}`,
-    requirements: 'macOS 14 or later, Apple Silicon',
+    requirements: 'macOS 14 or later, Apple Silicon or Intel',
+    intel: 'Intel Mac? Download the Intel version',
     license: 'Free and open source, AGPLv3',
     homebrew: 'Or with Homebrew',
     copy: 'Copy',
@@ -169,7 +170,7 @@ export default {
     items: [
       {
         q: 'Which Macs does it run on?',
-        a: 'Macs with Apple Silicon (M1 and later), on macOS 14 Sonoma or later. Intel Macs are not supported.',
+        a: 'Every Mac on macOS 14 Sonoma or later: Apple Silicon (M1 and later) and Intel. Each has its own download, and each keeps itself up to date with its own version.',
       },
       {
         q: 'Which email providers work?',

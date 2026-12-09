@@ -1,7 +1,9 @@
 ---
 // The download button, with what the visitor must know before clicking:
 // the version, the Macs it runs on, the license, and the Homebrew one-liner.
-import { t, type Lang } from '../i18n';
+// The button gives the Apple Silicon disk image; Intel Macs get a link of
+// their own (the release page when the release has no Intel image).
+import { t, REPO, type Lang } from '../i18n';
 import { latestRelease } from '../release';
 
 interface Props {
@@ -49,6 +51,7 @@ const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
         </svg>
       </button>
     </span>
+    <a class="intel" href={release.intelUrl ?? `${REPO}/releases/latest`}>{s.download.intel}</a>
   </div>
 </div>
 
@@ -99,6 +102,16 @@ const BREW_CMD = 'brew install --cask nicemailer/tap/nicemailer';
     font-size: 0.95rem;
     line-height: 1.4;
     color: var(--ink-2);
+  }
+  .brew .intel {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+    text-underline-offset: 0.15em;
+  }
+  .brew .intel:hover {
+    color: var(--ink);
+    text-decoration-color: currentColor;
   }
   .brew {
     display: flex;

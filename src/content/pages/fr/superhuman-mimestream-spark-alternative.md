@@ -64,14 +64,14 @@ NiceMailer adopte l'architecture inverse :
 | **Quarantaine / Screener** | Non | Non | Gatekeeper (payant) | **Oui, inclus (Quarantaine par expéditeur + anti-phishing)** |
 | **Pièces jointes centralisées** | Non | Non | Limité | **Écran Fichiers (`; F`), sans doublons, Coup d'œil, zip** |
 | **Télémétrie / compte requis** | Compte obligatoire | Compte licence | Compte obligatoire | **Aucun compte, zéro télémétrie** |
-| **Plateformes** | Mac, Windows, Web, iOS, Android | Mac uniquement | Mac, Windows, iOS, Android | **Mac (Apple Silicon, macOS 14+)** ; dossiers IMAP visibles sur iPhone |
+| **Plateformes** | Mac, Windows, Web, iOS, Android | Mac uniquement | Mac, Windows, iOS, Android | **Mac (Apple Silicon ou Intel, macOS 14+)** ; dossiers IMAP visibles sur iPhone |
 
 ## Ce que ces apps font et que NiceMailer ne fait pas
 
 Pour comparer honnêtement :
 
 - **Pas de fonctions d'équipe collaboratives** (brouillons partagés en temps réel, commentaires internes sur un mail ou boîtes partagées d'équipe comme dans Spark ou Superhuman).
-- **Pas d'application iPhone, Windows ou webmail** : NiceMailer est un client Mac natif (Apple Silicon, macOS 14+). Comme il utilise des dossiers IMAP standards, l'app Mail de votre iPhone voit exactement vos dossiers (Inbox, Todo, Waiting, Paperwork, Newsletter…).
+- **Pas d'application iPhone, Windows ou webmail** : NiceMailer est un client Mac natif (Apple Silicon ou Intel, macOS 14+). Comme il utilise des dossiers IMAP standards, l'app Mail de votre iPhone voit exactement vos dossiers (Inbox, Todo, Waiting, Paperwork, Newsletter…).
 - **Protocole IMAP standard plutôt qu'API propriétaire Gmail** : contrairement à Mimestream qui gère nativement les libellés spécifiques de Gmail via son API, NiceMailer fonctionne en IMAP standard — ce qui lui permet de réunir Gmail, iCloud, Fastmail, Outlook et vos boîtes pro dans un seul workflow cohérent.
 
 ## Essayer sans rien modifier

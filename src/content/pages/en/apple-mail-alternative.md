@@ -118,6 +118,6 @@ Apple Mail often keeps local copies of old accounts whose servers were shut down
 
 To help you decide honestly, here is what NiceMailer does not do:
 
-- **Apple Silicon only**: Macs with M1 or later on macOS 14 Sonoma or later (Intel Macs are not supported).
+- **macOS 14 Sonoma or later**: Apple Silicon and Intel Macs, each with its own download; older versions of macOS are not supported.
 - **No dedicated iPhone app**: NiceMailer uses standard IMAP folders, so the Mail app on your iPhone sees your mail filed exactly as you organized it on your Mac.
 - **IMAP only**: POP accounts are not supported (Outlook.com and Microsoft 365 sign in through your browser).

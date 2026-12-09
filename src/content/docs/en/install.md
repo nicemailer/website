@@ -6,13 +6,12 @@ order: 1
 
 ## What you need
 
-- A Mac with Apple Silicon (M1 or later).
-- macOS 14 Sonoma or later.
+- A Mac with macOS 14 Sonoma or later, with Apple Silicon (M1 or later) or an Intel processor.
 - An email account that offers IMAP: Gmail, iCloud, Outlook.com, Microsoft 365 and most others. See [Add your account](/docs/add-an-account/) for the providers that work.
 
 ## Install
 
-1. [Download the latest version](https://github.com/nicemailer/nicemailer/releases/latest). It is a disk image, `NiceMailer-<version>.dmg`.
+1. [Download the latest version](https://github.com/nicemailer/nicemailer/releases/latest). It is a disk image: `NiceMailer-<version>-AppleSilicon.dmg` for a Mac with Apple Silicon, `NiceMailer-<version>-Intel.dmg` for an Intel Mac. Not sure? **Apple menu › About This Mac** says "Chip" for Apple Silicon, "Processor" for Intel.
 2. Open it and drag **NiceMailer** to the **Applications** folder.
 3. Open NiceMailer from Applications.
 
@@ -24,7 +23,7 @@ The app is signed and notarized by Apple: macOS opens it without warnings.
 brew install --cask nicemailer/tap/nicemailer
 ```
 
-Homebrew also links the `nicemailer` command, to use NiceMailer from the Terminal.
+Homebrew picks the version for your Mac by itself, and links the `nicemailer` command, to use NiceMailer from the Terminal.
 
 ## The first launch
 
@@ -61,7 +60,7 @@ At the first call, macOS asks you to allow NiceMailer in **System Settings › P
 
 NiceMailer updates itself. At the second launch it asks whether it may check for new versions; if you agree, it looks once a day. You can also choose **NiceMailer › Check for Updates…** at any time.
 
-An update replaces the app and its core together. If the format of your mailbox changes, NiceMailer copies it first and puts it back if anything goes wrong, so no update can lose your mail.
+Each Mac receives the update made for its processor. An update replaces the app and its core together. If the format of your mailbox changes, NiceMailer copies it first and puts it back if anything goes wrong, so no update can lose your mail.
 
 The changes of each version are listed in the [changelog](/changelog/).
 

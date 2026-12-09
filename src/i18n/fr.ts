@@ -25,7 +25,8 @@ const fr: Strings = {
   download: {
     button: 'Télécharger pour Mac',
     version: (v: string) => `Version ${v}`,
-    requirements: 'macOS 14 ou plus récent, Apple Silicon',
+    requirements: 'macOS 14 ou plus récent, Apple Silicon ou Intel',
+    intel: 'Mac Intel ? Téléchargez la version Intel',
     license: 'Libre et gratuit, AGPLv3',
     homebrew: 'Ou avec Homebrew',
     copy: 'Copier',
@@ -170,7 +171,7 @@ const fr: Strings = {
     items: [
       {
         q: 'Sur quels Mac fonctionne-t-il ?',
-        a: 'Les Mac Apple Silicon (M1 et suivants), avec macOS 14 Sonoma ou plus récent. Les Mac Intel ne sont pas pris en charge.',
+        a: 'Tous les Mac sous macOS 14 Sonoma ou plus récent : Apple Silicon (M1 et suivants) et Intel. Chacun a son téléchargement, et chacun se met à jour avec sa propre version.',
       },
       {
         q: 'Quels fournisseurs de mail sont pris en charge ?',

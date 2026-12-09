@@ -23,7 +23,7 @@ npm run preview      # serves dist/
 | `src/content/docs/<lang>/` | The user guide, one Markdown file per page; `order` sets its place. Both languages use the same file names, so the language switch finds the same page |
 | `src/changelog.md` | The release notes, copied from the app (below) |
 | `src/assets/screens/<lang>/` | The screenshots, made from the demo mailbox (below); Astro publishes them as WebP |
-| `src/release.ts` | Finds the disk image of the latest release, at build time |
+| `src/release.ts` | Finds the disk images of the latest release (Apple Silicon for the button, Intel for the link below it), at build time |
 | `src/styles/global.css` | Colours (from the app icon), type, and the Markdown pages |
 | `public/` | The icon, `og.png` and `og-fr.png` (the images shown when a link is shared, made by `scripts/make-og.mjs`), `robots.txt`, `CNAME` |
 | `src/pages/sitemap.xml.ts`, `src/pages/changelog.xml.ts` | The sitemap for search engines, and the release notes as an RSS feed |
