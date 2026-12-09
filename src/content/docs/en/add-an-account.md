@@ -1,6 +1,6 @@
 ---
 title: Add your account
-description: Connect your mailbox, look at it without changing anything, then organize it when you are ready.
+description: Connect your mailbox, look at it without changing anything, then organize it when you are ready, and share its settings between your Macs.
 order: 2
 ---
 
@@ -52,3 +52,24 @@ NiceMailer's folders are ordinary folders on your server. Whatever you file in N
 ## Several accounts
 
 Add as many accounts as you like. The account picker, <kbd>@</kbd>, shows one account or all of them together. Drag the accounts in the Settings to change their order.
+
+## Several Macs
+
+A mailbox you use from several Macs, or that a team shares, can keep the same settings on each of them: who you accepted or banned, the folder of each role, the tags, the groups and the private titles of conversations. A decision taken on one Mac reaches the others in about two minutes.
+
+No account to create and no other service: each Mac writes its changes in a folder of the mailbox, `nicemailer-sync`, and reads the others'. NiceMailer hides that folder. As whoever can open the mailbox can read it, the sharing is off until you turn it on.
+
+- **When adding the account**, under "On the server", turn on **Shared with other Macs** and type the name the other Macs will see, your first name or that of the Mac.
+- **For an account you already have**, the same switch is on its page in the Settings.
+
+When you add a mailbox that other Macs share already, NiceMailer says who shares it, turns the sharing on by itself, and takes their settings before sorting anything: the folders they chose, and the senders they decided, who don't end up in Quarantine again.
+
+A decision received from another Mac files no mail by itself: the Mac that took it has already moved the mail on the server, and your Mac sees those moves like any other.
+
+On the account's page, each other Mac has a row. **Refuse** ignores its changes from now on; **Accept** applies them again; **Undo its changes…** puts back what they replaced, on every Mac. When a Mac never seen before starts writing to the mailbox, the status bar says so; a click opens the account's page.
+
+To stop sharing on one Mac, turn the switch off: the others keep sharing. To stop it on every Mac, delete the `nicemailer-sync` folder on the server, from a webmail for example.
+
+The names are declared by each Mac, not proven: refusing a Mac guards against a colleague's mistakes, not against someone who can already write in your mailbox.
+
+From the Terminal, `nicemailer config-sync status` says where the sharing stands, and `nicemailer config-sync push` sends and reads the changes at once.

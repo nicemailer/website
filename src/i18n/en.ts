@@ -181,6 +181,10 @@ export default {
         a: 'Yes, as many as you like, with different providers. NiceMailer shows them together: one Inbox, one search, one Quarantine, and your decisions about senders apply to every account. The @ key shows a single account whenever you want.',
       },
       {
+        q: 'Can I use it on several Macs?',
+        a: 'Yes. Turn on “Shared with other Macs” for an account, and your decisions about senders, your folders, tags, groups and private titles follow you from one Mac to the other, through your mailbox itself: no account to create, no other service. A team that shares a mailbox can do the same, and the History says which Mac made each change.',
+      },
+      {
         q: 'Is there an iPhone app?',
         a: 'No. But NiceMailer’s folders are ordinary folders on your mail server: the Mail app of your iPhone, or any other, sees your email filed exactly as you filed it on your Mac.',
       },

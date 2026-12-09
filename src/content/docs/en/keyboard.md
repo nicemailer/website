@@ -84,6 +84,7 @@ See [Search and filters](/docs/search/).
 | <kbd>v</kbd> <kbd>t</kbd> | Choose a theme |
 | <kbd>v</kbd> <kbd>l</kbd> | List on one line or three per email |
 | <kbd>v</kbd> <kbd>r</kbd> | Put the list column back to its standard width |
+| <kbd>v</kbd> <kbd>?</kbd> | Show or hide the key next to each block of the status bar |
 | <kbd>⌘</kbd> <kbd>+</kbd> <kbd>⌘</kbd> <kbd>−</kbd> <kbd>⌘</kbd> <kbd>0</kbd> | Bigger text, smaller, back to the size of your settings |
 
 See [Themes](/docs/themes/).

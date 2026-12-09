@@ -70,7 +70,7 @@ La plupart des mails que nous recevons sont écrits par des machines. NiceMailer
 
 ### Des conversations enfin lisibles
 
-Les longues conversations sont un mur de citations répétées, de signatures et de « Envoyé de mon iPhone ». NiceMailer montre chaque message avec seulement ce qu'il apporte : l'historique cité, les signatures répétées et les copies des messages précédents sont repliés, à une touche si vous en avez besoin. Et quand un objet ne dit rien (« Re: suite »), donnez à la conversation un titre à vous, que vous seul voyez.
+Les longues conversations sont un mur de citations répétées, de signatures et de « Envoyé de mon iPhone ». NiceMailer montre chaque message avec seulement ce qu'il apporte : l'historique cité, les signatures répétées et les copies des messages précédents sont repliés, à une touche si vous en avez besoin. Et quand un objet ne dit rien (« Re: suite »), donnez à la conversation un titre à vous, que vous seul voyez (avec vos autres Mac, si vous partagez leurs réglages).
 
 ### Reposant pour les yeux
 
@@ -119,6 +119,10 @@ Grâce au serveur MCP de NiceMailer, Claude Desktop, Claude Code ou une applicat
 ### Qui a fait quoi
 
 Chaque changement dans votre boîte est consigné : ce que vous avez rangé aujourd'hui, qui a banni cette adresse, ce qu'a fait votre assistant IA. Revoyez votre journée depuis l'écran Historique.
+
+### Plusieurs Mac, les mêmes décisions
+
+Utilisez la même boîte depuis votre iMac et votre MacBook, ou partagez-la avec un collègue : activez « Partagé avec d'autres Mac », et les décisions sur les expéditeurs, les dossiers, tags, groupes et titres privés passent d'un Mac à l'autre en deux minutes environ. Tout transite par votre boîte mail elle-même, sans compte à créer ni autre service. L'Historique dit quel Mac a fait chaque changement, et vous pouvez refuser les changements d'un Mac à tout moment.
 
 ### Libre, pour que vous puissiez vérifier
 

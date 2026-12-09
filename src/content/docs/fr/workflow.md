@@ -99,6 +99,8 @@ Supprimer un tag le retire de tous ses mails, sur le serveur aussi, et ne s'annu
 
 Chaque changement est consigné : les déplacements, les décisions, qui les a pris (vous, le tri à l'arrivée, un agent IA). L'écran **Historique** (<kbd>;</kbd> <kbd>h</kbd>) les montre, du plus récent au plus ancien.
 
+Si vous [partagez les réglages d'un compte avec d'autres Mac](/fr/docs/add-an-account/#plusieurs-mac), un changement reçu de l'un d'eux affiche son nom dans la colonne « qui ». <kbd>f</kbd> puis <kbd>o</kbd> garde les changements de tous les autres Mac, <kbd>f</kbd> puis un chiffre ceux de l'un d'eux.
+
 ## Des dossiers à votre façon
 
 Chaque dossier se règle à votre goût : son nom, sa touche et sa place. Ouvrez **NiceMailer › Réglages…** (<kbd>⌘</kbd> <kbd>,</kbd>), onglet **Dossiers**. Chaque dossier, chaque vue et chaque écran du menu <kbd>;</kbd> (Contacts, Tags, Groupes, Fichiers, Historique) y a sa ligne :

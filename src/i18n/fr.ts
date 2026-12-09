@@ -182,6 +182,10 @@ const fr: Strings = {
         a: 'Oui, autant que vous voulez, chez des fournisseurs différents. NiceMailer les montre ensemble : une seule Inbox, une seule recherche, une seule quarantaine, et vos décisions sur les expéditeurs valent pour tous vos comptes. La touche @ affiche un seul compte quand vous le voulez.',
       },
       {
+        q: 'Puis-je l’utiliser sur plusieurs Mac ?',
+        a: 'Oui. Activez « Partagé avec d’autres Mac » pour un compte, et vos décisions sur les expéditeurs, vos dossiers, tags, groupes et titres privés vous suivent d’un Mac à l’autre, par votre boîte mail elle-même : aucun compte à créer, aucun autre service. Une équipe qui partage une boîte peut faire de même, et l’Historique dit quel Mac a fait chaque changement.',
+      },
+      {
         q: 'Existe-t-il une application iPhone ?',
         a: 'Non. Mais les dossiers de NiceMailer sont des dossiers ordinaires de votre serveur de mail : l’app Mail de votre iPhone, ou une autre, voit vos mails rangés exactement comme vous les avez rangés sur votre Mac.',
       },

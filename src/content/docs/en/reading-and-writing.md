@@ -17,7 +17,7 @@ Quotes inside an answer, which give the context of point-by-point replies, stay.
 
 ## A title of your own
 
-When a subject says nothing ("Re: next steps"), <kbd>⌃</kbd> <kbd>r</kbd> gives the conversation a private title, such as "Pay the March invoice".
+When a subject says nothing ("Re: next steps"), <kbd>⌃</kbd> <kbd>r</kbd> gives the conversation a private title, such as "Pay the March invoice". It stays on your Mac, unless you [share the account's settings with other Macs](/docs/add-an-account/#several-macs): then they see it too, and the panel says so.
 
 This is what turns **Todo** into a real to-do list. A subject says what the email is about; your title says what you have to do. Name each conversation you move to Todo by its next action ("Send the signed quote to Alice", "Book the hotel for Lyon"), and the list reads as a list of tasks, each one ready to act on: open it, do it, file it.
 

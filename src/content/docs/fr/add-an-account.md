@@ -1,6 +1,6 @@
 ---
 title: Ajouter votre compte
-description: Connecter votre boîte, la regarder sans rien changer, puis l'organiser quand vous êtes prêt.
+description: Connecter votre boîte, la regarder sans rien changer, puis l'organiser quand vous êtes prêt, et partager ses réglages entre vos Mac.
 order: 2
 ---
 
@@ -52,3 +52,24 @@ Les dossiers de NiceMailer sont des dossiers ordinaires sur votre serveur. Ce qu
 ## Plusieurs comptes
 
 Ajoutez autant de comptes que vous voulez. Le sélecteur de compte, <kbd>@</kbd>, montre un compte ou tous ensemble. Faites glisser les comptes dans les Réglages pour changer leur ordre.
+
+## Plusieurs Mac
+
+Une boîte que vous utilisez depuis plusieurs Mac, ou qu'une équipe partage, peut garder les mêmes réglages sur chacun d'eux : qui vous avez accepté ou banni, le dossier de chaque rôle, les tags, les groupes et les titres privés des conversations. Une décision prise sur un Mac atteint les autres en deux minutes environ.
+
+Aucun compte à créer, aucun autre service : chaque Mac écrit ses changements dans un dossier de la boîte, `nicemailer-sync`, et lit ceux des autres. NiceMailer masque ce dossier. Comme quiconque peut ouvrir la boîte peut le lire, le partage reste désactivé tant que vous ne l'activez pas.
+
+- **En ajoutant le compte**, sous « Sur le serveur », activez **Partagé avec d'autres Mac** et saisissez le nom que verront les autres Mac, votre prénom ou celui du Mac.
+- **Pour un compte que vous avez déjà**, le même interrupteur est sur sa page dans les Réglages.
+
+Quand vous ajoutez une boîte que d'autres Mac partagent déjà, NiceMailer dit qui la partage, active le partage de lui-même et reprend leurs réglages avant de trier quoi que ce soit : les dossiers qu'ils ont choisis, et les expéditeurs qu'ils ont décidés, qui ne repassent pas par la Quarantaine.
+
+Une décision reçue d'un autre Mac ne range aucun mail à elle seule : le Mac qui l'a prise a déjà déplacé les mails sur le serveur, et votre Mac voit ces déplacements comme les autres.
+
+Sur la page du compte, chaque autre Mac a sa ligne. **Refuser** ignore ses changements désormais ; **Accepter** les applique de nouveau ; **Annuler ses modifications…** remet ce qu'ils ont remplacé, sur tous les Mac. Quand un Mac encore jamais vu se met à écrire dans la boîte, la barre d'état le signale ; un clic ouvre la page du compte.
+
+Pour arrêter le partage sur un Mac, désactivez l'interrupteur : les autres continuent de partager. Pour l'arrêter sur tous les Mac, supprimez le dossier `nicemailer-sync` sur le serveur, depuis un webmail par exemple.
+
+Les noms sont déclarés par chaque Mac, pas prouvés : refuser un Mac protège des erreurs d'un collègue, pas de quelqu'un qui peut déjà écrire dans votre boîte.
+
+Depuis le Terminal, `nicemailer config-sync status` dit où en est le partage, et `nicemailer config-sync push` envoie et lit les changements tout de suite.

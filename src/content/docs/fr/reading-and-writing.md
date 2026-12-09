@@ -17,7 +17,7 @@ Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse p
 
 ## Un titre à vous
 
-Quand un objet ne dit rien (« Re: suite »), <kbd>⌃</kbd> <kbd>r</kbd> donne à la conversation un titre privé, comme « Payer la facture de mars ».
+Quand un objet ne dit rien (« Re: suite »), <kbd>⌃</kbd> <kbd>r</kbd> donne à la conversation un titre privé, comme « Payer la facture de mars ». Il reste sur votre Mac, sauf si vous [partagez les réglages du compte avec d'autres Mac](/fr/docs/add-an-account/#plusieurs-mac) : ils le voient alors aussi, et le panneau le dit.
 
 C'est ce qui fait de **Todo** une vraie liste de choses à faire. Un objet dit de quoi parle le mail ; votre titre dit ce que vous avez à faire. Nommez chaque conversation que vous rangez dans Todo par sa prochaine action (« Envoyer le devis signé à Alice », « Réserver l'hôtel pour Lyon »), et la liste se lit comme une liste de tâches, chacune prête à être traitée : vous l'ouvrez, vous la faites, vous la rangez.
 
