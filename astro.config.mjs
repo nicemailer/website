@@ -13,6 +13,8 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
   build: { format: 'directory' },
+  // `npm run dev` and `npm run preview` open the site in the browser.
+  server: { open: true },
   // MDX: a page of the guide that shows screenshots (themes.mdx) uses the
   // site's own components, such as Shot.astro.
   integrations: [mdx()],
