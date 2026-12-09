@@ -132,6 +132,10 @@ export default {
           title: 'AI that asks first',
           text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server (read and drafts only).',
         },
+        {
+          title: 'Open code, audited regularly',
+          text: 'NiceMailer’s code is public, and AI agents specialized in security review it regularly to make it stronger. Your passwords stay in the macOS Keychain, the app is signed and notarized by Apple, and NiceMailer’s core refuses to talk to any program that isn’t NiceMailer.',
+        },
       ],
     },
   ],

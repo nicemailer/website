@@ -133,6 +133,10 @@ const fr: Strings = {
           title: 'Une IA qui demande d’abord',
           text: 'Votre IA est nativement intégrée, mais désactivée par défaut. Elle résume, traduit, rédige et suggère où ranger un mail, sans rien appliquer avant votre accord. Vous pouvez aussi brancher Claude Desktop ou Claude Code grâce au serveur MCP intégré (lecture et brouillons uniquement).',
         },
+        {
+          title: 'Un code ouvert, audité régulièrement',
+          text: 'Le code de NiceMailer est public, et des agents IA spécialisés en sécurité le relisent régulièrement pour le renforcer. Vos mots de passe restent dans le Trousseau de macOS, l’application est signée et notarisée par Apple, et le cœur de NiceMailer refuse de parler à tout programme qui n’est pas NiceMailer.',
+        },
       ],
     },
   ],
