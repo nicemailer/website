@@ -92,7 +92,11 @@ export default {
         },
         {
           title: 'Decide once per sender',
-          text: 'Your decision applies to the sender, not to one email: everything they sent you before, in every account, is filed with it, and so is everything they will send.',
+          text: 'Your decision applies to the sender, not to one email: everything they sent you before is filed with it, and so is everything they will send.',
+        },
+        {
+          title: 'All your accounts, one workflow',
+          text: 'Personal, work, side projects: your accounts land in the same Inbox, go through the same Quarantine and file into the same folders. A decision, a group or a filter applies to all of them at once. The @ key narrows down to one account when you need it.',
         },
         {
           title: 'Your Inbox holds only what you want to see',
@@ -166,6 +170,10 @@ export default {
       {
         q: 'Which email providers work?',
         a: 'Any provider that offers IMAP: Gmail, iCloud, Fastmail, Outlook.com, Microsoft 365, Infomaniak, most European providers, your company’s server and most others. Some ask for an app password when two-factor authentication is on (Gmail, for example). Outlook.com and Microsoft 365 sign in through your browser, without giving NiceMailer your password.',
+      },
+      {
+        q: 'Can I use several accounts?',
+        a: 'Yes, as many as you like, with different providers. NiceMailer shows them together: one Inbox, one search, one Quarantine, and your decisions about senders apply to every account. The @ key shows a single account whenever you want.',
       },
       {
         q: 'Is there an iPhone app?',

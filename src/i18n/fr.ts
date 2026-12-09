@@ -93,7 +93,11 @@ const fr: Strings = {
         },
         {
           title: 'Une décision par expéditeur',
-          text: 'Votre décision porte sur l’expéditeur, pas sur un mail : tout ce qu’il vous a envoyé, dans tous vos comptes, est rangé avec, et tout ce qu’il enverra aussi.',
+          text: 'Votre décision porte sur l’expéditeur, pas sur un mail : tout ce qu’il vous a envoyé est rangé avec, et tout ce qu’il enverra aussi.',
+        },
+        {
+          title: 'Tous vos comptes, un seul workflow',
+          text: 'Perso, pro, association : vos comptes arrivent dans la même Inbox, passent par la même quarantaine et se rangent dans les mêmes dossiers. Une décision, un groupe ou un filtre vaut pour tous à la fois. La touche @ isole un compte quand vous en avez besoin.',
         },
         {
           title: 'L’Inbox ne contient que ce que vous voulez y voir',
@@ -167,6 +171,10 @@ const fr: Strings = {
       {
         q: 'Quels fournisseurs de mail sont pris en charge ?',
         a: 'Tout fournisseur qui propose l’IMAP : les grands opérateurs français ou européens, Infomaniak, le serveur de votre entreprise, bien sûr Gmail, iCloud, Fastmail, Outlook.com et Microsoft 365, et la plupart des autres. Certains demandent un mot de passe d’application quand la double authentification est activée (Gmail par exemple). Outlook.com et Microsoft 365 se connectent dans votre navigateur, sans confier votre mot de passe à NiceMailer.',
+      },
+      {
+        q: 'Puis-je utiliser plusieurs comptes ?',
+        a: 'Oui, autant que vous voulez, chez des fournisseurs différents. NiceMailer les montre ensemble : une seule Inbox, une seule recherche, une seule quarantaine, et vos décisions sur les expéditeurs valent pour tous vos comptes. La touche @ affiche un seul compte quand vous le voulez.',
       },
       {
         q: 'Existe-t-il une application iPhone ?',
