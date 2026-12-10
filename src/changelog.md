@@ -1,3 +1,38 @@
+## 0.4.0 — 2026-12-10
+
+NiceMailer now runs on Intel Macs, makes your own themes, keys and signatures from Settings, shares a mailbox's settings between your Macs, and gives AI agents your contact groups to keep. Nothing to do: a built-in theme you had changed becomes a theme of yours, « Clean (perso) », chosen in its place.
+
+### Added
+
+- **Install:** NiceMailer runs on Intel Macs (macOS 14 or later). Each release has a disk image for Apple Silicon and one for Intel, and each app updates itself with its own.
+- **Themes:** Make your own themes in Settings > Appearance, with a live preview of the window and of a menu. Each value has its control (sliders, switches, color swatches for light and dark, fonts, the blocks of the bar dragged into place), with the parent's value back in one click, ⌘Z to undo, export and import. `v` `t` ends with "Edit Themes…".
+- **Themes:** Your themes have a name of their own, and `nicemailer theme new | duplicate | set | unset | rename | delete | export | import` manages them from the terminal, without opening their file.
+- **Several Macs:** A mailbox used from several Macs can share its settings between them: screening decisions, folder roles, tags, contact groups and conversation titles sync through a `nicemailer-sync` folder on the server. Turn it on in account setup or in Settings; `nicemailer config-sync status | refuse | accept | revert | push | verify` manages it from the terminal.
+- **Several Macs:** The History names the Mac behind each change it received and filters by Mac (`f`, then `o` or a digit), and the status bar warns when a new Mac starts writing to a shared mailbox.
+- **AI agents:** Connect Claude Desktop from the new AI Agents tab of Settings: see whether it is connected (or still points to an old copy of NiceMailer), copy the command for Claude Code or the configuration for another client, and open the History of what agents did. `nicemailer config protected` shows the agents' rights, which only the app changes.
+- **AI agents:** An agent can keep your contact groups: create, rename, recolour or move one, add and remove people (by address or by conversation), list the members and their conversations. It cannot delete a group, and each of its changes is in the History.
+- **AI agents:** The History shows each draft an agent creates, changes or discards, with its recipients and attached files (never its text), so you can check whom it prepared to write to.
+- **Signatures:** Give each address of a mailbox its own signature in Settings > Accounts, where its other addresses (aliases, other domains delivered to it) are edited too. A new mail, a reply or a forward starts with the signature of the address it is sent from, under `-- ` and above the quoted mail; ⌥⌘F changes the address and its signature together, without moving the cursor.
+- **Keys:** Change any key in Settings > Shortcuts, without opening `keymap.toml`: the keys of each action, of the menus `s` and `v` and of the key that opens each menu. Search by name or by pressing a key, and undo a key taken from another action.
+- **Keys:** `nicemailer keymap add | remove | reset` does the same from the terminal: the file keeps its comments, the new keys apply at once, and the command says which action lost a key it took.
+- **Status bar:** `v` `?` shows or hides the key next to each block of the bar, whatever the theme; NiceMailer remembers the choice.
+
+### Changed
+
+- **Conversations:** When two conversations that both have a private title become one, the title given most recently is kept, instead of the older conversation's.
+- **Themes:** The four built-in themes can no longer be changed: you make your own from them. A `clean.toml` (or `geek.toml`, `regular.toml`, `minimal.toml`) you had changed becomes a theme of yours, « Clean (perso) », chosen in its place so that nothing looks different; one you never changed goes to the Trash.
+
+### Fixed
+
+- **Sync:** Body downloads and queued folder changes now check the folder and its IMAP `UIDVALIDITY` before writing to the mailbox or acting on the server, preventing stale operations from affecting the wrong message after a folder rebuild.
+- **Sync:** Syncing recovers more cleanly after Mac sleep, transient connection drops, and servers that rename or refuse a folder during a pass, without hanging or losing progress.
+- **Sending:** A sent message whose local save fails is no longer sent a second time on retry, and a draft whose remote copy is already gone no longer stalls draft synchronization.
+- **Accounts:** OAuth2 sign-in now binds strictly to loopback with a timeout and per-attempt cancellation, Keychain updates no longer lose credentials on error, and server changes are re-verified across IPv6/port formatting differences.
+- **Accounts:** Editing, deactivating, renaming or deleting an account named `perso` no longer interferes with the commented example in `accounts.toml`, and removing the last account keeps the template comments intact.
+- **Themes:** Deleting the active custom theme file now falls back cleanly to the default theme, and an edit that breaks a theme's inheritance chain no longer disrupts other themes that extend it.
+- **History:** A mail screened out of the Inbox shows once, "Sorted into …", instead of a second time as "Moved", and the mails screened together into one folder now share one row. In French, a screening now reads « Filtré » instead of « Trié ».
+- **Keys:** Multiple keys assigned to the same action in `keymap.toml` now keep their declared order, reserved menu navigation names (`next`, `previous`, `choose`, `choose_alt`) are rejected as custom menu names, and multi-line `[folder_order]` lists are edited cleanly by Settings > Folders.
+
 ## 0.3.5 — 2026-12-07
 
 A version updated by hand no longer refuses to open, and an account that cannot connect says why in Settings > Accounts too, even after a restart.
