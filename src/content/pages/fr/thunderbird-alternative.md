@@ -52,7 +52,7 @@ Thunderbird accumule vingt ans de barres d'outils, d'onglets, de volets et de mo
 - **Quatre thèmes intégrés.** **Clean** (sobre et proportionnel), **Regular** (fenêtre Mac avec barre d'outils en haut), **Geek** (police à chasse fixe, une ligne par mail, barre d'état avec raccourcis, ouverture en texte) et **Minimal** (sans animations, en texte). Tous sont personnalisables. Voir [Thèmes](/fr/docs/themes/).
 - **Conversations lisibles.** L'historique cité en fin de réponse, les signatures répétées et les « Envoyé de mon iPhone » sont repliés automatiquement (<kbd>T</kbd> révèle tout).
 - **Quarantaine par expéditeur.** Au lieu d'entretenir des dizaines de règles de filtrage manuelles, les inconnus attendent en [Quarantaine](/fr/docs/workflow/) : une touche les classe définitivement dans Inbox, Newsletter, Paperwork ou Banned, avec vérification anti-phishing (SPF/DKIM/DMARC).
-- **100 % clavier, inspiré de Vim.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> pour archiver, <kbd>/</kbd> pour chercher partout, <kbd>f</kbd> pour empiler et inverser des filtres précis, et toutes les touches personnalisables dans `~/.config/nicemailer/keymap.toml`.
+- **100 % clavier, inspiré de Vim.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> pour archiver, <kbd>/</kbd> pour chercher partout, <kbd>f</kbd> pour empiler et inverser des filtres précis, et toutes les touches personnalisables dans **Réglages › Raccourcis**.
 - **Même compatibilité sur les tags IMAP.** Les tags de NiceMailer sont enregistrés comme mots-clés IMAP standards — compatibles avec ceux de Thunderbird.
 
 ## Thunderbird et NiceMailer en un coup d'œil

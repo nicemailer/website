@@ -53,6 +53,12 @@ NiceMailer's folders are ordinary folders on your server. Whatever you file in N
 
 Add as many accounts as you like. The account picker, <kbd>@</kbd>, shows one account or all of them together. Drag the accounts in the Settings to change their order.
 
+## Addresses and signatures
+
+In **Settings › Accounts**, under an account, **Addresses and signatures** lists its main address and the other addresses its mailbox receives: aliases, other domains delivered to it. **Add an address** adds one, with the name people see in "From" and its own signature. Your mail server must allow sending from these addresses: NiceMailer can't check it, and an address it refuses fails at sending.
+
+When you write, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> chooses the address, and the email takes its signature. See [Signatures](/docs/reading-and-writing/#signatures).
+
 ## Several Macs
 
 A mailbox you use from several Macs, or that a team shares, can keep the same settings on each of them: who you accepted or banned, the folder of each role, the tags, the groups and the private titles of conversations. A decision taken on one Mac reaches the others in about two minutes.

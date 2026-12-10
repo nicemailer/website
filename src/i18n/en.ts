@@ -131,7 +131,7 @@ export default {
         },
         {
           title: 'AI that asks first',
-          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server (read and drafts only).',
+          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server: it reads, prepares drafts and keeps your contact groups, and never sends.',
         },
         {
           title: 'Open code, audited regularly',

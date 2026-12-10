@@ -99,6 +99,8 @@ Deleting a tag removes it from all its emails, on the server too, and can't be u
 
 Every change is recorded: the moves, the decisions, who made them (you, the sorting at arrival, an AI agent). The **History** screen (<kbd>;</kbd> <kbd>h</kbd>) shows them, newest first.
 
+A mail screened at arrival shows once, as "Sorted into …", and the mails screened together into one folder share one row. What an AI agent did is there too: the contact groups it changed and the drafts it prepared, with their recipients. See [Check what it did](/docs/ai/#check-what-it-did).
+
 If you [share an account's settings with other Macs](/docs/add-an-account/#several-macs), a change received from one of them shows its name in the "who" column. <kbd>f</kbd> then <kbd>o</kbd> keeps the changes of all the other Macs, <kbd>f</kbd> then a digit those of one of them.
 
 ## Your folders, your way

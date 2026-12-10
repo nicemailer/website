@@ -12,7 +12,7 @@ faq:
   - q: "NiceMailer fonctionne-t-il uniquement avec Gmail comme Mimestream ?"
     a: "Non. NiceMailer fonctionne avec Gmail, mais aussi iCloud, Fastmail, Outlook.com, Microsoft 365, Infomaniak, les grands opérateurs européens et n'importe quel serveur IMAP d'entreprise — le tout dans une seule interface avec recherche unifiée."
   - q: "Faut-il connaître Vim pour utiliser les raccourcis clavier ?"
-    a: "Non. Tout fonctionne aussi à la souris, les menus préfixes (;, m, s, v) affichent les touches disponibles au fur et à mesure, ? montre tous les raccourcis à tout moment, et chaque touche peut être personnalisée dans ~/.config/nicemailer/keymap.toml."
+    a: "Non. Tout fonctionne aussi à la souris, les menus préfixes (;, m, s, v) affichent les touches disponibles au fur et à mesure, ? montre tous les raccourcis à tout moment, et chaque touche peut être changée dans Réglages › Raccourcis."
   - q: "Pourquoi NiceMailer est-il gratuit alors que Superhuman, Mimestream et Spark sont payants ?"
     a: "NiceMailer n'a ni serveurs cloud intermédiaires à financer, ni équipe commerciale : il tourne entièrement sur votre Mac et il est développé de manière indépendante en logiciel libre (GNU AGPLv3). Son code source est public et vérifiable."
 ---
@@ -29,7 +29,7 @@ Si vous utilisez Superhuman pour ne jamais lâcher le clavier, vous retrouverez 
 - **Menus préfixes auto-documentés.** <kbd>;</kbd> pour changer de dossier ou ouvrir les Fichiers (<kbd>;</kbd> <kbd>F</kbd>), <kbd>m</kbd> pour déplacer (<kbd>m</kbd> <kbd>t</kbd> Todo, <kbd>m</kbd> <kbd>w</kbd> Waiting), <kbd>s</kbd> pour enregistrer, <kbd>v</kbd> pour l'affichage : chaque préfixe affiche la liste des secondes touches, et <kbd>?</kbd> résume tout.
 - **Tout ce que contient un mail en une touche (<kbd>l</kbd>).** Copiez un code de vérification 2FA, ouvrez un lien débarrassé de son adresse de pistage, appelez un numéro avec votre iPhone, ouvrez une pièce jointe ou copiez un lien permanent `nicemailer://m/…` vers Obsidian ou Notion.
 - **Vitesse mesurée : 2 ms, même sur 400 000 mails.** Ouvrir un dossier ou filtrer 400 000 mails sur de vraies personnes prend **2 ms** sur un MacBook Pro M1 — bien en dessous de la barre des 100 ms, y compris hors ligne.
-- **Touches 100 % modifiables.** Chaque raccourci peut être adapté dans `~/.config/nicemailer/keymap.toml`. Et si vous préférez la souris, tout fonctionne aussi au clic.
+- **Touches 100 % modifiables.** Chaque raccourci se change dans **Réglages › Raccourcis**, ou dans `~/.config/nicemailer/keymap.toml`. Et si vous préférez la souris, tout fonctionne aussi au clic.
 
 Voir tous les [raccourcis clavier](/fr/docs/keyboard/).
 

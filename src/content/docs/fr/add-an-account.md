@@ -53,6 +53,12 @@ Les dossiers de NiceMailer sont des dossiers ordinaires sur votre serveur. Ce qu
 
 Ajoutez autant de comptes que vous voulez. Le sélecteur de compte, <kbd>@</kbd>, montre un compte ou tous ensemble. Faites glisser les comptes dans les Réglages pour changer leur ordre.
 
+## Adresses et signatures
+
+Dans **Réglages › Comptes**, sous un compte, **Adresses et signatures** liste son adresse principale et les autres adresses que reçoit sa boîte : alias, autres domaines qui y arrivent. **Ajouter une adresse** en ajoute une, avec le nom affiché dans « De » et sa propre signature. Votre serveur de mail doit autoriser l'envoi depuis ces adresses : NiceMailer ne peut pas le vérifier, et une adresse qu'il refuse échoue à l'envoi.
+
+Quand vous écrivez, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> choisit l'adresse, et le mail prend sa signature. Voir [Signatures](/fr/docs/reading-and-writing/#signatures).
+
 ## Plusieurs Mac
 
 Une boîte que vous utilisez depuis plusieurs Mac, ou qu'une équipe partage, peut garder les mêmes réglages sur chacun d'eux : qui vous avez accepté ou banni, le dossier de chaque rôle, les tags, les groupes et les titres privés des conversations. Une décision prise sur un Mac atteint les autres en deux minutes environ.

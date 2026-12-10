@@ -14,7 +14,7 @@ Opening a folder takes a couple of milliseconds, even while new mail is being do
 
 Never used a keyboard shortcut? No problem: everything works with the mouse.
 
-But if you love keyboard shortcuts, you've come to the right place. Keys inspired by Vim to read, reply, file, tag and search without lifting your hands from the keyboard: <kbd>j</kbd> and <kbd>k</kbd> to move, <kbd>d</kbd> to archive, <kbd>r</kbd> to reply, <kbd>/</kbd> to search, <kbd>z</kbd> to undo. Press <kbd>?</kbd> at any time to see every key.
+But if you love keyboard shortcuts, you've come to the right place. Keys inspired by Vim to read, reply, file, tag and search without lifting your hands from the keyboard: <kbd>j</kbd> and <kbd>k</kbd> to move, <kbd>d</kbd> to archive, <kbd>r</kbd> to reply, <kbd>/</kbd> to search, <kbd>z</kbd> to undo. Press <kbd>?</kbd> at any time to see every key, and change any of them in the Settings.
 
 ### Don't search. Find.
 
@@ -78,7 +78,7 @@ Some email clients end up looking like Christmas trees. NiceMailer has a clean, 
 
 ### Your look, your rules
 
-Four themes come built in: **Clean**, the default; **Regular**, a Mac window with a toolbar, as in Mail; **Geek**, for those who live in their code editor; and **Minimal**, Clean in a monospaced font, with emails as text. The list shows one line per email, or three as in Mail: sender and date, subject, the beginning of the email. Each theme is a small text file you can change, or use to start your own. The keys and features are the same in all of them.
+Four themes come built in: **Clean**, the default; **Regular**, a Mac window with a toolbar, as in Mail; **Geek**, for those who live in their code editor; and **Minimal**, Clean in a monospaced font, with emails as text. The list shows one line per email, or three as in Mail: sender and date, subject, the beginning of the email. Make your own from them in the Settings, with a live preview of the window: every color, font and size, the blocks of the bar dragged into place. The keys and features are the same in all of them.
 
 ## Trust
 
@@ -114,7 +114,7 @@ NiceMailer uses your existing Claude subscription and stores no credentials. Eve
 
 ### Your AI assistant, connected to your mailbox
 
-Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", and prepare replies. It cannot send, move or delete anything: that rule is enforced by NiceMailer itself, not left to the AI, and NiceMailer's core only answers apps that carry its own code signature. You review every draft and send it yourself.
+Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. It cannot send, move or delete anything: that rule is enforced by NiceMailer itself, not left to the AI, and NiceMailer's core only answers apps that carry its own code signature. You review every draft and send it yourself, and the History shows everything it did.
 
 ### See who did what
 

@@ -132,7 +132,7 @@ const fr: Strings = {
         },
         {
           title: 'Une IA qui demande d’abord',
-          text: 'Votre IA est nativement intégrée, mais désactivée par défaut. Elle résume, traduit, rédige et suggère où ranger un mail, sans rien appliquer avant votre accord. Vous pouvez aussi brancher Claude Desktop ou Claude Code grâce au serveur MCP intégré (lecture et brouillons uniquement).',
+          text: 'Votre IA est nativement intégrée, mais désactivée par défaut. Elle résume, traduit, rédige et suggère où ranger un mail, sans rien appliquer avant votre accord. Vous pouvez aussi brancher Claude Desktop ou Claude Code grâce au serveur MCP intégré : il lit, prépare des brouillons et tient vos groupes de contacts, sans jamais envoyer.',
         },
         {
           title: 'Un code ouvert, audité régulièrement',

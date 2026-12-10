@@ -134,14 +134,23 @@ The AI above works inside NiceMailer, on what you are looking at. An AI agent wo
 
 NiceMailer comes with an MCP server, which lets an AI app use your mailbox as a source: Claude Desktop, Claude Code, or any app that supports the Model Context Protocol. You can then ask it "what am I waiting for?", "find the invoice of the plumber", "summarize my exchanges with Alice this month", or "prepare a reply".
 
-In NiceMailer, open the menu **NiceMailer › AI Agents**:
+In NiceMailer, open the Settings (<kbd>⌘</kbd> <kbd>,</kbd>) and the **AI Agents** tab:
 
-- **Connect to Claude Desktop** adds NiceMailer to Claude Desktop's settings. Restart Claude Desktop.
+- **Claude Desktop** shows whether it is connected. **Connect** adds NiceMailer to Claude Desktop's settings; restart Claude Desktop. If it still points to another copy of NiceMailer (you moved the app), **Connect Again** fixes it.
 - **Copy Command for Claude Code** copies the command to paste in Terminal.
 - **Copy MCP Configuration** copies the settings for another app.
+- **Show What Agents Did** opens the History of what the agents did.
+
+The menu **NiceMailer › AI Agents** offers the same three ways to connect.
 
 ### What an agent may do
 
-An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts to review and send yourself. It **cannot send, move, mark, delete or unsubscribe**. These limits are enforced by NiceMailer's core, not by the agent, and are not a setting an agent could change. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…). For the engineering details, see [Connecting an AI agent (MCP) to your mailbox without compromising security](/blog/secure-mcp-email-agent/).
+An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts to review and send yourself. It can also keep your contact groups: create, rename, recolour or move one, add and remove people (by address, or the people of a conversation), list their members and their conversations. Ask it "put everyone who wrote about the club's tournament in the Club group".
+
+It **cannot send, move, mark, delete or unsubscribe**, nor delete a contact group. These limits are enforced by NiceMailer's core, not by the agent, and are not a setting an agent could change: the rights of the agents are changed in the app only, and `nicemailer config protected` shows them. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…). For the engineering details, see [Connecting an AI agent (MCP) to your mailbox without compromising security](/blog/secure-mcp-email-agent/).
+
+### Check what it did
+
+Every change an agent makes is in the [History](/docs/workflow/#the-history): each contact group it changed, and each draft it created, changed or discarded, with its recipients and attached files (never its text). You see at a glance whom it prepared to write to, and a change to a group is undone from there.
 
 Keep in mind that the AI app sends what it reads to its own provider, under that provider's terms.

@@ -14,7 +14,7 @@ Ouvrir un dossier prend quelques millisecondes, même pendant le téléchargemen
 
 Vous n'utilisez jamais de raccourcis ? Aucun problème : tout fonctionne à la souris.
 
-Mais si vous aimez les raccourcis clavier, vous êtes au bon endroit. Des touches inspirées de Vim pour lire, répondre, ranger, étiqueter et chercher sans lever les mains du clavier : <kbd>j</kbd> et <kbd>k</kbd> pour avancer, <kbd>d</kbd> pour archiver, <kbd>r</kbd> pour répondre, <kbd>/</kbd> pour chercher, <kbd>z</kbd> pour annuler. <kbd>?</kbd> affiche toutes les touches, à tout moment.
+Mais si vous aimez les raccourcis clavier, vous êtes au bon endroit. Des touches inspirées de Vim pour lire, répondre, ranger, étiqueter et chercher sans lever les mains du clavier : <kbd>j</kbd> et <kbd>k</kbd> pour avancer, <kbd>d</kbd> pour archiver, <kbd>r</kbd> pour répondre, <kbd>/</kbd> pour chercher, <kbd>z</kbd> pour annuler. <kbd>?</kbd> affiche toutes les touches, à tout moment, et chacune se change dans les Réglages.
 
 ### Ne cherchez plus : trouvez enfin !
 
@@ -78,7 +78,7 @@ Certains clients mail finissent par ressembler à des sapins de Noël. NiceMaile
 
 ### À votre goût
 
-Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre de Mac avec barre d'outils, comme dans Mail ; **Geek**, pour ceux qui vivent dans leur éditeur de code ; et **Minimal**, Clean en police à chasse fixe, avec les mails en texte. La liste affiche une ligne par mail, ou trois comme dans Mail : expéditeur et date, objet, début du mail. Chaque thème est un petit fichier texte que vous pouvez modifier, ou copier pour créer le vôtre. Les touches et les fonctionnalités sont les mêmes dans tous.
+Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre de Mac avec barre d'outils, comme dans Mail ; **Geek**, pour ceux qui vivent dans leur éditeur de code ; et **Minimal**, Clean en police à chasse fixe, avec les mails en texte. La liste affiche une ligne par mail, ou trois comme dans Mail : expéditeur et date, objet, début du mail. Créez les vôtres à partir d'eux dans les Réglages, avec un aperçu de la fenêtre en direct : chaque couleur, police et taille, les blocs de la barre glissés à leur place. Les touches et les fonctionnalités sont les mêmes dans tous.
 
 ## Sécurisant
 
@@ -114,7 +114,7 @@ NiceMailer utilise votre abonnement Claude existant et ne stocke aucun identifia
 
 ### Votre assistant IA, branché sur votre boîte
 
-Grâce au serveur MCP de NiceMailer, Claude Desktop, Claude Code ou une application semblable peut chercher dans votre mail, lire les conversations et les pièces jointes, répondre à « Quels sont les mails urgents ou importants à traiter en priorité ? » et préparer des réponses. Il ne peut rien envoyer, déplacer ni supprimer : cette règle est imposée par NiceMailer lui-même, pas laissée à l'IA, et le cœur de NiceMailer ne répond qu'aux applications qui portent sa propre signature de code. Vous relisez chaque brouillon et l'envoyez vous-même.
+Grâce au serveur MCP de NiceMailer, Claude Desktop, Claude Code ou une application semblable peut chercher dans votre mail, lire les conversations et les pièces jointes, répondre à « Quels sont les mails urgents ou importants à traiter en priorité ? » préparer des réponses et tenir vos groupes de contacts. Il ne peut rien envoyer, déplacer ni supprimer : cette règle est imposée par NiceMailer lui-même, pas laissée à l'IA, et le cœur de NiceMailer ne répond qu'aux applications qui portent sa propre signature de code. Vous relisez chaque brouillon et l'envoyez vous-même, et l'Historique montre tout ce qu'il a fait.
 
 ### Qui a fait quoi
 

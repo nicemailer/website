@@ -53,22 +53,26 @@ Dans tous les thèmes, <kbd>v</kbd> <kbd>l</kbd> affiche la liste sur une ligne 
 
 Le thème Geek affiche la touche de chaque bloc de la barre d'état ; les autres non. <kbd>v</kbd> <kbd>?</kbd> (Afficher › Afficher les touches, ou Masquer les touches) les affiche ou les masque, quel que soit le thème. NiceMailer retient votre choix, dans tous les thèmes.
 
-## Modifier un thème
-
-Chaque thème est un fichier texte de `~/.config/nicemailer/themes/` : `clean.toml`, `regular.toml`, `geek.toml` et `minimal.toml`. Chaque réglage y est écrit en commentaire, après une ligne qui dit à quoi il sert. Retirez le `# ` devant une ligne et changez sa valeur : l'application applique le fichier dès que vous l'enregistrez.
-
-Un fichier qui contient une erreur est refusé en entier, et le thème reste tel qu'il était ; la barre d'état dit ce qui ne va pas. Une couleur de texte trop peu contrastée sur son fond est acceptée, avec un avertissement.
-
 ## Créer le vôtre
 
-```sh
-nicemailer theme new sepia --extends clean
-```
+Les quatre thèmes fournis ne se modifient pas : vous créez les vôtres à partir d'eux. Ouvrez **Réglages › Apparence**, ou choisissez **Modifier les thèmes…**, la dernière ligne de <kbd>v</kbd> <kbd>t</kbd>. La liste montre d'abord les thèmes fournis, puis les vôtres.
 
-Cette commande crée `themes/sepia.toml`, qui ne contient que ce qui diffère de Clean :
+- **Partir d'un thème.** **+** crée un thème à partir de celui que vous choisissez, **Dupliquer** copie celui qui est sélectionné, et un thème fourni sélectionné propose **Créer un thème à partir de …**. Un nouveau thème ne s'applique que lorsque vous cliquez sur **Utiliser ce thème**.
+- **Changer ses valeurs.** Chaque valeur a sa commande : un curseur pour une taille ou une durée, un interrupteur, un menu des polices, une pastille pour une couleur (une seule, une pour le clair et une pour le sombre, ou une couleur de macOS), et les blocs de la barre d'état, que l'on fait glisser à leur place. Un point signale les valeurs que votre thème fixe lui-même, et ↺ reprend la valeur du thème dont il hérite. Cherchez une valeur par son nom, ou gardez seulement celles qui sont modifiées.
+- **Voir tout de suite.** À droite, la fenêtre de NiceMailer et l'un de ses menus sont dessinés dans votre thème, en clair ou en sombre, et suivent chaque changement pendant que vous le faites. Les mails y sont inventés : rien de votre boîte n'y apparaît.
+- **Rien à enregistrer.** Chaque changement est écrit aussitôt, et <kbd>⌘</kbd> <kbd>Z</kbd> l'annule. Le menu **⋯** renomme, supprime (le fichier part à la Corbeille), montre le fichier dans le Finder, exporte et importe ; un fichier `.toml` déposé sur la liste est importé lui aussi.
+
+Un texte trop pâle sur son fond est signalé par un triangle orange, avec son contraste.
+
+**Vous venez de NiceMailer 0.3 ?** Si vous aviez modifié `clean.toml` (ou le fichier d'un autre thème fourni), il est devenu un thème à vous, « Clean (perso) », choisi à sa place : rien ne change à l'écran. Un fichier que vous n'aviez jamais modifié est parti à la Corbeille.
+
+## Les fichiers des thèmes
+
+Chacun de vos thèmes est un fichier texte de `~/.config/nicemailer/themes/`, qui ne contient que ce qui diffère du thème dont il hérite :
 
 ```toml
 version = 1
+name = "Sépia"
 extends = "clean"
 
 [colors]
@@ -76,6 +80,23 @@ background = { light = "#F6F0E4", dark = "#221E18" }
 text = { light = "#3B3025", dark = "#E8DFD0" }
 ```
 
-Un thème ne contient que des réglages : ni code, ni image, ni adresse à charger. Un thème qu'on vous envoie peut être déposé dans le dossier sans risque.
+Tous les autres réglages y sont écrits en commentaire, après une ligne qui dit à quoi ils servent : retirez le `# ` devant une ligne et changez sa valeur, l'application applique le fichier dès que vous l'enregistrez. Un fichier qui contient une erreur est refusé en entier, et le thème reste tel qu'il était ; la barre d'état dit ce qui ne va pas.
+
+Un thème ne contient que des réglages : ni code, ni image, ni adresse à charger. Un thème qu'on vous envoie peut être importé sans risque.
+
+## Depuis le Terminal
+
+La commande `nicemailer` fait ce que font les Réglages, sans ouvrir les fichiers :
+
+```sh
+nicemailer theme new "Sépia" --extends clean      # crée themes/sepia.toml
+nicemailer theme duplicate sepia "Sépia du soir"  # une copie
+nicemailer theme set sepia layout.row_height 22   # change une valeur
+nicemailer theme unset sepia layout.row_height    # reprend la valeur du parent
+nicemailer theme rename sepia "Ambre"
+nicemailer theme export ambre -o ~/Desktop/ambre.toml
+nicemailer theme import ~/Downloads/ambre.toml
+nicemailer theme delete ambre                     # à la Corbeille
+```
 
 `nicemailer theme list` liste les thèmes, `nicemailer theme check sepia` vérifie un fichier, et `nicemailer theme defaults clean` affiche tous les réglages d'un thème fourni, avec leur rôle.

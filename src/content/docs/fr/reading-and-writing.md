@@ -63,6 +63,10 @@ Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et document
 
 <kbd>Échap</kbd> ferme la réponse et garde le brouillon, dans Drafts (<kbd>;</kbd> <kbd>r</kbd>) et sur votre serveur. Si vous avez changé l'adresse d'envoi (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), le brouillon va dans les Drafts du compte de cette adresse.
 
+### Signatures
+
+Donnez à chacune de vos adresses sa propre signature dans **Réglages › Comptes** : voir [Adresses et signatures](/fr/docs/add-an-account/#adresses-et-signatures). Un nouveau mail, une réponse ou un transfert commence par la signature de l'adresse d'envoi, sous `-- ` et au-dessus du mail cité. <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> change l'adresse et sa signature ensemble, sans déplacer le curseur ; une signature que vous avez retouchée dans le mail reste telle que vous l'avez écrite.
+
 ## NiceMailer, l'app de mail de votre Mac
 
 Choisissez **NiceMailer › Faire de NiceMailer l'app de mail par défaut…** et confirmez dans la fenêtre que macOS affiche. Dès lors, les liens `mailto:` sur lesquels vous cliquez, dans Safari ou dans une autre app, ouvrent un nouveau mail dans NiceMailer, avec leurs destinataires, leur objet et leur texte. Un lien qui demande de joindre un fichier n'est pas suivi, et NiceMailer le dit.

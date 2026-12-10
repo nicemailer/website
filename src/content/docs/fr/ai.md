@@ -134,14 +134,23 @@ L'IA décrite plus haut travaille dans NiceMailer, sur ce que vous regardez. Un 
 
 NiceMailer est livré avec un serveur MCP, qui permet à une application d'IA d'utiliser votre boîte comme source : Claude Desktop, Claude Code, ou toute application compatible avec le Model Context Protocol. Vous pouvez alors lui demander « qu'est-ce que j'attends ? », « retrouve la facture du plombier », « résume mes échanges avec Alice ce mois-ci » ou « prépare une réponse ».
 
-Dans NiceMailer, ouvrez le menu **NiceMailer › Agents IA** :
+Dans NiceMailer, ouvrez les Réglages (<kbd>⌘</kbd> <kbd>,</kbd>) et l'onglet **Agents IA** :
 
-- **Connecter à Claude Desktop** ajoute NiceMailer aux réglages de Claude Desktop. Relancez Claude Desktop.
+- **Claude Desktop** indique s'il est connecté. **Connecter** ajoute NiceMailer aux réglages de Claude Desktop ; relancez Claude Desktop. S'il pointe encore vers une autre copie de NiceMailer (vous avez déplacé l'application), **Connecter à nouveau** le corrige.
 - **Copier la commande pour Claude Code** copie la commande à coller dans le Terminal.
 - **Copier la configuration MCP** copie les réglages pour une autre application.
+- **Voir ce qu'ont fait les agents** ouvre l'Historique de ce qu'ont fait les agents.
+
+Le menu **NiceMailer › Agents IA** propose les trois mêmes façons de se connecter.
 
 ### Ce qu'un agent peut faire
 
-Un agent peut chercher dans votre mail, lire les conversations et les pièces jointes, et préparer des brouillons, que vous retrouvez dans Drafts pour les relire et les envoyer vous-même. Il **ne peut ni envoyer, ni déplacer, ni marquer, ni supprimer, ni se désabonner**. Ces limites sont imposées par le noyau de NiceMailer, pas par l'agent, et ne sont pas un réglage qu'un agent pourrait modifier. Pour les détails techniques (signature de code, liste blanche, protection contre l'injection de prompt), voir [Connecter un agent IA (MCP) à sa boîte mail sans compromettre la sécurité](/fr/blog/secure-mcp-email-agent/).
+Un agent peut chercher dans votre mail, lire les conversations et les pièces jointes, et préparer des brouillons, que vous retrouvez dans Drafts pour les relire et les envoyer vous-même. Il peut aussi tenir vos groupes de contacts : créer, renommer, recolorer ou déplacer un groupe, y ajouter et en retirer des personnes (par adresse, ou les personnes d'une conversation), lister leurs membres et leurs conversations. Demandez-lui « mets tous ceux qui ont écrit au sujet du tournoi dans le groupe Club ».
+
+Il **ne peut ni envoyer, ni déplacer, ni marquer, ni supprimer, ni se désabonner**, ni supprimer un groupe de contacts. Ces limites sont imposées par le noyau de NiceMailer, pas par l'agent, et ne sont pas un réglage qu'un agent pourrait modifier : les droits des agents ne se changent que dans l'application, et `nicemailer config protected` les affiche. Pour les détails techniques (signature de code, liste blanche, protection contre l'injection de prompt), voir [Connecter un agent IA (MCP) à sa boîte mail sans compromettre la sécurité](/fr/blog/secure-mcp-email-agent/).
+
+### Vérifier ce qu'il a fait
+
+Chaque changement d'un agent figure dans l'[Historique](/fr/docs/workflow/#lhistorique) : chaque groupe de contacts qu'il a modifié, et chaque brouillon qu'il a créé, modifié ou supprimé, avec ses destinataires et ses pièces jointes (jamais son texte). Vous voyez d'un coup d'œil à qui il a préparé d'écrire, et un changement de groupe s'annule depuis là.
 
 Gardez en tête que l'application d'IA envoie ce qu'elle lit à son propre fournisseur, selon ses conditions.

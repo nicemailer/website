@@ -63,6 +63,10 @@ The **images** mode (<kbd>i</kbd>) also previews the attached photos and documen
 
 <kbd>Esc</kbd> closes the reply and keeps the draft, in Drafts (<kbd>;</kbd> <kbd>r</kbd>) and on your server. If you changed the sending address (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), the draft goes to the Drafts of that address's account.
 
+### Signatures
+
+Give each of your addresses its own signature in **Settings › Accounts**: see [Addresses and signatures](/docs/add-an-account/#addresses-and-signatures). A new email, a reply or a forward starts with the signature of the address it is sent from, under `-- ` and above the quoted email. <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> changes the address and its signature together, without moving the cursor; a signature you edited in the email stays as you wrote it.
+
 ## NiceMailer as your Mac's mail app
 
 Choose **NiceMailer › Make NiceMailer the Default Mail App…** and confirm in the window macOS shows. From then on, the `mailto:` links you click anywhere, in Safari or in another app, open a new email in NiceMailer, with their recipients, subject and text. A link that asks to attach a file is not followed, and NiceMailer says so.

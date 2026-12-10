@@ -52,7 +52,7 @@ Thunderbird carries twenty years of toolbars, tabs, panes, and bolted-on modules
 - **Four built-in themes.** **Clean** (rounded, proportional, HTML), **Regular** (a classic Mac window with a top toolbar), **Geek** (monospaced, one line per email, shortcut hints in the status bar, plain text), and **Minimal** (no animations, plain text). All four are customizable. See [Themes](/docs/themes/).
 - **Readable conversations.** Trailing quoted history, repeated signatures, and "Sent from my iPhone" fold away automatically (<kbd>T</kbd> expands everything).
 - **Per-sender Quarantine.** Instead of maintaining dozens of brittle filter rules, unknown senders wait in [Quarantine](/docs/workflow/): one key routes every past and future email from that sender to Inbox, Newsletter, Paperwork, or Banned, backed by SPF/DKIM/DMARC spoofing checks.
-- **100% keyboard-driven, Vim-inspired.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> to archive, <kbd>/</kbd> to search everywhere, <kbd>f</kbd> to combine and invert precise filters, and every keybinding customizable in `~/.config/nicemailer/keymap.toml`.
+- **100% keyboard-driven, Vim-inspired.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> to archive, <kbd>/</kbd> to search everywhere, <kbd>f</kbd> to combine and invert precise filters, and every keybinding customizable in **Settings › Shortcuts**.
 - **IMAP tag compatibility.** NiceMailer stores tags as standard IMAP keywords — compatible with the tags you already use in Thunderbird.
 
 ## Thunderbird vs. NiceMailer at a glance

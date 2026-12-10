@@ -95,6 +95,16 @@ Everything works with the mouse too. A click selects a conversation, <kbd>⌘</k
 
 ## Change the keys
 
-Every key can be changed, in the file `~/.config/nicemailer/keymap.toml`. A comment explains each action in it: open it, replace the key, save. The keys of the folders are simpler to change in **Settings › Folders**: see [Your folders, your way](/docs/workflow/#your-folders-your-way).
+Every key can be changed in **Settings › Shortcuts** (<kbd>⌘</kbd> <kbd>,</kbd>). Each action has a row with its keys: **+** adds the next key you press, a click on a key replaces it, **×** removes it, and the circular arrow gives the action its default keys back. The keys that open the menus <kbd>s</kbd> and <kbd>v</kbd>, and the second key of each of their items, are changed there too.
+
+A key another action had goes to the new one, and a line says which action lost it, with **Undo**. Search a row by its name, or press the key you are wondering about: what already uses <kbd>⌃</kbd> <kbd>D</kbd>? **Modified only** keeps the keys you changed. The keys of the folders are changed in **Settings › Folders**: see [Your folders, your way](/docs/workflow/#your-folders-your-way).
+
+The keys are written in `~/.config/nicemailer/keymap.toml`, where a comment explains each action: you can also edit it by hand, keep it with your dotfiles, or change it from the Terminal. The file keeps its comments, and the new keys apply at once:
+
+```sh
+nicemailer keymap add mail mail.archive e     # e archives too
+nicemailer keymap remove mail mail.archive d  # d no longer archives
+nicemailer keymap reset mail mail.archive     # back to the default keys
+```
 
 Comparing NiceMailer with other fast Mac email clients? See [A free, local alternative to Superhuman, Mimestream & Spark](/superhuman-mimestream-spark-alternative/).

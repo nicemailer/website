@@ -12,7 +12,7 @@ faq:
   - q: "Does NiceMailer only work with Gmail like Mimestream?"
     a: "No. NiceMailer works with Gmail as well as iCloud, Fastmail, Outlook.com, Microsoft 365, Infomaniak, European providers, and any corporate IMAP server — all inside one unified interface and instant search."
   - q: "Do I need to know Vim to use the keyboard shortcuts?"
-    a: "No. Everything works with the mouse too, prefix menus (;, m, s, v) display the available second keys as you type, pressing ? shows every shortcut at any time, and every key can be customized in ~/.config/nicemailer/keymap.toml."
+    a: "No. Everything works with the mouse too, prefix menus (;, m, s, v) display the available second keys as you type, pressing ? shows every shortcut at any time, and every key can be changed in Settings › Shortcuts."
   - q: "Why is NiceMailer free while Superhuman, Mimestream, and Spark charge subscriptions?"
     a: "NiceMailer has no cloud proxy infrastructure to pay for and no sales team: it runs entirely on your Mac and is built independently as free, open-source software (GNU AGPLv3). You can inspect the entire source code on GitHub."
 ---
@@ -29,7 +29,7 @@ If you use Superhuman to keep your hands on the keyboard, NiceMailer gives you t
 - **Self-documenting prefix menus.** <kbd>;</kbd> jumps to any folder or opens Files (<kbd>;</kbd> <kbd>F</kbd>), <kbd>m</kbd> moves (<kbd>m</kbd> <kbd>t</kbd> Todo, <kbd>m</kbd> <kbd>w</kbd> Waiting), <kbd>s</kbd> saves, <kbd>v</kbd> changes view: every prefix shows a compact menu of second keys, and <kbd>?</kbd> lists every shortcut.
 - **Everything inside an email in one key (<kbd>l</kbd>).** Copy a 2FA confirmation code, open a link stripped of its tracking wrapper, call a phone number through your iPhone, open an attachment, or copy a permanent `nicemailer://m/…` deep link into Obsidian or Notion.
 - **Measured speed: 2 ms, even across 400,000 emails.** Opening a folder or filtering 400,000 emails down to real people takes **2 ms** on a MacBook Pro M1 — well below the 100 ms bar, even offline.
-- **Every key is remappable.** Customize any shortcut in `~/.config/nicemailer/keymap.toml`. Prefer the mouse? Everything works with clicks too.
+- **Every key is remappable.** Change any shortcut in **Settings › Shortcuts**, or in `~/.config/nicemailer/keymap.toml`. Prefer the mouse? Everything works with clicks too.
 
 See the full [Keyboard shortcuts](/docs/keyboard/) guide.
 

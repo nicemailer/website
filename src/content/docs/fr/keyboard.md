@@ -95,6 +95,16 @@ Tout fonctionne aussi à la souris. Un clic sélectionne une conversation, <kbd>
 
 ## Changer les touches
 
-Toutes les touches peuvent être changées, dans le fichier `~/.config/nicemailer/keymap.toml`. Chaque action y est expliquée par un commentaire : ouvrez-le, remplacez la touche, enregistrez. Les touches des dossiers se changent plus simplement dans **Réglages › Dossiers** : voir [Des dossiers à votre façon](/fr/docs/workflow/#des-dossiers-à-votre-façon).
+Toutes les touches se changent dans **Réglages › Raccourcis** (<kbd>⌘</kbd> <kbd>,</kbd>). Chaque action a une ligne avec ses touches : **+** ajoute la prochaine touche pressée, un clic sur une touche la remplace, **×** la retire, et la flèche circulaire rend à l'action ses touches par défaut. Les touches qui ouvrent les menus <kbd>s</kbd> et <kbd>v</kbd>, et la seconde touche de chacun de leurs choix, se changent là aussi.
+
+Une touche qu'avait une autre action passe à la nouvelle, et une ligne dit quelle action l'a perdue, avec **Annuler**. Cherchez une ligne par son nom, ou en pressant la touche qui vous intrigue : qu'est-ce qui utilise déjà <kbd>⌃</kbd> <kbd>D</kbd> ? **Modifiés seulement** garde les touches que vous avez changées. Les touches des dossiers se changent dans **Réglages › Dossiers** : voir [Des dossiers à votre façon](/fr/docs/workflow/#des-dossiers-à-votre-façon).
+
+Les touches sont écrites dans `~/.config/nicemailer/keymap.toml`, où un commentaire explique chaque action : vous pouvez aussi le modifier à la main, le garder avec vos dotfiles, ou le changer depuis le Terminal. Le fichier garde ses commentaires, et les nouvelles touches s'appliquent aussitôt :
+
+```sh
+nicemailer keymap add mail mail.archive e     # e archive aussi
+nicemailer keymap remove mail mail.archive d  # d n'archive plus
+nicemailer keymap reset mail mail.archive     # retour aux touches par défaut
+```
 
 Si vous comparez NiceMailer à d'autres clients rapides sur Mac, voir [Alternative à Superhuman, Mimestream et Spark](/fr/superhuman-mimestream-spark-alternative/).

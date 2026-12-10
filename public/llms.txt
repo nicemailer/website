@@ -1,16 +1,16 @@
 # NiceMailer
 
-> NiceMailer is a free and open-source (GNU AGPLv3) native email client for macOS (Apple Silicon, macOS 14 Sonoma or later). It stays instant even with hundreds of thousands of emails, screens unknown senders in Quarantine before they reach your Inbox, stores every email locally on your Mac in immutable files, removes tracking pixels, and includes optional AI features plus a built-in read/draft-only MCP server for Claude Desktop and Claude Code.
+> NiceMailer is a free and open-source (GNU AGPLv3) native email client for macOS (Apple Silicon and Intel, macOS 14 Sonoma or later). It stays instant even with hundreds of thousands of emails, screens unknown senders in Quarantine before they reach your Inbox, stores every email locally on your Mac in immutable files, removes tracking pixels, and includes optional AI features plus a built-in MCP server (read, drafts and contact groups; it never sends) for Claude Desktop and Claude Code.
 
 ## Key facts
 
-- **Platform**: macOS 14 Sonoma or later, Apple Silicon (M1 and later).
+- **Platform**: macOS 14 Sonoma or later, on Apple Silicon (M1 and later) and Intel Macs.
 - **License & price**: Free and open source under the GNU AGPLv3 (`https://github.com/nicemailer/nicemailer`).
 - **Protocols & providers**: Any IMAP/SMTP provider (Gmail, iCloud, Fastmail, Outlook.com, Microsoft 365, Infomaniak, European ISPs, corporate servers).
 - **Performance**: 2 ms to open a folder or filter 400,000 emails down to real people; 36 s to import a 10 GB / 45,000-email mbox archive (measured on a MacBook Pro M1).
 - **Privacy**: Zero telemetry, no account to create, tracking pixels stripped on arrival, remote images blocked by default, phishing checks, all mail stored locally on your Mac.
-- **Workflow**: Quarantine for unknown senders (decide once per sender: Inbox, Paperwork, Newsletters, or Ban), Inbox / Archive / Todo / Waiting, keyboard-first shortcuts inspired by Vim, instant multi-account filtering, unified attachment browser, deep links (`nicemailer://m/...`) for Obsidian/Notion/Apple Notes.
-- **AI & MCP**: Off by default; optional local/user-configured AI summaries, translations, reply drafts, and routing suggestions; built-in MCP server (read and drafts only) for Claude Desktop and Claude Code.
+- **Workflow**: Quarantine for unknown senders (decide once per sender: Inbox, Paperwork, Newsletters, or Ban), Inbox / Archive / Todo / Waiting, keyboard-first shortcuts inspired by Vim (every key changeable in Settings), custom themes with a live editor, per-address signatures, settings shared between Macs, instant multi-account filtering, unified attachment browser, deep links (`nicemailer://m/...`) for Obsidian/Notion/Apple Notes.
+- **AI & MCP**: Off by default; optional local/user-configured AI summaries, translations, reply drafts, and routing suggestions; built-in MCP server (read, drafts and contact groups only, every change in the History) for Claude Desktop and Claude Code.
 - **Languages**: Available in 18+ languages (website in English and French).
 - **Author**: Achille Berès (independent developer in France).
 
