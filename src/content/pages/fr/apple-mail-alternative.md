@@ -118,6 +118,6 @@ Apple Mail garde souvent sur votre Mac des copies d'anciens comptes dont le serv
 
 Pour décider en toute transparence, voici aussi ce que NiceMailer ne fait pas :
 
-- **Apple Silicon uniquement** : Mac M1 et suivants, sous macOS 14 Sonoma ou plus récent (les Mac Intel ne sont pas pris en charge).
+- **macOS 14 Sonoma ou plus récent** : Mac Apple Silicon et Intel, chacun avec son téléchargement ; les versions plus anciennes de macOS ne sont pas prises en charge.
 - **Pas d'application iPhone dédiée** : NiceMailer utilise des dossiers IMAP standards, donc l'app Mail de votre iPhone voit vos mails rangés exactement comme sur votre Mac.
 - **IMAP uniquement** : les comptes POP ne sont pas pris en charge (Outlook.com et Microsoft 365 se connectent via votre navigateur).

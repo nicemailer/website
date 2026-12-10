@@ -64,7 +64,7 @@ Au-delà de la Quarantaine, NiceMailer couvre les usages qui font aimer HEY — 
 | **Vitesse & gros historiques** | Application web / wrapper | Natif macOS : 2 ms sur 400 000 mails |
 | **Raccourcis & productivité** | Raccourcis de base | Tout au clavier (inspiré de Vim), filtres combinables, liens directs vers Obsidian/Notion |
 | **IA & agents** | Non | IA optionnelle (désactivée par défaut) + serveur MCP pour Claude Desktop / Claude Code |
-| **Plateformes** | Web, Mac, Windows, Linux, iOS, Android | Mac (Apple Silicon, macOS 14+) ; dossiers IMAP visibles sur iPhone/autres clients |
+| **Plateformes** | Web, Mac, Windows, Linux, iOS, Android | Mac (Apple Silicon ou Intel, macOS 14+) ; dossiers IMAP visibles sur iPhone/autres clients |
 | **Réversibilité** | Export `mbox` nécessaire pour partir | Zéro enfermement : dossiers IMAP standards et stockage local ouvert |
 
 ## Passer de HEY à NiceMailer (et garder tout votre historique)
@@ -88,5 +88,5 @@ Tout reste sur votre Mac dans un compte d'archive consultable instantanément. L
 Pour choisir en toute connaissance de cause :
 
 - **HEY est un service d'hébergement mail complet** (webmail, calendrier intégré, apps mobiles iOS/Android, Windows et Linux).
-- **NiceMailer est un client de bureau pour Mac** (Apple Silicon, macOS 14 Sonoma ou plus récent). Il ne fournit pas d'adresse mail ni d'application iPhone dédiée : il s'appuie sur votre fournisseur IMAP, et l'app Mail de votre iPhone voit directement les dossiers rangés par NiceMailer.
+- **NiceMailer est un client de bureau pour Mac** (Apple Silicon ou Intel, macOS 14 Sonoma ou plus récent). Il ne fournit pas d'adresse mail ni d'application iPhone dédiée : il s'appuie sur votre fournisseur IMAP, et l'app Mail de votre iPhone voit directement les dossiers rangés par NiceMailer.
 - **Le tri s'exécute sur votre Mac.** Comme aucun serveur tiers ne lit votre boîte à votre place, le tri à l'arrivée (Quarantaine, Newsletter, Paperwork) se fait quand NiceMailer tourne sur votre Mac — en échange, personne d'autre que votre fournisseur mail et votre Mac n'accède jamais à vos messages.

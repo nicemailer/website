@@ -67,7 +67,7 @@ Thunderbird carries twenty years of toolbars, tabs, panes, and bolted-on modules
 | **IMAP tags** | Standard IMAP keywords | **Standard IMAP keywords** (compatible) |
 | **Screening unknown senders** | Manual filters + junk filter | **Per-sender Quarantine** + SPF/DKIM/DMARC phishing checks |
 | **Attachments** | Per-email only | **Files screen (`; F`)** across whole mailbox, Quick Look, zip export |
-| **Protocols & platforms** | IMAP, POP3, RSS, OpenPGP · Mac (Intel/ARM), Win, Linux | **IMAP only · Apple Silicon Mac (macOS 14+)** |
+| **Protocols & platforms** | IMAP, POP3, RSS, OpenPGP · Mac (Intel/ARM), Win, Linux | **IMAP only · Mac, Apple Silicon or Intel (macOS 14+)** |
 
 ## Moving from Thunderbird smoothly
 
@@ -85,6 +85,6 @@ A 10 GB archive of 45,000 emails imports in 36 seconds, and running the command 
 
 Thunderbird remains the right tool if you need:
 
-- **Windows, Linux, or an Intel Mac** (NiceMailer targets Apple Silicon Macs running macOS 14 Sonoma or later);
+- **Windows, Linux, or a Mac older than macOS 14** (NiceMailer runs on Apple Silicon and Intel Macs with macOS 14 Sonoma or later);
 - **POP3, RSS feeds, newsgroups (NNTP), or a built-in calendar**;
 - **Built-in OpenPGP / S/MIME encryption** or Thunderbird's add-on ecosystem.

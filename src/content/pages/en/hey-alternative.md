@@ -64,7 +64,7 @@ Beyond Quarantine, NiceMailer covers the daily habits that make HEY appealing â€
 | **Speed on large mailboxes** | Web app / wrapper | Native macOS: 2 ms across 400,000 emails |
 | **Keyboard & power features** | Basic shortcuts | Full keyboard control (Vim-inspired), composable filters, Obsidian/Notion deep links |
 | **AI & agents** | No | Optional AI (off by default) + built-in MCP server for Claude Desktop / Claude Code |
-| **Platforms** | Web, Mac, Windows, Linux, iOS, Android | Mac (Apple Silicon, macOS 14+); standard IMAP folders visible on iPhone/other clients |
+| **Platforms** | Web, Mac, Windows, Linux, iOS, Android | Mac (Apple Silicon or Intel, macOS 14+); standard IMAP folders visible on iPhone/other clients |
 | **Exit & portability** | Requires `mbox` export to leave | Zero lock-in: standard IMAP folders and open local storage |
 
 ## Moving from HEY to NiceMailer without losing your history
@@ -88,5 +88,5 @@ Everything stays locally on your Mac in an instantly searchable archive account.
 To help you make a clear-eyed choice:
 
 - **HEY is a hosted email service** with webmail, a built-in calendar, and native iOS, Android, Windows, and Linux apps.
-- **NiceMailer is a desktop client for Mac** (Apple Silicon, macOS 14 Sonoma or later). It does not host email addresses or include a dedicated iPhone app: it connects to your IMAP provider, and the Mail app on your iPhone sees the folders NiceMailer organizes.
+- **NiceMailer is a desktop client for Mac** (Apple Silicon or Intel, macOS 14 Sonoma or later). It does not host email addresses or include a dedicated iPhone app: it connects to your IMAP provider, and the Mail app on your iPhone sees the folders NiceMailer organizes.
 - **Screening runs locally on your Mac.** Because no third-party cloud server sits between you and your mail provider, incoming screening (Quarantine, Newsletter, Paperwork) runs while NiceMailer is open on your Mac â€” in return, nobody except your mail provider and your Mac ever touches your email.

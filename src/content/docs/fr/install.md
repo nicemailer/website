@@ -6,13 +6,12 @@ order: 1
 
 ## Ce qu'il vous faut
 
-- Un Mac Apple Silicon (M1 ou plus récent).
-- macOS 14 Sonoma ou plus récent.
+- Un Mac sous macOS 14 Sonoma ou plus récent, avec Apple Silicon (M1 ou plus récent) ou un processeur Intel.
 - Un compte mail qui propose l'IMAP : Gmail, iCloud, Outlook.com, Microsoft 365 et la plupart des autres. Voir [Ajouter votre compte](/fr/docs/add-an-account/) pour les fournisseurs pris en charge.
 
 ## Installer
 
-1. [Téléchargez la dernière version](https://github.com/nicemailer/nicemailer/releases/latest). C'est une image disque, `NiceMailer-<version>.dmg`.
+1. [Téléchargez la dernière version](https://github.com/nicemailer/nicemailer/releases/latest). C'est une image disque : `NiceMailer-<version>-AppleSilicon.dmg` pour un Mac Apple Silicon, `NiceMailer-<version>-Intel.dmg` pour un Mac Intel. Dans le doute, **menu Pomme › À propos de ce Mac** indique « Puce » pour Apple Silicon, « Processeur » pour Intel.
 2. Ouvrez-la et faites glisser **NiceMailer** dans le dossier **Applications**.
 3. Ouvrez NiceMailer depuis Applications.
 
@@ -24,7 +23,7 @@ L'application est signée et notarisée par Apple : macOS l'ouvre sans avertisse
 brew install --cask nicemailer/tap/nicemailer
 ```
 
-Homebrew installe aussi la commande `nicemailer`, pour utiliser NiceMailer depuis le Terminal.
+Homebrew choisit seul la version de votre Mac, et installe aussi la commande `nicemailer`, pour utiliser NiceMailer depuis le Terminal.
 
 ## Le premier lancement
 
@@ -61,7 +60,7 @@ Au premier appel, macOS vous demande d'autoriser NiceMailer dans **Réglages Sys
 
 NiceMailer se met à jour tout seul. Au deuxième lancement, il vous demande s'il peut chercher les nouvelles versions ; si vous acceptez, il regarde une fois par jour. Vous pouvez aussi choisir **NiceMailer › Rechercher les mises à jour…** à tout moment.
 
-Une mise à jour remplace l'application et son noyau ensemble. Si le format de votre boîte change, NiceMailer la copie d'abord et la remet en place en cas de problème : aucune mise à jour ne peut vous faire perdre votre mail.
+Chaque Mac reçoit la mise à jour faite pour son processeur. Une mise à jour remplace l'application et son noyau ensemble. Si le format de votre boîte change, NiceMailer la copie d'abord et la remet en place en cas de problème : aucune mise à jour ne peut vous faire perdre votre mail.
 
 Les changements de chaque version sont listés dans les [nouveautés](/fr/changelog/).
 

@@ -24,7 +24,8 @@ export default {
   download: {
     button: 'Download for Mac',
     version: (v: string) => `Version ${v}`,
-    requirements: 'macOS 14 or later, Apple Silicon',
+    requirements: 'macOS 14 or later, Apple Silicon or Intel',
+    intel: 'Intel Mac? Download the Intel version',
     license: 'Free and open source, AGPLv3',
     homebrew: 'Or with Homebrew',
     copy: 'Copy',
@@ -169,7 +170,7 @@ export default {
     items: [
       {
         q: 'Which Macs does it run on?',
-        a: 'Macs with Apple Silicon (M1 and later), on macOS 14 Sonoma or later. Intel Macs are not supported.',
+        a: 'Every Mac on macOS 14 Sonoma or later: Apple Silicon (M1 and later) and Intel. Each has its own download, and each keeps itself up to date with its own version.',
       },
       {
         q: 'Which email providers work?',
@@ -178,6 +179,10 @@ export default {
       {
         q: 'Can I use several accounts?',
         a: 'Yes, as many as you like, with different providers. NiceMailer shows them together: one Inbox, one search, one Quarantine, and your decisions about senders apply to every account. The @ key shows a single account whenever you want.',
+      },
+      {
+        q: 'Can I use it on several Macs?',
+        a: 'Yes. Turn on “Shared with other Macs” for an account, and your decisions about senders, your folders, tags, groups and private titles follow you from one Mac to the other, through your mailbox itself: no account to create, no other service. A team that shares a mailbox can do the same, and the History says which Mac made each change.',
       },
       {
         q: 'Is there an iPhone app?',

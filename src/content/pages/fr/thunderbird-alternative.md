@@ -67,7 +67,7 @@ Thunderbird accumule vingt ans de barres d'outils, d'onglets, de volets et de mo
 | **Tags IMAP** | Mots-clés IMAP standards | **Mots-clés IMAP standards** (compatibles) |
 | **Tri des inconnus** | Règles manuelles + filtre indésirables | **Quarantaine par expéditeur** + anti-phishing SPF/DKIM/DMARC |
 | **Pièces jointes** | Par mail uniquement | **Écran Fichiers (`; F`)** sur toute la boîte, Coup d'œil, export zip |
-| **Protocoles & plateformes** | IMAP, POP3, RSS, OpenPGP · Mac (Intel/ARM), Win, Linux | **IMAP uniquement · Mac Apple Silicon (macOS 14+)** |
+| **Protocoles & plateformes** | IMAP, POP3, RSS, OpenPGP · Mac (Intel/ARM), Win, Linux | **IMAP uniquement · Mac, Apple Silicon ou Intel (macOS 14+)** |
 
 ## Migrer depuis Thunderbird en douceur
 
@@ -85,6 +85,6 @@ Un export de 10 Go et 45 000 mails s'importe en 36 secondes, et relancer la comm
 
 Thunderbird reste le meilleur choix si vous avez besoin de :
 
-- **Windows, Linux ou un Mac Intel** (NiceMailer est conçu pour Mac Apple Silicon sous macOS 14 Sonoma ou plus récent) ;
+- **Windows, Linux ou un Mac antérieur à macOS 14** (NiceMailer fonctionne sur les Mac Apple Silicon et Intel sous macOS 14 Sonoma ou plus récent) ;
 - **POP3, flux RSS, groupes de discussion (NNTP) ou agenda intégré** ;
 - **Chiffrement OpenPGP ou S/MIME natif** et d'un écosystème d'extensions.

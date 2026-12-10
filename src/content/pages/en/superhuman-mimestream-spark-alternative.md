@@ -64,14 +64,14 @@ NiceMailer takes the opposite architecture:
 | **Quarantine / Screener** | No | No | Gatekeeper (paid) | **Yes, built in (per-sender Quarantine + anti-phishing)** |
 | **Unified attachment view** | No | No | Limited | **Files screen (`; F`), deduplicated, Quick Look, zip export** |
 | **Telemetry / account required** | Account required | License account | Account required | **No account, zero telemetry** |
-| **Platforms** | Mac, Windows, Web, iOS, Android | Mac only | Mac, Windows, iOS, Android | **Mac (Apple Silicon, macOS 14+)**; IMAP folders visible on iPhone |
+| **Platforms** | Mac, Windows, Web, iOS, Android | Mac only | Mac, Windows, iOS, Android | **Mac (Apple Silicon or Intel, macOS 14+)**; IMAP folders visible on iPhone |
 
 ## What those apps do that NiceMailer does not
 
 To compare fairly:
 
 - **No team collaboration features** such as shared inboxes, internal thread comments, or real-time shared drafts (found in Spark or Superhuman).
-- **No iPhone, Windows, or web app**: NiceMailer is a native Mac app (Apple Silicon, macOS 14+). Because it uses ordinary IMAP folders, the Mail app on your iPhone sees the exact same organization (Inbox, Todo, Waiting, Paperwork, Newsletter…).
+- **No iPhone, Windows, or web app**: NiceMailer is a native Mac app (Apple Silicon or Intel, macOS 14+). Because it uses ordinary IMAP folders, the Mail app on your iPhone sees the exact same organization (Inbox, Todo, Waiting, Paperwork, Newsletter…).
 - **Standard IMAP rather than the proprietary Gmail API**: unlike Mimestream, which mirrors Gmail-specific labels and categories via Google's API, NiceMailer uses standard IMAP so Gmail, iCloud, Fastmail, Outlook, and work servers all share one consistent workflow.
 
 ## Try it without changing a thing

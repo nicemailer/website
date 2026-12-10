@@ -70,7 +70,7 @@ Most of the email we receive is written by machines. NiceMailer tells them apart
 
 ### Conversations you can actually read
 
-Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, repeated signatures and copies of earlier messages are folded away, one key away if you need them. And when a subject says nothing ("Re: next steps"), give the conversation a title of your own, which only you see.
+Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, repeated signatures and copies of earlier messages are folded away, one key away if you need them. And when a subject says nothing ("Re: next steps"), give the conversation a title of your own, which only you see (and your other Macs, if you share their settings).
 
 ### Easy on your eyes
 
@@ -119,6 +119,10 @@ Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app 
 ### See who did what
 
 Every change to your mailbox is recorded: what you filed today, who banned that address, what your AI assistant did. Look back at your day from the History screen.
+
+### Several Macs, the same decisions
+
+Use the same mailbox from your iMac and your MacBook, or share it with a colleague: turn on "Shared with other Macs", and the decisions about senders, the folders, tags, groups and private titles follow from one Mac to the other within about two minutes. It goes through your mailbox itself, with no account to create and no other service. The History says which Mac made each change, and you can refuse the changes of a Mac at any time.
 
 ### Open source, so you can check
 

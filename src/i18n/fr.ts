@@ -25,7 +25,8 @@ const fr: Strings = {
   download: {
     button: 'Télécharger pour Mac',
     version: (v: string) => `Version ${v}`,
-    requirements: 'macOS 14 ou plus récent, Apple Silicon',
+    requirements: 'macOS 14 ou plus récent, Apple Silicon ou Intel',
+    intel: 'Mac Intel ? Téléchargez la version Intel',
     license: 'Libre et gratuit, AGPLv3',
     homebrew: 'Ou avec Homebrew',
     copy: 'Copier',
@@ -170,7 +171,7 @@ const fr: Strings = {
     items: [
       {
         q: 'Sur quels Mac fonctionne-t-il ?',
-        a: 'Les Mac Apple Silicon (M1 et suivants), avec macOS 14 Sonoma ou plus récent. Les Mac Intel ne sont pas pris en charge.',
+        a: 'Tous les Mac sous macOS 14 Sonoma ou plus récent : Apple Silicon (M1 et suivants) et Intel. Chacun a son téléchargement, et chacun se met à jour avec sa propre version.',
       },
       {
         q: 'Quels fournisseurs de mail sont pris en charge ?',
@@ -179,6 +180,10 @@ const fr: Strings = {
       {
         q: 'Puis-je utiliser plusieurs comptes ?',
         a: 'Oui, autant que vous voulez, chez des fournisseurs différents. NiceMailer les montre ensemble : une seule Inbox, une seule recherche, une seule quarantaine, et vos décisions sur les expéditeurs valent pour tous vos comptes. La touche @ affiche un seul compte quand vous le voulez.',
+      },
+      {
+        q: 'Puis-je l’utiliser sur plusieurs Mac ?',
+        a: 'Oui. Activez « Partagé avec d’autres Mac » pour un compte, et vos décisions sur les expéditeurs, vos dossiers, tags, groupes et titres privés vous suivent d’un Mac à l’autre, par votre boîte mail elle-même : aucun compte à créer, aucun autre service. Une équipe qui partage une boîte peut faire de même, et l’Historique dit quel Mac a fait chaque changement.',
       },
       {
         q: 'Existe-t-il une application iPhone ?',
