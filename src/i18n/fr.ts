@@ -34,7 +34,7 @@ const fr: Strings = {
   },
   hero: {
     eyebrow: 'Client mail libre pour Mac',
-    title: 'Rapide.\nReposant.\nSécurisant.',
+    title: 'Rapide.\nApaisant.\nSécurisant.',
     lead:
       'NiceMailer est un client mail pour Mac. Tout y est instantané, même avec des centaines de milliers de mails. Seules les personnes que vous avez choisies vont dans votre Inbox, et votre mail reste sur votre Mac : pour des décennies, sans rien sacrifier de votre vie privée.',
     shotAlt: 'La fenêtre de NiceMailer : la liste des conversations à gauche, un mail ouvert à droite.',
@@ -82,7 +82,7 @@ const fr: Strings = {
     },
     {
       id: 'calm',
-      title: 'Reposant',
+      title: 'Apaisant',
       lead: 'Seules les personnes que vous avez choisies arrivent dans votre Inbox. Les autres attendent en quarantaine une décision que vous ne prenez qu’une fois.',
       shot: 'quarantine',
       shotAlt: 'Les mails des expéditeurs inconnus, en quarantaine, avec un bouton par destination en haut de la fenêtre.',

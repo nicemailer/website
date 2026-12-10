@@ -1,7 +1,7 @@
 ---
 title: Fonctionnalités
 seoTitle: "Fonctionnalités : client mail Mac rapide et privé"
-description: Tout ce qui rend NiceMailer rapide, reposant et sécurisant.
+description: Tout ce qui rend NiceMailer rapide, apaisant et sécurisant.
 ---
 
 ## Rapide
@@ -34,7 +34,7 @@ Une touche, <kbd>l</kbd>, liste tout ce que contient un mail : ses liens, ses pi
 
 Chaque mail a un lien permanent, du type `[Objet du mail](nicemailer://m/3f9a0c2b7e41)`, copié depuis le mail en deux touches. Collez-le dans Obsidian, Notion ou n'importe quelle application de notes, et revenez au mail d'un clic, des années plus tard.
 
-## Reposant
+## Apaisant
 
 ### Les inconnus patientent en quarantaine
 
@@ -72,7 +72,7 @@ La plupart des mails que nous recevons sont écrits par des machines. NiceMailer
 
 Les longues conversations sont un mur de citations répétées, de signatures et de « Envoyé de mon iPhone ». NiceMailer montre chaque message avec seulement ce qu'il apporte : l'historique cité, les signatures répétées et les copies des messages précédents sont repliés, à une touche si vous en avez besoin. Et quand un objet ne dit rien (« Re: suite »), donnez à la conversation un titre à vous, que vous seul voyez (avec vos autres Mac, si vous partagez leurs réglages).
 
-### Reposant pour les yeux
+### Apaisant pour les yeux
 
 Certains clients mail finissent par ressembler à des sapins de Noël. NiceMailer a une interface sobre et calme : sa force tient à la vitesse avec laquelle il vous laisse trouver, lire, répondre et ranger. Et un vrai mode sombre assombrit même le fond blanc de votre newsletter préférée.
 

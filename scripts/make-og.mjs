@@ -40,7 +40,7 @@ const images = [
   {
     out: 'public/og-fr.png',
     shot: 'src/assets/screens/fr/clean/inbox-light.png',
-    tagline: 'Rapide. Reposant. Sécurisant.',
+    tagline: 'Rapide. Apaisant. Sécurisant.',
     what: 'Un client mail libre et gratuit pour Mac',
   },
 ];
