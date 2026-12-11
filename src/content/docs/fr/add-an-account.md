@@ -83,3 +83,19 @@ Depuis le Terminal, `nicemailer config-sync status` dit où en est le partage, e
 ## Le fichier des comptes
 
 Tout ce que vous réglez pour vos comptes dans les Réglages (serveurs, noms, adresses et signatures, actif ou inactif) est aussi écrit dans `~/.config/nicemailer/accounts.toml`. Vous pouvez modifier ce fichier à la main si besoin : NiceMailer l'applique dès que vous l'enregistrez, et s'il n'arrive pas à le lire, un bandeau en haut des Réglages dit pourquoi. Vos mots de passe n'y sont pas : ils restent dans le trousseau de macOS.
+
+### Supprimer un compte
+
+Effacer les lignes d'un compte dans `accounts.toml` ne le supprime pas : cela le désactive seulement. NiceMailer arrête de le synchroniser mais garde ses mails, ses fichiers téléchargés et ses mots de passe, pour qu'un fichier remplacé ou revenu à une ancienne version (depuis Git, par exemple) ne fasse rien perdre : si les lignes du compte reviennent, le compte revient intact.
+
+Pour supprimer un compte pour de bon, laissez-le dans le fichier et tapez dans le Terminal :
+
+```sh
+nicemailer account remove <compte>
+```
+
+`<compte>` est le nom dans `[accounts.<compte>]`. NiceMailer vous demande de le retaper pour confirmer (`--yes` saute la question), puis arrête le compte, le retire de `accounts.toml`, efface de votre Mac ses mails, dossiers et conversations, et du trousseau ses mots de passe. Les mails sur le serveur ne sont pas touchés.
+
+- Si vous avez déjà effacé les lignes du compte à la main, la commande répond qu'elle ne connaît pas le compte : remettez-les d'abord.
+- Les fichiers des mails téléchargés sont effacés dans l'heure ; `nicemailer raw gc` les efface tout de suite.
+- Pour un compte Outlook.com ou Microsoft 365, NiceMailer oublie son accès, mais Microsoft garde l'autorisation : révoquez-la dans la page Applications de votre compte Microsoft.

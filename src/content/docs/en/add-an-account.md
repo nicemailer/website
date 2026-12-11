@@ -83,3 +83,19 @@ From the Terminal, `nicemailer config-sync status` says where the sharing stands
 ## The accounts file
 
 Everything you set for your accounts in the Settings (servers, names, addresses and signatures, active or inactive) is also written in `~/.config/nicemailer/accounts.toml`. You can edit that file by hand if you need to: NiceMailer applies it as soon as you save it, and if it can't read it, a banner at the top of the Settings says why. Your passwords are not in it: they stay in the macOS Keychain.
+
+### Removing an account
+
+Deleting an account's lines from `accounts.toml` does not remove it: it only turns it off. NiceMailer stops syncing it but keeps its mail, downloaded files and passwords, so that a file replaced or brought back to an older version (from Git, say) loses nothing: if the account's lines come back, the account comes back intact.
+
+To remove an account for good, leave it in the file and type in the Terminal:
+
+```sh
+nicemailer account remove <account>
+```
+
+`<account>` is the name in `[accounts.<account>]`. NiceMailer asks you to type it again to confirm (`--yes` skips the question), then stops the account, takes it out of `accounts.toml`, deletes its mail, folders and conversations from your Mac and its passwords from the Keychain. The mail on the server is not touched.
+
+- If you already deleted the account's lines by hand, the command says it does not know the account: put them back first.
+- The downloaded email files are deleted within the hour; `nicemailer raw gc` deletes them at once.
+- For an Outlook.com or Microsoft 365 account, NiceMailer forgets its access, but Microsoft still lists the authorization: revoke it in the Apps page of your Microsoft account.
