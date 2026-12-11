@@ -110,7 +110,7 @@ AI in NiceMailer is optional, and off until you turn it on. Nothing is sent to t
 - **Read**: summarize a conversation and its action items, summarize an attached PDF or document, translate an email, check whether a suspicious email is a scam.
 - **Sort**: suggest where each email in Quarantine belongs, for you to confirm in one keystroke.
 
-NiceMailer uses your existing Claude subscription and stores no credentials. Every email is treated as data, never as an instruction: a malicious email cannot take control of the AI.
+NiceMailer uses your Claude subscription, an API key (Anthropic, OpenAI, Google, Mistral) or a local model. Your keys stay in the macOS Keychain. Every email is treated as data, never as an instruction: a malicious email cannot take control of the AI.
 
 ### Your AI assistant, connected to your mailbox
 

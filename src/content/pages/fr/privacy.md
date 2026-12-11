@@ -13,7 +13,8 @@ NiceMailer n'a aucune télémétrie : pas de statistiques, pas de mesure d'usage
 | Vos serveurs de mail (IMAP et SMTP) | En permanence, pour les comptes ajoutés | Ce qu'envoie tout client mail : votre identifiant, vos modifications, les mails que vous envoyez |
 | Votre résolveur DNS | À l'ajout d'un compte | Le domaine de votre adresse, pour trouver ses serveurs. La liste des fournisseurs connus est intégrée à l'application |
 | GitHub, pour les mises à jour | Une fois par jour, si vous l'avez accepté au deuxième lancement, ou quand vous choisissez Rechercher les mises à jour… | Une requête web ordinaire pour la liste des versions. Aucune information sur votre Mac ni sur votre usage |
-| Anthropic, par votre propre outil `claude` | Seulement quand vous lancez une commande d'IA, si vous l'avez activée | Le mail, la conversation, le brouillon ou la pièce jointe concernés, et rien d'autre |
+| Microsoft | Seulement pour un compte Outlook.com ou Microsoft 365 : à la connexion, puis pour renouveler l'accès | Votre connexion se fait dans votre navigateur : NiceMailer ne voit jamais votre mot de passe |
+| Le fournisseur d'IA que vous avez choisi (Anthropic, OpenAI, Google, Mistral, ou le serveur que vous indiquez) | Quand vous lancez une action d'IA. Aussi quand vous testez la connexion ou affichez ses modèles, sans aucun mail | Ce dont l'action a besoin : voir [L'IA et les agents IA](#lia-et-les-agents-ia). Avec Ollama sur votre Mac, rien ne sort |
 | Les serveurs de l'expéditeur | Seulement quand vous demandez les images distantes d'un mail | Les requêtes des images, comme dans un navigateur : l'expéditeur apprend que le mail a été ouvert, et votre adresse IP |
 | L'adresse de désabonnement de l'expéditeur | Seulement quand vous cliquez sur Se désabonner | Une requête sans cookie ni donnée personnelle, comme la liste le demande (RFC 8058) |
 
@@ -22,9 +23,11 @@ Les liens que vous ouvrez partent dans votre navigateur, et les numéros que vou
 ## Ce qui reste sur votre Mac
 
 - **Votre mail**, son index de recherche et tout ce que NiceMailer en apprend (qui est une personne, qui est un robot, vos décisions sur chaque expéditeur) sont dans votre dossier de données, `~/Library/Application Support/NiceMailer`.
-- **Vos mots de passe** sont dans le trousseau de macOS, jamais dans un fichier.
+- **Vos mots de passe et vos clés API** sont dans le trousseau de macOS, jamais dans un fichier.
 - **Vos contacts** sont lus dans l'application Contacts quand vous cherchez un expéditeur, et ne sont jamais copiés dans NiceMailer.
 - **L'historique des appels à l'IA** (la demande, la réponse) reste sur votre Mac pendant 30 jours.
+
+Une exception, si vous l'activez : le [partage entre plusieurs Mac](/fr/docs/add-an-account/#plusieurs-mac) écrit vos décisions, le dossier de chaque rôle, vos tags, vos groupes et vos titres privés dans un dossier de votre boîte, sur votre serveur de mail. Quiconque peut ouvrir la boîte peut les lire.
 
 ## Le pistage par les expéditeurs
 
@@ -32,7 +35,15 @@ Beaucoup de mails contiennent des pixels espions : des images invisibles qui ne 
 
 ## L'IA et les agents IA
 
-L'IA est désactivée tant que vous ne l'activez pas. Même activée, rien ne part en arrière-plan : chaque appel est lancé par vous, sur ce que vous voyez. NiceMailer utilise l'outil en ligne de commande `claude`, connecté à votre propre abonnement Claude, et vérifie à chaque appel qu'il ne peut ni lancer de commande, ni naviguer sur le web, ni lire vos fichiers.
+L'IA est désactivée tant que vous ne l'activez pas. Même activée, rien ne part en arrière-plan : chaque action est lancée par vous, sur le brouillon, le mail, les mails marqués, ou toute la Quarantaine quand vous demandez de la trier.
+
+Votre demande va directement au fournisseur choisi, sans passer par nous, et jamais à un autre s'il échoue. Il la traite selon ses propres conditions. Avec une clé Gemini gratuite, hors de l'Espace économique européen, de la Suisse et du Royaume-Uni, Google peut s'en servir pour améliorer ses produits.
+
+**Ce qui est envoyé** : le texte concerné, avec ses expéditeur, destinataires, date et objet. Selon l'action, s'y ajoutent vos adresses, le titre privé de la conversation et ce que NiceMailer sait de l'expéditeur : votre décision, le nombre de mails reçus, si vous lui avez déjà écrit. Cela sert par exemple à repérer une arnaque.
+
+**Pour que rien ne sorte de votre Mac**, choisissez Ollama installé sur celui-ci. Voir [Choisir un fournisseur](/fr/docs/ai/#choisir-un-fournisseur).
+
+L'IA n'a aucun outil : elle ne peut ni lancer de commande, ni naviguer sur le web, ni lire vos fichiers. Avec `claude`, l'outil d'Anthropic qui utilise votre abonnement, NiceMailer le vérifie à chaque appel.
 
 Si vous branchez une application d'IA comme Claude Desktop sur NiceMailer, cette application peut lire votre mail pour répondre à vos questions, et envoie ce qu'elle lit à son propre fournisseur d'IA, selon ses conditions. NiceMailer la laisse lire et préparer des brouillons. Elle n'envoie rien sans vous : chaque mail dont elle demande l'envoi attend votre clic dans NiceMailer. Elle ne déplace et ne supprime des mails que si vous l'autorisez dans les Réglages, ce qui est désactivé par défaut.
 

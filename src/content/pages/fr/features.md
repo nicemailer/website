@@ -110,7 +110,7 @@ L'IA est facultative dans NiceMailer, et désactivée tant que vous ne l'activez
 - **Lire** : résumer une conversation et ses actions à faire, résumer un PDF ou un document joint, traduire un mail, vérifier si un mail suspect est une arnaque.
 - **Trier** : suggérer où ranger chaque mail de la Quarantaine, à confirmer d'une touche.
 
-NiceMailer utilise votre abonnement Claude existant et ne stocke aucun identifiant. Chaque mail est traité comme une donnée, jamais comme une instruction : un mail malveillant ne peut pas prendre le contrôle de l'IA.
+NiceMailer utilise votre abonnement Claude, une clé API (Anthropic, OpenAI, Google, Mistral) ou un modèle local. Vos clés restent dans le trousseau de macOS. Chaque mail est traité comme une donnée, jamais comme une instruction : un mail malveillant ne peut pas prendre le contrôle de l'IA.
 
 ### Votre assistant IA, branché sur votre boîte
 

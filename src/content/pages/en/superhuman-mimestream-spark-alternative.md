@@ -50,7 +50,7 @@ NiceMailer takes the opposite architecture:
 - **Direct connection to your mail servers.** NiceMailer talks straight to your IMAP and SMTP servers (plus GitHub for update checks if you allow it). No third-party server ever reads, indexes, or stores your email. See the complete connection list on the [Privacy](/privacy/) page.
 - **Zero telemetry, no tracking pixels.** Zero analytics in the app. Tracking pixels are stripped on arrival, remote images load only when you ask, and forged senders are caught with SPF/DKIM/DMARC checks.
 - **Your email stays on your Mac for decades.** Every message is kept byte for byte as received in immutable local files (`raw.noindex/`, ~23 GB for 400,000 emails). Instant offline search, incremental Time Machine or `rsync` backups, and fast `mbox` imports (10 GB in 36 seconds) for closed accounts.
-- **Optional AI that stays under your control.** AI is off by default with no per-seat fee. When enabled, NiceMailer uses your own `claude` tool, applies nothing without your confirmation, and offers an MCP server where an agent's email leaves only once you click Send.
+- **Optional AI that stays under your control.** AI is off by default with no per-seat fee. When enabled, NiceMailer uses the provider of your choice, or a local model, applies nothing without your confirmation, and offers an MCP server where an agent's email leaves only once you click Send.
 
 ## At a glance: Superhuman, Mimestream, Spark & NiceMailer
 
