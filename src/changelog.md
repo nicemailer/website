@@ -1,3 +1,30 @@
+## 0.4.1 — 2026-12-11
+
+An AI agent can now file your mail and ask to send a draft, which leaves only once you confirm it. ⌘K opens a command palette, the reader shows the alias a mail used, and private replies to a list become conversations of their own. Nothing to do: the first start upgrades the database in a few seconds, then splits the existing list conversations in the background.
+
+### Added
+
+- **Command palette:** Press `⌘K` while reading a mail or writing a draft to open a palette of every action on that mail or draft, grouped by section, with each action's keys. A search finds actions in the sub-menus and AI prompts too.
+- **AI agents:** An agent connected by MCP can ask to send a draft it wrote. NiceMailer shows you the mail as it would leave, in a window of its own: the recipients you never wrote to are marked, and each attached file shows the path it came from. Nothing leaves until you click Send (no key decides it, and the window never takes your keyboard), the undo delay still applies, and a request you do not answer expires after an hour. An agent may ask at most 10 times an hour, 3 at once.
+- **AI agents:** Once you allow it in Settings > AI Agents, an agent connected by MCP can file your mail: move conversations (to the bin, Junk or Banned too), mark them read or unread, flag and tag them, and undo its own moves. It never lets a sender into your Inbox, never confirms a sender that may be forged, cannot undo what you did, and is limited to 200 conversations an hour to the bin, Junk or Banned.
+- **Reader:** A mail sent from one of your aliases or received on one says so: "via billing" after its subject in the list, "via billing@…" with its recipients in the reader, even when it reached the alias in Bcc.
+- **Reader:** The signature at the end of a person's mail (their name, then title, company, phones, logo) is now folded away even in their first mail, or when it changes from one mail to the next, in the text and HTML views.
+- **Accounts:** In Settings > Accounts, each active IMAP account has a **Synchronization status…** button: its connection, the changes not yet sent to the server, the bodies still to download and the server folder of each role (the same as `nicemailer sync status`), with a **Refresh** button.
+
+### Changed
+
+- **Reader:** Private replies to a mailing list are now conversations of their own: when people answer your mail to a list directly to you, each exchange is filed and read apart from the list's conversation. The list's conversation names each private exchange under its title ("Private exchange with Alice"), each exchange names the list ("Private reply to a mail sent to Club"), and a click opens the other one. Existing conversations are split in the background after the update.
+- **Reader:** In a conversation, a mail always comes after the one it answers, even when your reply was copied to Sent late, and a mail answering one that is missing from NiceMailer says so.
+- **Replies:** A reply leaves from the alias the mail was delivered to, even when it reached it in Bcc or through a list, and a reminder of your own mail leaves from the address it was sent from.
+- **Writing:** Inserting or editing a link in formatted mode is now `⌥⌘K`, so that `⌘K` opens the command palette everywhere.
+- **Writing:** When you paste formatted text in formatted mode, the space between its paragraphs is kept as an empty line, including spacing set by the page's own CSS. Before, the paragraphs ended up glued together.
+
+### Fixed
+
+- **Sending:** A mail sent from an Outlook.com or Microsoft 365 account is kept once in Sent, not twice, and the answers to it join its conversation.
+- **Reader:** A reply that copies the earlier mail under its "On … wrote:" line without quoting it, as Mail on iPhone and iPad does, now has that history folded away in the text view, instead of showing it as the sender's text.
+- **Screening:** On servers that split their verdict into several headers, such as Infomaniak, a mail signed by its own domain is now recognised as authenticated instead of "not authenticated". This applies to the mails received from now on.
+
 ## 0.4.0 — 2026-12-10
 
 NiceMailer now runs on Intel Macs, makes your own themes, keys and signatures from Settings, shares a mailbox's settings between your Macs, and gives AI agents your contact groups to keep. Nothing to do: a built-in theme you had changed becomes a theme of yours, « Clean (perso) », chosen in its place.
