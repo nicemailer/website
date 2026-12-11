@@ -79,3 +79,7 @@ To stop sharing on one Mac, turn the switch off: the others keep sharing. To sto
 The names are declared by each Mac, not proven: refusing a Mac guards against a colleague's mistakes, not against someone who can already write in your mailbox.
 
 From the Terminal, `nicemailer config-sync status` says where the sharing stands, and `nicemailer config-sync push` sends and reads the changes at once.
+
+## The accounts file
+
+Everything you set for your accounts in the Settings (servers, names, addresses and signatures, active or inactive) is also written in `~/.config/nicemailer/accounts.toml`. You can edit that file by hand if you need to: NiceMailer applies it as soon as you save it, and if it can't read it, a banner at the top of the Settings says why. Your passwords are not in it: they stay in the macOS Keychain.

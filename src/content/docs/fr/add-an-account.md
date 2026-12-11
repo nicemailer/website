@@ -79,3 +79,7 @@ Pour arrêter le partage sur un Mac, désactivez l'interrupteur : les autres con
 Les noms sont déclarés par chaque Mac, pas prouvés : refuser un Mac protège des erreurs d'un collègue, pas de quelqu'un qui peut déjà écrire dans votre boîte.
 
 Depuis le Terminal, `nicemailer config-sync status` dit où en est le partage, et `nicemailer config-sync push` envoie et lit les changements tout de suite.
+
+## Le fichier des comptes
+
+Tout ce que vous réglez pour vos comptes dans les Réglages (serveurs, noms, adresses et signatures, actif ou inactif) est aussi écrit dans `~/.config/nicemailer/accounts.toml`. Vous pouvez modifier ce fichier à la main si besoin : NiceMailer l'applique dès que vous l'enregistrez, et s'il n'arrive pas à le lire, un bandeau en haut des Réglages dit pourquoi. Vos mots de passe n'y sont pas : ils restent dans le trousseau de macOS.
