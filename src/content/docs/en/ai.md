@@ -145,12 +145,37 @@ The menu **NiceMailer › AI Agents** offers the same three ways to connect.
 
 ### What an agent may do
 
-An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts to review and send yourself. It can also keep your contact groups: create, rename, recolour or move one, add and remove people (by address, or the people of a conversation), list their members and their conversations. Ask it "put everyone who wrote about the club's tournament in the Club group".
+An agent can search your email, read conversations and attachments, and prepare drafts, which you find in Drafts. It can also keep your contact groups: create, rename, recolour or move one, add and remove people (by address, or the people of a conversation), list their members and their conversations. Ask it "put everyone who wrote about the club's tournament in the Club group".
 
-It **cannot send, move, mark, delete or unsubscribe**, nor delete a contact group. These limits are enforced by NiceMailer's core, not by the agent, and are not a setting an agent could change: the rights of the agents are changed in the app only, and `nicemailer config protected` shows them. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…). For the engineering details, see [Connecting an AI agent (MCP) to your mailbox without compromising security](/blog/secure-mcp-email-agent/).
+Two more things need you: **sending**, which you confirm email by email, and **filing**, which you allow in the Settings. Both are described below.
+
+It **can never** send an email without your click, let a sender into your Inbox, change a draft you wrote, unsubscribe, or delete a contact group. These limits are enforced by NiceMailer's core, not by the agent: the rights of the agents are changed in the app only, and `nicemailer config protected` shows them. The core only answers apps signed by NiceMailer, and an agent cannot attach hidden or private files to a draft (`~/.ssh`, `.env`, `~/Library`…). For the engineering details, see [Connecting an AI agent (MCP) to your mailbox without compromising security](/blog/secure-mcp-email-agent/).
+
+### Sending: you confirm each email
+
+Ask an agent to "reply to Alice that Tuesday works, and send it": it writes the draft, then asks to send it. NiceMailer opens a window that shows the email as it would leave:
+
+- the address it is sent from, its subject and its whole text;
+- its recipients, with those you have never written to marked **never written to**;
+- its attached files, each with its size and the path it came from on your Mac.
+
+Nothing leaves until you click **Send**. No key decides it, not even <kbd>Return</kbd>, and the window never takes your keyboard: something you were typing elsewhere cannot send an email. Until you decide, the draft is frozen, so the email you read is the one that leaves. The five seconds to cancel with <kbd>z</kbd> still apply.
+
+**Refuse** leaves the email in Drafts, for you to change or discard. A request you don't answer expires after an hour, and its email stays in Drafts too. An agent may ask at most 10 times an hour, with 3 requests waiting at once.
+
+### Filing: only if you allow it
+
+Turn on **Allow agents to file mail** in the AI Agents tab, and an agent can move conversations (to Deleted, Junk or Banned too), mark them read or unread, flag and tag them. You can then ask "archive the newsletters I have read" or "put what needs an answer in Todo". It is off by default, and turning it off stops the agent at its next action.
+
+The [rules of the workflow](/docs/workflow/) apply as they do for you: moving a conversation to Newsletter, Paperwork or Banned decides for its sender too. Some limits stay, whatever you ask:
+
+- **It never lets a sender into your Inbox.** It can move an email from Quarantine to the Inbox, but the sender's next one goes to Quarantine again: accepting someone is up to you.
+- **It never confirms a sender that may be [forged](/docs/workflow/#forged-senders).**
+- **It only undoes its own moves**, never yours. Ask it "what did you file this morning?", then "put it all back".
+- **It moves at most 200 conversations an hour** to Deleted, Junk or Banned.
 
 ### Check what it did
 
-Every change an agent makes is in the [History](/docs/workflow/#the-history): each contact group it changed, and each draft it created, changed or discarded, with its recipients and attached files (never its text). You see at a glance whom it prepared to write to, and a change to a group is undone from there.
+Every change an agent makes is in the [History](/docs/workflow/#the-history): each conversation it filed, each contact group it changed, and each draft it created, changed or discarded, with its recipients and attached files (never its text). Each request to send is there too, with what you decided. You see at a glance whom it prepared to write to, and a change to a group is undone from there.
 
 Keep in mind that the AI app sends what it reads to its own provider, under that provider's terms.

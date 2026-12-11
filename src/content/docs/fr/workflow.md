@@ -99,7 +99,7 @@ Supprimer un tag le retire de tous ses mails, sur le serveur aussi, et ne s'annu
 
 Chaque changement est consigné : les déplacements, les décisions, qui les a pris (vous, le tri à l'arrivée, un agent IA). L'écran **Historique** (<kbd>;</kbd> <kbd>h</kbd>) les montre, du plus récent au plus ancien.
 
-Un mail filtré à son arrivée n'apparaît qu'une fois, comme « Filtré », et les mails filtrés ensemble dans un même dossier partagent une ligne. Ce qu'a fait un agent IA y figure aussi : les groupes de contacts qu'il a modifiés et les brouillons qu'il a préparés, avec leurs destinataires. Voir [Vérifier ce qu'il a fait](/fr/docs/ai/#vérifier-ce-quil-a-fait).
+Un mail filtré à son arrivée n'apparaît qu'une fois, comme « Filtré », et les mails filtrés ensemble dans un même dossier partagent une ligne. Ce qu'a fait un agent IA y figure aussi : les conversations qu'il a rangées, les groupes de contacts qu'il a modifiés, les brouillons qu'il a préparés, avec leurs destinataires, et ses demandes d'envoi. Voir [Vérifier ce qu'il a fait](/fr/docs/ai/#vérifier-ce-quil-a-fait).
 
 Si vous [partagez les réglages d'un compte avec d'autres Mac](/fr/docs/add-an-account/#plusieurs-mac), un changement reçu de l'un d'eux affiche son nom dans la colonne « qui ». <kbd>f</kbd> puis <kbd>o</kbd> garde les changements de tous les autres Mac, <kbd>f</kbd> puis un chiffre ceux de l'un d'eux.
 

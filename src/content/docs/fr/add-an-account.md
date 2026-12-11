@@ -59,6 +59,12 @@ Dans **Réglages › Comptes**, sous un compte, **Adresses et signatures** liste
 
 Quand vous écrivez, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> choisit l'adresse, et le mail prend sa signature. Voir [Signatures](/fr/docs/reading-and-writing/#signatures).
 
+Un mail envoyé depuis un alias, ou reçu sur l'un d'eux, le dit : « via compta » après son objet dans la liste, « via compta@… » à côté de ses destinataires quand vous l'ouvrez, même si l'alias était en Cci. Votre réponse part de ce même alias, sans que vous ayez à le choisir.
+
+## Tout est-il synchronisé ?
+
+Sur la page d'un compte actif dans les Réglages, **État de la synchronisation…** montre sa connexion, les changements pas encore envoyés au serveur, les mails dont le texte reste à télécharger, et le dossier du serveur utilisé pour chaque rôle. **Actualiser** relit cet état. Depuis le Terminal, `nicemailer sync status` dit la même chose.
+
 ## Plusieurs Mac
 
 Une boîte que vous utilisez depuis plusieurs Mac, ou qu'une équipe partage, peut garder les mêmes réglages sur chacun d'eux : qui vous avez accepté ou banni, le dossier de chaque rôle, les tags, les groupes et les titres privés des conversations. Une décision prise sur un Mac atteint les autres en deux minutes environ.

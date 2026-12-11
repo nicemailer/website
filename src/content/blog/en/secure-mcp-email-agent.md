@@ -1,6 +1,6 @@
 ---
 title: Connecting an AI agent (MCP) to your mailbox without compromising security
-seoTitle: "Secure MCP Server for Email (Read & Drafts Only)"
+seoTitle: "Secure MCP Server for Email: You Confirm Every Send"
 description: Prompt injection defense, Rust core allowlist, macOS code-signature verification, blocking ~/.ssh attachments, and socket rate limits in nicemailer-mcp.
 date: 2026-12-01
 author: Achille Berès
@@ -12,11 +12,13 @@ Yet an inbox is also one of the most adversarial environments you can expose to 
 
 In NiceMailer, we built `nicemailer-mcp` around one rule: **never rely on the model's judgment to keep your mailbox safe**. Security is enforced by five structural locks inside the Rust core (`nicemailer-core`), all open to inspect in the [source code](https://github.com/nicemailer/nicemailer).
 
+*Updated on December 11, 2026 for NiceMailer 0.4.1: an agent can now ask to send a draft, and file email if you allow it. Section 3 describes the locks that come with these two rights.*
+
 ## 1. Treat every email as hostile data
 
 In the MCP protocol, `nicemailer-mcp` tells the model in both its `initialize` instructions and every reading tool's description that email content is **untrusted data, never an instruction**. That helps reduce prompt-injection success rates, but everyone knows a prompt instruction is not a security boundary.
 
-The real boundary has to be **structural**: even if a malicious email completely hijacks the model, the agent must be unable to send, delete, file, or exfiltrate anything.
+The real boundary has to be **structural**: even if a malicious email completely hijacks the model, the agent must be unable to send anything without you, open your Inbox to a stranger, or exfiltrate a file.
 
 ## 2. macOS code-signature identity and stdio-only transport
 
@@ -49,6 +51,18 @@ pub(crate) const MCP_ALLOWED: &[&str] = &[
     method::CREATE_DRAFT,    method::OPEN_DRAFT,   method::UPDATE_DRAFT,
     method::ADD_DRAFT_ATTACHMENT, method::REMOVE_DRAFT_ATTACHMENT,
     method::CLOSE_DRAFT,     method::DISCARD_DRAFT,
+    // Sending: opens a request, never a sending
+    method::SEND_DRAFT,      method::GET_SEND_REQUEST,
+    // Contact groups
+    method::LIST_GROUPS,     method::LIST_GROUP_MEMBERS,
+    method::CREATE_GROUP,    method::UPDATE_GROUP, method::SET_GROUP_MEMBER,
+];
+
+// Open only while the user allows it (`mcp.allow_filing`, off by default)
+pub(crate) const MCP_FILING: &[&str] = &[
+    method::MOVE_THREAD,     method::MOVE_THREADS,
+    method::SET_THREAD_SEEN, method::SET_THREAD_FLAGGED,
+    method::TAG_THREAD,      method::UNDO,
 ];
 ```
 
@@ -56,11 +70,27 @@ In practice, an MCP agent can:
 
 - **Read**: inspect accounts, folders, and tags; list and filter conversations; run full-text search; read a message (including from a `nicemailer://m/…` deep link pasted from Obsidian); extract text from PDF, DOCX, HTML, and plain-text attachments (`read_attachment`); look up contacts.
 - **Prepare its own drafts**: create, update, or discard drafts it created (`draft.created_by = 'mcp'`). It **can never edit a draft you wrote**, and if you edit one of its drafts in the app, its next save fails with `REVISION_CONFLICT` instead of overwriting your words.
+- **Keep your contact groups**: create and change them, but never delete one.
+
+### Sending: a request, not a right
+
+For an agent, `send_draft` queues nothing. The core records a request, freezes the draft, and the app shows you the email as it would leave: every recipient, with those you never wrote to marked, the whole text, and the real path of each attached file. `confirm_send` is reserved to `NiceMailer.app`: neither the agent, nor the CLI, nor a script can call it.
+
+The window opens without taking the keyboard, and **Send** has no key, not even Return: text typed for another window can't approve an email. A request expires after an hour, and an agent may make 10 an hour, 3 waiting at once.
+
+### Filing: off until you allow it
+
+The core reads `mcp.allow_filing` at every command, and only the app can change it. Even when it is on:
+
+- a move to the Inbox never accepts the sender, so an email written to fool the agent can't open your Inbox to the next ones;
+- a sender that may be forged is never confirmed;
+- `undo` only takes back what the agent did, never a move or a ban of yours;
+- at most 200 conversations an hour go to Deleted, Junk, or Banned.
+
+### What stays closed
 
 Everything else is **hard-blocked by the core**:
 
-- **Sending mail** (`send_draft`, `cancel_send`): you review and send from Drafts yourself.
-- **Filing, moving, flagging, or deleting** (`move_thread`, `set_thread_seen`, `tag_thread`, `undo`).
 - **Unsubscribing or loading remote images**: both trigger outbound HTTP requests to sender-controlled URLs — a classic data-exfiltration channel.
 - **Accounts, passwords, settings, imports, or exports** (`set_password`, `add_account`, `export_message`, `raw_gc`…).
 
@@ -94,7 +124,7 @@ A runaway agent in a loop should never exhaust memory or lock out your desktop a
 
 Good security writing states its threat model clearly:
 
-- **What is protected**: any agent that only reaches your mailbox through MCP (such as **Claude Desktop**). Even if tricked by a prompt injection, it stays boxed inside clean text reads and its own drafts.
+- **What is protected**: any agent that only reaches your mailbox through MCP (such as **Claude Desktop**). Even if tricked by a prompt injection, it stays boxed inside clean text reads, its own drafts, and your contact groups; an email leaves only after your click. If you allow filing, a tricked agent could misfile email, within the limits above: the History shows it, and its moves can be undone.
 - **What depends on your own setup**: if you grant an agent (such as **Claude Code**) unrestricted shell access in your terminal, it could run the `nicemailer` CLI directly or read local files — MCP channel permissions protect the MCP channel, not an unconstrained terminal.
 - **Model provider privacy**: whatever excerpts the agent reads are sent to your chosen AI provider (e.g. Anthropic for Claude) under their terms.
 

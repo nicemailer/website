@@ -34,7 +34,7 @@ Many emails contain tracking pixels: invisible images whose only use is to tell 
 
 AI is off until you turn it on. Even then, nothing is sent in the background: each call is started by you, on what you see. NiceMailer uses the `claude` command-line tool, signed in with your own Claude subscription, and checks at every call that it can't run commands, browse the web or read your files.
 
-If you connect an AI app such as Claude Desktop to NiceMailer, that app can read your email to answer your questions, and sends what it reads to its own AI provider, under that provider's terms. NiceMailer lets it read and prepare drafts, but never send, move or delete.
+If you connect an AI app such as Claude Desktop to NiceMailer, that app can read your email to answer your questions, and sends what it reads to its own AI provider, under that provider's terms. NiceMailer lets it read and prepare drafts. It sends nothing without you: each email it asks to send waits for your click in NiceMailer. It moves or deletes email only if you allow it in the Settings, which is off by default.
 
 ## This website
 

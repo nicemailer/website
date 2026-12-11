@@ -9,11 +9,13 @@ order: 7
 When you open a conversation, each message shows only what it adds. NiceMailer folds away:
 
 - the quoted history at the end of a reply ("On Monday, Alice wrote: …");
-- signatures a sender repeats in every message;
+- signatures: those a sender repeats in every message, and the block that ends a person's email (name, title, company, phones, logo), even in their first one;
 - "Sent from my iPhone" and confidentiality notices;
 - text copied from an earlier message.
 
 Quotes inside an answer, which give the context of point-by-point replies, stay. Nothing is removed: each folded part shows a line such as "··· 24 quoted lines", and <kbd>T</kbd> shows everything at once. Older messages you have read are folded to one line; the latest one and the unread ones are open.
+
+A message always comes after the one it answers. When it answers an email that is not in NiceMailer, it says so.
 
 ## A title of your own
 
@@ -57,7 +59,7 @@ The **images** mode (<kbd>i</kbd>) also previews the attached photos and documen
 
 ## Write and send
 
-<kbd>r</kbd> replies to all, <kbd>R</kbd> to the sender only, <kbd>F</kbd> forwards, <kbd>c</kbd> writes a new email; the title line of the email has the same actions as buttons, with flag. The commands of a reply (send, attach, from, format…) are buttons under its subject. The reply opens in place of the email, in a text field that behaves like any Mac text field, with your usual editing shortcuts. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> switches between plain and formatted text, for this reply and the next ones, until you press it again. Attach files by dropping them on the reply, by pasting files copied in the Finder, or with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Your text is saved as you type: a crash loses at most half a second of it.
+<kbd>r</kbd> replies to all, <kbd>R</kbd> to the sender only, <kbd>F</kbd> forwards, <kbd>c</kbd> writes a new email; the title line of the email has the same actions as buttons, with flag. The commands of a reply (send, attach, from, format…) are buttons under its subject. The reply opens in place of the email, in a text field that behaves like any Mac text field, with your usual editing shortcuts. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> switches between plain and formatted text, for this reply and the next ones, until you press it again. In formatted text, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> inserts a link. Attach files by dropping them on the reply, by pasting files copied in the Finder, or with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Your text is saved as you type: a crash loses at most half a second of it.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> sends, after five seconds: the status bar says "Sending in 5 s", and <kbd>z</kbd> brings the reply back if you change your mind. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> first asks where the conversation should go once sent: Archive, Waiting, Todo.
 
@@ -76,3 +78,9 @@ Whatever your default mail app, the `mailto:` links of your emails, and unsubscr
 ## Unsubscribe
 
 When a newsletter says how to unsubscribe, a button appears on its title line (<kbd>⌘</kbd> <kbd>U</kbd>). When the list allows it, one click is enough, without opening any page. NiceMailer never offers it in Quarantine or Junk: unsubscribing from spam only confirms your address to the spammer.
+
+## Private replies to a mailing list
+
+You write to a mailing list, and some people answer you directly, not the list. Each of these exchanges is a conversation of its own, which you read and file apart from the list's: archive the discussion, and keep Alice's question in Todo.
+
+They stay linked. Under its title, the list's conversation names each private exchange ("Private exchange with Alice"), and each exchange names the list ("Private reply to a mail sent to Club"). A click opens the other one.

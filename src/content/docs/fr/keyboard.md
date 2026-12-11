@@ -9,6 +9,12 @@ Vous n'avez rien à apprendre : tout a son article de menu ou son clic. Mais cha
 
 Certaines touches sont un **préfixe** : <kbd>;</kbd>, <kbd>m</kbd>, <kbd>s</kbd> et <kbd>v</kbd> ouvrent un petit menu qui liste les secondes touches, pour que vous n'ayez jamais à les retenir.
 
+## La palette de commandes
+
+Une touche vous échappe ? <kbd>⌘</kbd> <kbd>K</kbd>, pendant que vous lisez un mail ou écrivez un brouillon, ouvre une palette de tout ce que vous pouvez en faire, regroupé par section, avec la touche de chaque action à droite. Tapez quelques lettres pour en trouver une, <kbd>↩</kbd> l'exécute, <kbd>Échap</kbd> revient en arrière.
+
+La recherche regarde aussi dans les sous-menus et les prompts d'IA : `pdf` trouve l'enregistrement en PDF, et le nom d'une langue trouve sa traduction. La palette ne liste que ce qui est possible là où vous êtes : en Quarantaine, par exemple, elle ne propose pas de répondre.
+
 ## Se déplacer
 
 | Touche | Action |
@@ -65,6 +71,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>B</kbd> | Afficher la ligne Cci |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> | Choisir l'adresse d'envoi, et donc le compte |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Passer du texte seul au texte mis en forme, et inversement |
+| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> | Insérer ou modifier un lien, en texte mis en forme |
 | <kbd>Échap</kbd> | Fermer et garder le brouillon |
 | <kbd>⌘</kbd> <kbd>Échap</kbd> | Abandonner le brouillon |
 

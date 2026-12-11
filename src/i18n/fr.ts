@@ -60,7 +60,7 @@ const fr: Strings = {
       points: [
         {
           title: 'Tout peut se faire au clavier',
-          text: 'Lisez, répondez, rangez, étiquetez et cherchez sans toucher la souris, avec des raccourcis inspirés de Vim.\nVous préférez la souris ? Tout fonctionne aussi, bien sûr.',
+          text: 'Lisez, répondez, rangez, étiquetez et cherchez sans toucher la souris, avec des raccourcis inspirés de Vim. Un oubli ? ⌘K liste tout ce que vous pouvez faire d’un mail.\nVous préférez la souris ? Tout fonctionne aussi, bien sûr.',
         },
         {
           title: 'Ne cherchez plus. Trouvez.',
@@ -132,7 +132,7 @@ const fr: Strings = {
         },
         {
           title: 'Une IA qui demande d’abord',
-          text: 'Votre IA est nativement intégrée, mais désactivée par défaut. Elle résume, traduit, rédige et suggère où ranger un mail, sans rien appliquer avant votre accord. Vous pouvez aussi brancher Claude Desktop ou Claude Code grâce au serveur MCP intégré : il lit, prépare des brouillons et tient vos groupes de contacts, sans jamais envoyer.',
+          text: 'Votre IA est nativement intégrée, mais désactivée par défaut. Elle résume, traduit, rédige et suggère où ranger un mail, sans rien appliquer avant votre accord. Vous pouvez aussi brancher Claude Desktop ou Claude Code grâce au serveur MCP intégré : il lit, prépare des brouillons, range vos mails si vous l’autorisez, et n’envoie rien sans votre confirmation.',
         },
         {
           title: 'Un code ouvert, audité régulièrement',

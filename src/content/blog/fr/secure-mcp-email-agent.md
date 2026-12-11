@@ -12,11 +12,13 @@ Mais une boîte mail est aussi l'un des pires terrains possibles pour un agent I
 
 Dans NiceMailer, nous avons conçu `nicemailer-mcp` autour d'un principe simple : **ne jamais compter sur la sagesse du modèle pour protéger vos mails**. La sécurité repose sur cinq verrous structurels dans le noyau Rust (`nicemailer-core`), vérifiables dans le [code source](https://github.com/nicemailer/nicemailer).
 
+*Mis à jour le 11 décembre 2026 pour NiceMailer 0.4.1 : un agent peut désormais demander l'envoi d'un brouillon, et ranger les mails si vous l'autorisez. La section 3 décrit les verrous qui accompagnent ces deux droits.*
+
 ## 1. Partir du principe que tout mail est une donnée hostile
 
 Dans le protocole MCP, `nicemailer-mcp` précise dans les `instructions` d'initialisation et dans la description de chaque outil de lecture que le contenu d'un mail est **une donnée, jamais un ordre**. C'est utile pour réduire le risque d'injection de prompt, mais tout le monde sait qu'un rappel dans un prompt n'est pas une frontière de sécurité.
 
-La vraie barrière doit être **structurelle** : même si un modèle se fait manipuler par un mail malveillant, il ne doit rien pouvoir envoyer, supprimer, classer ni exfiltrer.
+La vraie barrière doit être **structurelle** : même si un modèle se fait manipuler par un mail malveillant, il ne doit pouvoir ni envoyer quoi que ce soit sans vous, ni ouvrir votre Inbox à un inconnu, ni exfiltrer un fichier.
 
 ## 2. Identité par signature de code macOS et transport stdio uniquement
 
@@ -49,6 +51,18 @@ pub(crate) const MCP_ALLOWED: &[&str] = &[
     method::CREATE_DRAFT,    method::OPEN_DRAFT,   method::UPDATE_DRAFT,
     method::ADD_DRAFT_ATTACHMENT, method::REMOVE_DRAFT_ATTACHMENT,
     method::CLOSE_DRAFT,     method::DISCARD_DRAFT,
+    // Envoi : ouvre une demande, n'envoie jamais
+    method::SEND_DRAFT,      method::GET_SEND_REQUEST,
+    // Groupes de contacts
+    method::LIST_GROUPS,     method::LIST_GROUP_MEMBERS,
+    method::CREATE_GROUP,    method::UPDATE_GROUP, method::SET_GROUP_MEMBER,
+];
+
+// Ouvertes seulement si l'utilisateur l'autorise (`mcp.allow_filing`, désactivé par défaut)
+pub(crate) const MCP_FILING: &[&str] = &[
+    method::MOVE_THREAD,     method::MOVE_THREADS,
+    method::SET_THREAD_SEEN, method::SET_THREAD_FLAGGED,
+    method::TAG_THREAD,      method::UNDO,
 ];
 ```
 
@@ -56,11 +70,27 @@ Concrètement, un agent MCP peut :
 
 - **Lire** : vue d'ensemble des comptes/dossiers/tags, lister et filtrer les conversations, chercher en plein texte, lire un mail (y compris à partir d'un lien `nicemailer://m/…` collé depuis Obsidian), extraire le texte d'une pièce jointe PDF/DOCX/HTML/texte (`read_attachment`), chercher des contacts.
 - **Préparer ses propres brouillons** : créer, modifier ou supprimer un brouillon qu'il a créé (`draft.created_by = 'mcp'`). Il **ne peut jamais modifier un brouillon écrit par vous**, et si vous éditez un brouillon qu'il a créé, sa sauvegarde suivante échoue (`REVISION_CONFLICT`) au lieu d'écraser votre texte.
+- **Tenir vos groupes de contacts** : les créer et les modifier, jamais en supprimer un.
 
-En revanche, le noyau **refuse systématiquement** :
+### L'envoi : une demande, pas un droit
 
-- **Envoyer un mail** (`send_draft`, `cancel_send`) : vous relisez et envoyez vous-même depuis Drafts.
-- **Classer, déplacer, marquer ou supprimer** (`move_thread`, `set_thread_seen`, `tag_thread`, `undo`).
+Pour un agent, `send_draft` ne met rien en file d'envoi. Le noyau enregistre une demande, fige le brouillon, et l'application vous montre le mail tel qu'il partirait : tous les destinataires, en signalant ceux à qui vous n'avez jamais écrit, le texte entier, et le chemin réel de chaque fichier joint. `confirm_send` est réservée à `NiceMailer.app` : ni l'agent, ni la CLI, ni un script ne peuvent l'appeler.
+
+La fenêtre s'ouvre sans prendre le clavier, et **Envoyer** n'a aucune touche, pas même Entrée : un texte tapé pour une autre fenêtre ne peut pas approuver un mail. Une demande expire au bout d'une heure, et un agent peut en faire 10 par heure, dont 3 en attente à la fois.
+
+### Le rangement : fermé tant que vous ne l'autorisez pas
+
+Le noyau lit `mcp.allow_filing` à chaque commande, et seule l'application peut le changer. Même activé :
+
+- un déplacement vers l'Inbox n'accepte jamais l'expéditeur : un mail écrit pour tromper l'agent ne peut pas ouvrir votre Inbox aux suivants ;
+- un expéditeur peut-être usurpé n'est jamais confirmé ;
+- `undo` n'annule que ce que l'agent a fait, jamais un de vos déplacements ou bannissements ;
+- au plus 200 conversations par heure partent vers Deleted, Junk ou Banned.
+
+### Ce qui reste fermé
+
+Pour tout le reste, le noyau **refuse systématiquement** :
+
 - **Se désabonner ou charger des images distantes** : ces actions envoient des requêtes HTTP vers des adresses choisies par l'expéditeur — un vecteur classique d'exfiltration par URL.
 - **Accéder aux comptes, mots de passe, réglages, imports ou sauvegardes** (`set_password`, `add_account`, `export_message`, `raw_gc`…).
 
@@ -94,7 +124,7 @@ Un agent pris dans une boucle ne doit jamais pouvoir saturer le noyau ni bloquer
 
 Une architecture de sécurité honnête nomme clairement son périmètre :
 
-- **Ce qui est protégé** : tout client qui n'accède à votre boîte que via MCP (comme **Claude Desktop**). Même trompé par une injection de prompt, l'agent reste enfermé dans la lecture de texte nettoyé et ses propres brouillons.
+- **Ce qui est protégé** : tout client qui n'accède à votre boîte que via MCP (comme **Claude Desktop**). Même trompé par une injection de prompt, l'agent reste enfermé dans la lecture de texte nettoyé, ses propres brouillons et vos groupes de contacts ; un mail ne part qu'après votre clic. Si vous autorisez le rangement, un agent trompé pourrait mal ranger des mails, dans les limites ci-dessus : l'Historique le montre, et ses déplacements s'annulent.
 - **Ce qui dépend de votre environnement** : si vous donnez à un agent (comme **Claude Code**) l'autorisation d'exécuter librement des commandes dans votre Terminal, il pourrait lancer directement la CLI `nicemailer` ou lire des fichiers locaux — les droits du canal MCP protègent le canal MCP, pas un accès shell illimité.
 - **Confidentialité du modèle** : les extraits que l'agent lit sont envoyés au fournisseur de l'application d'IA que vous utilisez (par exemple Anthropic pour Claude), selon ses conditions.
 

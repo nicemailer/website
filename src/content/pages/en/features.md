@@ -14,7 +14,7 @@ Opening a folder takes a couple of milliseconds, even while new mail is being do
 
 Never used a keyboard shortcut? No problem: everything works with the mouse.
 
-But if you love keyboard shortcuts, you've come to the right place. Keys inspired by Vim to read, reply, file, tag and search without lifting your hands from the keyboard: <kbd>j</kbd> and <kbd>k</kbd> to move, <kbd>d</kbd> to archive, <kbd>r</kbd> to reply, <kbd>/</kbd> to search, <kbd>z</kbd> to undo. Press <kbd>?</kbd> at any time to see every key, and change any of them in the Settings.
+But if you love keyboard shortcuts, you've come to the right place. Keys inspired by Vim to read, reply, file, tag and search without lifting your hands from the keyboard: <kbd>j</kbd> and <kbd>k</kbd> to move, <kbd>d</kbd> to archive, <kbd>r</kbd> to reply, <kbd>/</kbd> to search, <kbd>z</kbd> to undo. Press <kbd>?</kbd> at any time to see every key, and change any of them in the Settings. Forgot one? <kbd>⌘</kbd> <kbd>K</kbd> opens a palette of everything you can do with the email you are reading or writing.
 
 ### Don't search. Find.
 
@@ -70,7 +70,7 @@ Most of the email we receive is written by machines. NiceMailer tells them apart
 
 ### Conversations you can actually read
 
-Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, repeated signatures and copies of earlier messages are folded away, one key away if you need them. And when a subject says nothing ("Re: next steps"), give the conversation a title of your own, which only you see (and your other Macs, if you share their settings).
+Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone". NiceMailer shows each message with only what it adds: the quoted history, signatures and copies of earlier messages are folded away, one key away if you need them. When people answer your email to a mailing list privately, each exchange becomes a conversation of its own. And when a subject says nothing ("Re: next steps"), give the conversation a title of your own, which only you see (and your other Macs, if you share their settings).
 
 ### Easy on your eyes
 
@@ -114,7 +114,9 @@ NiceMailer uses your existing Claude subscription and stores no credentials. Eve
 
 ### Your AI assistant, connected to your mailbox
 
-Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. It cannot send, move or delete anything: that rule is enforced by NiceMailer itself, not left to the AI, and NiceMailer's core only answers apps that carry its own code signature. You review every draft and send it yourself, and the History shows everything it did.
+Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. It can ask to send a draft: NiceMailer shows you the email as it would leave, and nothing goes out until you click Send. If you allow it in the Settings, it can also file your email: move, flag, tag, mark as read.
+
+It never lets an unknown sender into your Inbox, and it can undo its own moves, not yours. These rules are enforced by NiceMailer itself, not left to the AI, and NiceMailer's core only answers apps that carry its own code signature. The History shows everything it did. See [AI and AI agents](/docs/ai/#what-an-agent-may-do).
 
 ### See who did what
 

@@ -9,11 +9,13 @@ order: 7
 Quand vous ouvrez une conversation, chaque message ne montre que ce qu'il apporte. NiceMailer replie :
 
 - l'historique cité à la fin d'une réponse (« Le lundi, Alice a écrit : … ») ;
-- les signatures qu'un expéditeur répète dans chaque message ;
+- les signatures : celles qu'un expéditeur répète dans chaque message, et le bloc qui termine le mail d'une personne (nom, fonction, société, téléphones, logo), même dans son premier mail ;
 - les « Envoyé de mon iPhone » et les mentions de confidentialité ;
 - le texte recopié d'un message précédent.
 
 Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse point par point, restent. Rien n'est supprimé : chaque partie repliée affiche une ligne comme « ··· 24 lignes citées », et <kbd>T</kbd> montre tout d'un coup. Les messages plus anciens déjà lus sont repliés sur une ligne ; le dernier et les non lus sont ouverts.
+
+Un message vient toujours après celui auquel il répond. Quand il répond à un mail absent de NiceMailer, il le dit.
 
 ## Un titre à vous
 
@@ -57,7 +59,7 @@ Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et document
 
 ## Écrire et envoyer
 
-<kbd>r</kbd> répond à tous, <kbd>R</kbd> à l'expéditeur seul, <kbd>F</kbd> transfère, <kbd>c</kbd> écrit un nouveau mail ; la ligne de titre du mail propose les mêmes actions en boutons, avec le drapeau. Les commandes d'une réponse (envoyer, joindre, expéditeur, format…) sont des boutons sous son objet. La réponse s'ouvre à la place du mail, dans un champ de texte qui se comporte comme n'importe quel champ de texte du Mac, avec vos raccourcis d'édition habituels. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> bascule entre texte seul et texte mis en forme, pour cette réponse et les suivantes, jusqu'à ce que vous appuyiez de nouveau. Joignez des fichiers en les déposant sur la réponse, en collant des fichiers copiés dans le Finder, ou avec <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Votre texte est enregistré pendant que vous tapez : un plantage en perd au plus une demi-seconde.
+<kbd>r</kbd> répond à tous, <kbd>R</kbd> à l'expéditeur seul, <kbd>F</kbd> transfère, <kbd>c</kbd> écrit un nouveau mail ; la ligne de titre du mail propose les mêmes actions en boutons, avec le drapeau. Les commandes d'une réponse (envoyer, joindre, expéditeur, format…) sont des boutons sous son objet. La réponse s'ouvre à la place du mail, dans un champ de texte qui se comporte comme n'importe quel champ de texte du Mac, avec vos raccourcis d'édition habituels. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> bascule entre texte seul et texte mis en forme, pour cette réponse et les suivantes, jusqu'à ce que vous appuyiez de nouveau. En texte mis en forme, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> insère un lien. Joignez des fichiers en les déposant sur la réponse, en collant des fichiers copiés dans le Finder, ou avec <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Votre texte est enregistré pendant que vous tapez : un plantage en perd au plus une demi-seconde.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> envoie, après cinq secondes : la barre d'état affiche « Envoi dans 5 s », et <kbd>z</kbd> fait revenir la réponse si vous changez d'avis. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> demande d'abord où ranger la conversation une fois envoyée : Archive, Waiting, Todo.
 
@@ -76,3 +78,9 @@ Quelle que soit votre app de mail par défaut, les liens `mailto:` de vos mails,
 ## Se désabonner
 
 Quand une newsletter indique comment se désabonner, un bouton apparaît sur sa ligne de titre (<kbd>⌘</kbd> <kbd>U</kbd>). Quand la liste le permet, un clic suffit, sans ouvrir aucune page. NiceMailer ne le propose jamais en Quarantaine ni dans Junk : se désabonner d'un spam ne fait que confirmer votre adresse au spammeur.
+
+## Les réponses privées à une liste de diffusion
+
+Vous écrivez à une liste de diffusion, et certains vous répondent directement, sans passer par la liste. Chacun de ces échanges est une conversation à part, que vous lisez et rangez séparément de celle de la liste : archivez la discussion, et gardez la question d'Alice dans Todo.
+
+Elles restent liées. Sous son titre, la conversation de la liste nomme chaque échange privé (« Échange privé avec Alice »), et chaque échange nomme la liste (« Réponse privée à un mail envoyé à Club »). Un clic ouvre l'autre.

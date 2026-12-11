@@ -50,7 +50,7 @@ NiceMailer adopte l'architecture inverse :
 - **Connexion directe à vos serveurs.** NiceMailer ne parle qu'à vos serveurs IMAP/SMTP (et vérifie les mises à jour sur GitHub si vous l'autorisez). Aucun serveur intermédiaire ne lit, n'indexe ni ne stocke vos mails. Voir la liste exhaustive des connexions sur la page [Confidentialité](/fr/privacy/).
 - **Zéro télémétrie, zéro pixel espion.** Aucune statistique d'usage dans l'application. Les pixels espions des expéditeurs sont retirés à l'arrivée, les images distantes ne se chargent qu'à votre demande, et le phishing est vérifié (SPF/DKIM/DMARC).
 - **Vos mails restent sur votre Mac pour des décennies.** Chaque message est conservé tel qu'il a été reçu dans des fichiers immuables (`raw.noindex/`, environ 23 Go pour 400 000 mails). Recherche instantanée hors ligne, sauvegardes incrémentales avec Time Machine ou `rsync`, et import `mbox` (10 Go en 36 secondes) pour garder aussi les archives des comptes fermés.
-- **Une IA désactivée par défaut qui vous appartient.** Pas d'IA imposée ni facturée par siège : si vous l'activez, NiceMailer utilise votre propre outil `claude`, ne modifie rien sans votre accord, et expose un serveur MCP limité à la lecture et aux brouillons.
+- **Une IA désactivée par défaut qui vous appartient.** Pas d'IA imposée ni facturée par siège : si vous l'activez, NiceMailer utilise votre propre outil `claude`, ne modifie rien sans votre accord, et expose un serveur MCP où le mail d'un agent ne part qu'après votre clic sur Envoyer.
 
 ## Comparatif : Superhuman, Mimestream, Spark et NiceMailer
 

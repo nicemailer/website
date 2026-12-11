@@ -34,7 +34,7 @@ Beaucoup de mails contiennent des pixels espions : des images invisibles qui ne 
 
 L'IA est désactivée tant que vous ne l'activez pas. Même activée, rien ne part en arrière-plan : chaque appel est lancé par vous, sur ce que vous voyez. NiceMailer utilise l'outil en ligne de commande `claude`, connecté à votre propre abonnement Claude, et vérifie à chaque appel qu'il ne peut ni lancer de commande, ni naviguer sur le web, ni lire vos fichiers.
 
-Si vous branchez une application d'IA comme Claude Desktop sur NiceMailer, cette application peut lire votre mail pour répondre à vos questions, et envoie ce qu'elle lit à son propre fournisseur d'IA, selon ses conditions. NiceMailer la laisse lire et préparer des brouillons, jamais envoyer, déplacer ni supprimer.
+Si vous branchez une application d'IA comme Claude Desktop sur NiceMailer, cette application peut lire votre mail pour répondre à vos questions, et envoie ce qu'elle lit à son propre fournisseur d'IA, selon ses conditions. NiceMailer la laisse lire et préparer des brouillons. Elle n'envoie rien sans vous : chaque mail dont elle demande l'envoi attend votre clic dans NiceMailer. Elle ne déplace et ne supprime des mails que si vous l'autorisez dans les Réglages, ce qui est désactivé par défaut.
 
 ## Ce site
 

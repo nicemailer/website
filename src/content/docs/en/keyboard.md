@@ -9,6 +9,12 @@ You don't need to learn any of this: everything has a menu item or a click. But 
 
 Some keys are a **prefix**: <kbd>;</kbd>, <kbd>m</kbd>, <kbd>s</kbd> and <kbd>v</kbd> open a small menu that lists the second keys, so you never have to remember them.
 
+## The command palette
+
+Can't remember a key? <kbd>⌘</kbd> <kbd>K</kbd>, while you read an email or write a draft, opens a palette of everything you can do with it, grouped by section, with the key of each action on its right. Type a few letters to find one, <kbd>↩</kbd> runs it, <kbd>Esc</kbd> goes back.
+
+The search looks inside the sub-menus and the AI prompts too: `pdf` finds "Save · As PDF", and the name of a language finds its translation. The palette only lists what is possible where you are: in Quarantine, for example, it doesn't offer to reply.
+
 ## Move around
 
 | Key | Action |
@@ -65,6 +71,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>B</kbd> | Show the Bcc line |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> | Choose the sending address, and so the account |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Switch between plain and formatted text |
+| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> | Insert or edit a link, in formatted text |
 | <kbd>Esc</kbd> | Close and keep the draft |
 | <kbd>⌘</kbd> <kbd>Esc</kbd> | Discard the draft |
 

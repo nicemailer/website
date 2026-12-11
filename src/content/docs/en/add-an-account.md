@@ -59,6 +59,12 @@ In **Settings › Accounts**, under an account, **Addresses and signatures** lis
 
 When you write, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> chooses the address, and the email takes its signature. See [Signatures](/docs/reading-and-writing/#signatures).
 
+An email sent from an alias or received on one says so: "via billing" after its subject in the list, "via billing@…" next to its recipients when you open it, even when the alias was in Bcc. Your reply leaves from that same alias, without you having to choose it.
+
+## Is everything in sync?
+
+On the page of an active account in the Settings, **Synchronization status…** shows its connection, the changes not yet sent to the server, the emails whose text is still to download, and the server folder used for each role. **Refresh** reads it again. From the Terminal, `nicemailer sync status` says the same.
+
 ## Several Macs
 
 A mailbox you use from several Macs, or that a team shares, can keep the same settings on each of them: who you accepted or banned, the folder of each role, the tags, the groups and the private titles of conversations. A decision taken on one Mac reaches the others in about two minutes.

@@ -59,7 +59,7 @@ export default {
       points: [
         {
           title: 'Do everything from the keyboard',
-          text: 'Read, reply, file, tag and search without touching the mouse, with shortcuts inspired by Vim.\nPrefer the mouse? Everything works with it too, of course.',
+          text: 'Read, reply, file, tag and search without touching the mouse, with shortcuts inspired by Vim. Forgot one? ⌘K lists everything you can do with an email.\nPrefer the mouse? Everything works with it too, of course.',
         },
         {
           title: "Don't search. Find.",
@@ -131,7 +131,7 @@ export default {
         },
         {
           title: 'AI that asks first',
-          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server: it reads, prepares drafts and keeps your contact groups, and never sends.',
+          text: 'Your AI is built in, but off by default. It summarizes, translates, drafts replies and suggests where an email belongs, and applies nothing until you accept it. You can also connect Claude Desktop or Claude Code through the built-in MCP server: it reads, prepares drafts, files your email if you allow it, and sends nothing until you have confirmed it.',
         },
         {
           title: 'Open code, audited regularly',

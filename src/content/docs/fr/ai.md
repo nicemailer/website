@@ -145,12 +145,37 @@ Le menu **NiceMailer › Agents IA** propose les trois mêmes façons de se conn
 
 ### Ce qu'un agent peut faire
 
-Un agent peut chercher dans votre mail, lire les conversations et les pièces jointes, et préparer des brouillons, que vous retrouvez dans Drafts pour les relire et les envoyer vous-même. Il peut aussi tenir vos groupes de contacts : créer, renommer, recolorer ou déplacer un groupe, y ajouter et en retirer des personnes (par adresse, ou les personnes d'une conversation), lister leurs membres et leurs conversations. Demandez-lui « mets tous ceux qui ont écrit au sujet du tournoi dans le groupe Club ».
+Un agent peut chercher dans votre mail, lire les conversations et les pièces jointes, et préparer des brouillons, que vous retrouvez dans Drafts. Il peut aussi tenir vos groupes de contacts : créer, renommer, recolorer ou déplacer un groupe, y ajouter et en retirer des personnes (par adresse, ou les personnes d'une conversation), lister leurs membres et leurs conversations. Demandez-lui « mets tous ceux qui ont écrit au sujet du tournoi dans le groupe Club ».
 
-Il **ne peut ni envoyer, ni déplacer, ni marquer, ni supprimer, ni se désabonner**, ni supprimer un groupe de contacts. Ces limites sont imposées par le noyau de NiceMailer, pas par l'agent, et ne sont pas un réglage qu'un agent pourrait modifier : les droits des agents ne se changent que dans l'application, et `nicemailer config protected` les affiche. Pour les détails techniques (signature de code, liste blanche, protection contre l'injection de prompt), voir [Connecter un agent IA (MCP) à sa boîte mail sans compromettre la sécurité](/fr/blog/secure-mcp-email-agent/).
+Deux autres actions passent par vous : l'**envoi**, que vous confirmez mail par mail, et le **rangement**, que vous autorisez dans les Réglages. Les deux sont décrits plus bas.
+
+Il **ne peut jamais** envoyer un mail sans votre clic, laisser entrer un expéditeur dans votre Inbox, modifier un brouillon que vous avez écrit, se désabonner, ni supprimer un groupe de contacts. Ces limites sont imposées par le noyau de NiceMailer, pas par l'agent : les droits des agents ne se changent que dans l'application, et `nicemailer config protected` les affiche. Pour les détails techniques (signature de code, liste blanche, protection contre l'injection de prompt), voir [Connecter un agent IA (MCP) à sa boîte mail sans compromettre la sécurité](/fr/blog/secure-mcp-email-agent/).
+
+### L'envoi : vous confirmez chaque mail
+
+Demandez à un agent « réponds à Alice que mardi me va, et envoie » : il écrit le brouillon, puis demande à l'envoyer. NiceMailer ouvre une fenêtre qui montre le mail tel qu'il partirait :
+
+- l'adresse d'envoi, l'objet et le texte entier ;
+- les destinataires, avec la mention **jamais écrit** pour ceux à qui vous n'avez jamais écrit ;
+- les fichiers joints, chacun avec sa taille et le chemin d'où il vient sur votre Mac.
+
+Rien ne part tant que vous ne cliquez pas sur **Envoyer**. Aucune touche ne décide, pas même <kbd>Entrée</kbd>, et la fenêtre ne prend jamais votre clavier : ce que vous tapez ailleurs ne peut pas envoyer un mail. Tant que vous n'avez pas décidé, le brouillon est figé : le mail que vous lisez est celui qui part. Les cinq secondes pour annuler avec <kbd>z</kbd> s'appliquent toujours.
+
+**Refuser** laisse le mail dans Drafts, pour le modifier ou l'abandonner. Une demande restée sans réponse expire au bout d'une heure, et son mail reste lui aussi dans Drafts. Un agent peut faire au plus 10 demandes par heure, dont 3 en attente à la fois.
+
+### Le rangement : seulement si vous l'autorisez
+
+Activez **Autoriser les agents à ranger les mails** dans l'onglet Agents IA, et un agent peut déplacer des conversations (y compris vers Deleted, Junk ou Banned), les marquer comme lues ou non lues, leur mettre un drapeau ou un tag. Vous pouvez alors lui demander « archive les newsletters que j'ai lues » ou « mets dans Todo ce qui attend une réponse ». Ce droit est désactivé par défaut, et le retirer arrête l'agent dès son action suivante.
+
+Les [règles du workflow](/fr/docs/workflow/) s'appliquent comme pour vous : déplacer une conversation vers Newsletter, Paperwork ou Banned décide aussi pour son expéditeur. Certaines limites demeurent, quoi que vous demandiez :
+
+- **Il ne laisse jamais entrer un expéditeur dans votre Inbox.** Il peut déplacer un mail de la Quarantaine vers l'Inbox, mais le suivant du même expéditeur repasse par la Quarantaine : accepter quelqu'un vous revient.
+- **Il ne confirme jamais un expéditeur peut-être [usurpé](/fr/docs/workflow/#les-expéditeurs-falsifiés).**
+- **Il n'annule que ses propres déplacements**, jamais les vôtres. Demandez-lui « qu'as-tu rangé ce matin ? », puis « remets tout en place ».
+- **Il déplace au plus 200 conversations par heure** vers Deleted, Junk ou Banned.
 
 ### Vérifier ce qu'il a fait
 
-Chaque changement d'un agent figure dans l'[Historique](/fr/docs/workflow/#lhistorique) : chaque groupe de contacts qu'il a modifié, et chaque brouillon qu'il a créé, modifié ou supprimé, avec ses destinataires et ses pièces jointes (jamais son texte). Vous voyez d'un coup d'œil à qui il a préparé d'écrire, et un changement de groupe s'annule depuis là.
+Chaque changement d'un agent figure dans l'[Historique](/fr/docs/workflow/#lhistorique) : chaque conversation qu'il a rangée, chaque groupe de contacts qu'il a modifié, et chaque brouillon qu'il a créé, modifié ou supprimé, avec ses destinataires et ses pièces jointes (jamais son texte). Chaque demande d'envoi y est aussi, avec votre décision. Vous voyez d'un coup d'œil à qui il a préparé d'écrire, et un changement de groupe s'annule depuis là.
 
 Gardez en tête que l'application d'IA envoie ce qu'elle lit à son propre fournisseur, selon ses conditions.
