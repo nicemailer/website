@@ -1,15 +1,14 @@
 ---
-title: Gmail, iCloud, Infomaniak, Fastmail
-seoTitle: "App Passwords for Gmail, iCloud, Infomaniak & Fastmail"
-description: Create the app password that Gmail, iCloud, Infomaniak and Fastmail ask for, in a few minutes.
+title: Gmail, iCloud, Outlook, Infomaniak, Fastmail
+seoTitle: "Gmail, iCloud, Outlook, Microsoft 365, Infomaniak & Fastmail"
+description: "How to connect Gmail, iCloud, Outlook.com, Microsoft 365, Infomaniak and Fastmail: app passwords or Microsoft sign-in, step by step."
 order: 2.5
 ---
 
-Gmail, iCloud, Infomaniak and Fastmail don't let an email app use the password you sign in with on their website. They ask for an **app password**: a password made for one app, that you create in the security settings of your account and can revoke at any time without changing your main password.
+Most major providers don't let an email app use the password you sign in with on their website.
 
-NiceMailer can't sign in with your main password at these providers: if you type it, the account settings say that the server **refused the password**. Create an app password as below, paste it in the password field, and click **Add Account** again. NiceMailer uses the same password to send.
-
-The app password is shown only once. You don't need to write it down: NiceMailer keeps it in the macOS Keychain. If you lose it, delete it and create another one.
+- **Gmail, iCloud, Infomaniak and Fastmail** ask for an **app password**: a password made for one app, that you create in the security settings of your account and can revoke at any time without changing your main password. If you type your usual password, the account settings say that the server **refused the password**: create an app password as below, paste it in the password field, and click **Add Account** again. NiceMailer uses the same password to send and keeps it in the macOS Keychain (it is shown only once; if you lose it, delete it and create another one).
+- **Outlook.com, Hotmail, Live and Microsoft 365** don't use app passwords: NiceMailer signs you in directly on Microsoft's page in your browser and never sees your password.
 
 ## Gmail
 
@@ -35,6 +34,21 @@ You need **two-factor authentication** on your Apple Account. It is on for almos
 4. Copy the password Apple shows, of the form `abcd-efgh-ijkl-mnop`, into NiceMailer, with its hyphens.
 
 Type your **iCloud address** (`…@icloud.com`, `…@me.com` or `…@mac.com`) in NiceMailer, even if you sign in to Apple with another address.
+
+## Outlook.com and Microsoft 365
+
+Microsoft no longer accepts passwords from mail apps. As soon as you type an Outlook.com, Hotmail, Live or Microsoft 365 address, the password field is replaced by a **Sign in with Microsoft** button. Click it, sign in on Microsoft's page in your browser, and the adding resumes where it stopped.
+
+The authorization returns straight to NiceMailer locally on your Mac, with no server in between. NiceMailer keeps that token in the macOS Keychain and never sees your password.
+
+If Microsoft later asks you to sign in again (after you changed your password, say), the account's page in the Settings has a **Sign in again** button. From the Terminal, `nicemailer account add` and `nicemailer account login <account>` open the same page in your browser.
+
+Good to know:
+
+- **Company domain on Microsoft 365** (`name@company.com`): NiceMailer detects the server through DNS; if it asks for the IMAP server, enter `outlook.office365.com`.
+- **Admin approval**: if your organization restricts third-party apps, Microsoft may show a screen asking your IT administrator to approve NiceMailer before you can sign in.
+- **IMAP and SMTP AUTH**: NiceMailer connects over IMAP and sends over SMTP (using OAuth2). On a work or school Microsoft 365 account, your administrator needs to leave IMAP — and SMTP AUTH for sending — enabled on your mailbox.
+- **Revoking access**: to remove NiceMailer's authorization on Microsoft's side, open [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (personal Outlook.com, Hotmail or Live account) or [myapplications.microsoft.com](https://myapplications.microsoft.com) (work or school Microsoft 365 account).
 
 ## Infomaniak
 
@@ -62,10 +76,8 @@ App passwords need a plan that includes access from other apps (IMAP): the Basic
 
 ## Other providers
 
-Many other providers work the same way when two-factor authentication is on: Yahoo, AOL, GMX, Zoho and others. Look for "app password" in the security settings of your account, or in its help pages.
-
-Outlook.com, Hotmail, Live and Microsoft 365 don't use app passwords: NiceMailer signs you in directly on Microsoft's page in your browser. See [Outlook.com and Microsoft 365](/docs/add-an-account/#outlookcom-and-microsoft-365).
+Many other providers ask for an app password when two-factor authentication is on: Yahoo, AOL, GMX, Zoho and others. Look for "app password" in the security settings of your account, or in its help pages.
 
 ## Revoke the access
 
-To cut NiceMailer off from your account, delete its app password on the same page where you created it. Your main password and your other apps keep working.
+To cut NiceMailer off from your account, delete its app password on the same page where you created it. For an Outlook.com, Hotmail, Live or Microsoft 365 account, revoke NiceMailer's authorization in [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (personal account) or [myapplications.microsoft.com](https://myapplications.microsoft.com) (work or school account). Your main password and your other apps keep working.

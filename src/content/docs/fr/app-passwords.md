@@ -1,15 +1,14 @@
 ---
-title: Gmail, iCloud, Infomaniak, Fastmail
-seoTitle: "Mots de passe d'application Gmail, iCloud, Infomaniak, Fastmail"
-description: Créer en quelques minutes le mot de passe d'application que demandent Gmail, iCloud, Infomaniak et Fastmail.
+title: Gmail, iCloud, Outlook, Infomaniak, Fastmail
+seoTitle: "Gmail, iCloud, Outlook, Microsoft 365, Infomaniak, Fastmail"
+description: "Comment connecter Gmail, iCloud, Outlook.com, Microsoft 365, Infomaniak et Fastmail : mot de passe d'application ou connexion Microsoft, pas à pas."
 order: 2.5
 ---
 
-Gmail, iCloud, Infomaniak et Fastmail ne laissent pas une application de mail utiliser le mot de passe avec lequel vous vous connectez à leur site. Ils demandent un **mot de passe d'application** : un mot de passe réservé à une application, que vous créez dans les réglages de sécurité de votre compte et que vous pouvez révoquer à tout moment sans changer votre mot de passe principal.
+La plupart des grands fournisseurs ne laissent pas une application de mail utiliser le mot de passe avec lequel vous vous connectez à leur site.
 
-NiceMailer ne peut pas se connecter avec votre mot de passe principal chez ces fournisseurs : si vous le tapez, les réglages du compte disent que le serveur **a refusé le mot de passe**. Créez un mot de passe d'application comme ci-dessous, collez-le dans le champ du mot de passe, puis cliquez à nouveau sur **Ajouter le compte**. NiceMailer utilise le même mot de passe pour envoyer.
-
-Le mot de passe d'application n'est affiché qu'une fois. Inutile de le noter : NiceMailer le garde dans le trousseau de macOS. Si vous le perdez, supprimez-le et créez-en un autre.
+- **Gmail, iCloud, Infomaniak et Fastmail** demandent un **mot de passe d'application** : un mot de passe réservé à une application, que vous créez dans les réglages de sécurité de votre compte et que vous pouvez révoquer à tout moment sans changer votre mot de passe principal. Si vous tapez votre mot de passe habituel, les réglages du compte disent que le serveur **a refusé le mot de passe** : créez un mot de passe d'application comme ci-dessous, collez-le dans le champ du mot de passe, puis cliquez à nouveau sur **Ajouter le compte**. NiceMailer utilise le même mot de passe pour envoyer et le garde dans le trousseau de macOS (il n'est affiché qu'une fois ; si vous le perdez, supprimez-le et créez-en un autre).
+- **Outlook.com, Hotmail, Live et Microsoft 365** n'utilisent pas de mot de passe d'application : NiceMailer vous connecte directement sur la page de Microsoft dans votre navigateur et ne voit jamais votre mot de passe.
 
 ## Gmail
 
@@ -35,6 +34,21 @@ Il faut que l'**identification à deux facteurs** soit activée sur votre compte
 4. Copiez le mot de passe qu'affiche Apple, de la forme `abcd-efgh-ijkl-mnop`, dans NiceMailer, avec ses tirets.
 
 Tapez dans NiceMailer votre **adresse iCloud** (`…@icloud.com`, `…@me.com` ou `…@mac.com`), même si vous vous connectez à Apple avec une autre adresse.
+
+## Outlook.com et Microsoft 365
+
+Microsoft n'accepte plus les mots de passe des applications de mail. Dès que vous tapez une adresse Outlook.com, Hotmail, Live ou Microsoft 365, le champ du mot de passe est remplacé par un bouton **Se connecter avec Microsoft**. Cliquez dessus, connectez-vous sur la page de Microsoft dans votre navigateur, et l'ajout reprend où il s'était arrêté.
+
+L'autorisation revient directement en local à NiceMailer sur votre Mac, sans passer par aucun serveur intermédiaire. NiceMailer enregistre ce jeton dans le trousseau de macOS et ne voit jamais votre mot de passe.
+
+Si Microsoft vous demande plus tard de vous reconnecter (après un changement de mot de passe, par exemple), la page du compte dans les Réglages propose un bouton **Se reconnecter**. Depuis le Terminal, `nicemailer account add` et `nicemailer account login <compte>` ouvrent la même page dans votre navigateur.
+
+Bon à savoir :
+
+- **Domaine d'entreprise sur Microsoft 365** (`prenom@entreprise.com`) : NiceMailer reconnaît le serveur par DNS ; s'il vous demande le serveur IMAP, saisissez `outlook.office365.com`.
+- **Approbation d'un administrateur** : si votre organisation restreint les applications tierces, Microsoft peut afficher un écran demandant l'accord de votre administrateur informatique avant d'autoriser NiceMailer.
+- **IMAP et SMTP AUTH** : NiceMailer se connecte en IMAP et envoie en SMTP (avec OAuth2). Sur un compte professionnel Microsoft 365, votre administrateur doit laisser l'IMAP — et SMTP AUTH pour l'envoi — activés sur votre boîte.
+- **Révoquer l'accès** : pour retirer l'autorisation de NiceMailer côté Microsoft, ouvrez [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (compte personnel Outlook.com, Hotmail ou Live) ou [myapplications.microsoft.com](https://myapplications.microsoft.com) (compte professionnel ou scolaire Microsoft 365).
 
 ## Infomaniak
 
@@ -62,10 +76,8 @@ Les mots de passe d'application demandent une formule qui inclut l'accès depuis
 
 ## Les autres fournisseurs
 
-Beaucoup d'autres fournisseurs fonctionnent de la même façon quand la double authentification est activée : Yahoo, AOL, GMX, Zoho et d'autres. Cherchez « mot de passe d'application » dans les réglages de sécurité de votre compte, ou dans son aide.
-
-Outlook.com, Hotmail, Live et Microsoft 365 n'utilisent pas de mot de passe d'application : NiceMailer vous connecte directement sur la page de Microsoft dans votre navigateur. Voir [Outlook.com et Microsoft 365](/fr/docs/add-an-account/#outlookcom-et-microsoft-365).
+Beaucoup d'autres fournisseurs demandent un mot de passe d'application quand la double authentification est activée : Yahoo, AOL, GMX, Zoho et d'autres. Cherchez « mot de passe d'application » dans les réglages de sécurité de votre compte, ou dans son aide.
 
 ## Révoquer l'accès
 
-Pour couper l'accès de NiceMailer à votre compte, supprimez son mot de passe d'application sur la page où vous l'avez créé. Votre mot de passe principal et vos autres applications continuent de fonctionner.
+Pour couper l'accès de NiceMailer à votre compte, supprimez son mot de passe d'application sur la page où vous l'avez créé. Pour un compte Outlook.com, Hotmail, Live ou Microsoft 365, révoquez l'autorisation de NiceMailer dans [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (compte personnel) ou [myapplications.microsoft.com](https://myapplications.microsoft.com) (compte professionnel ou scolaire). Votre mot de passe principal et vos autres applications continuent de fonctionner.
