@@ -89,6 +89,7 @@ See [Search and filters](/docs/search/).
 | Key | Action |
 | --- | --- |
 | <kbd>v</kbd> <kbd>t</kbd> | Choose a theme |
+| <kbd>v</kbd> <kbd>p</kbd> | Choose a color palette (<kbd>⌘</kbd> <kbd>↩</kbd> for the current appearance only) |
 | <kbd>v</kbd> <kbd>l</kbd> | List on one line or three per email |
 | <kbd>v</kbd> <kbd>r</kbd> | Put the list column back to its standard width |
 | <kbd>v</kbd> <kbd>?</kbd> | Show or hide the key next to each block of the status bar |

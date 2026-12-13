@@ -89,6 +89,7 @@ Voir [Recherche et filtres](/fr/docs/search/).
 | Touche | Action |
 | --- | --- |
 | <kbd>v</kbd> <kbd>t</kbd> | Choisir un thème |
+| <kbd>v</kbd> <kbd>p</kbd> | Choisir une palette de couleurs (<kbd>⌘</kbd> <kbd>↩</kbd> pour l'apparence actuelle seulement) |
 | <kbd>v</kbd> <kbd>l</kbd> | Liste sur une ligne ou trois par mail |
 | <kbd>v</kbd> <kbd>r</kbd> | Remettre la colonne de la liste à sa largeur standard |
 | <kbd>v</kbd> <kbd>?</kbd> | Afficher ou masquer la touche à côté de chaque bloc de la barre d'état |

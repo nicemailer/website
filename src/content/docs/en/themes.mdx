@@ -1,6 +1,6 @@
 ---
 title: Themes
-description: Choose the look of NiceMailer, change it, or make your own.
+description: Choose the look and color palette of NiceMailer, change them, or make your own.
 order: 7.5
 ---
 
@@ -52,6 +52,22 @@ In every theme, <kbd>v</kbd> <kbd>l</kbd> shows the list on one line per email, 
 ## The keys in the status bar
 
 The Geek theme shows the key of each block of the status bar; the others don't. <kbd>v</kbd> <kbd>?</kbd> (Show › Show keys, or Hide keys) shows or hides them, whatever the theme. NiceMailer remembers your choice, in every theme.
+
+## Color palettes
+
+Colors are separate from layout: you can pair any theme with one of **13 built-in palettes** (including GitHub, Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, One, Rosé Pine, Dracula and Sepia), with separate choices for light and dark mode.
+
+- **Switch quickly.** Press <kbd>v</kbd> <kbd>p</kbd> (Show › Palette…) to pick a palette from the keyboard. <kbd>↩</kbd> applies it to both appearances; <kbd>⌘</kbd> <kbd>↩</kbd> changes only the current appearance (light or dark).
+- **Pick visually.** In **Settings › Appearance**, pick a palette with the live preview. You can still tweak individual colors in your theme; switching palettes resets those color tweaks so you start clean.
+- **Add your own.** Drop custom or shared `.toml` palette files into `~/.config/nicemailer/palettes/` to see them in the list.
+
+## Account colors and folder icons
+
+In **Settings › Appearance** (or in your theme file), you can also tune how accounts and folders appear:
+
+- **Account colors**: once you assign a color to an account in **Settings › Accounts** (see [Several accounts](/docs/add-an-account/#several-accounts)), choose when it appears in the message list (`layout.account_colors`: off, unified views, or always) and how (`layout.account_color_style`: left bar, background, or text).
+- **Account name**: independently show or hide the account name on unified rows (`layout.show_account_name`).
+- **Folder icons**: show folder icons beside folder names in the folder column, and in place of folder names in Everything (`layout.folder_icons`).
 
 ## Make your own
 

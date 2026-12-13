@@ -98,7 +98,7 @@ const fr: Strings = {
         },
         {
           title: 'Tous vos comptes, un seul workflow',
-          text: 'Perso, pro, association : vos comptes arrivent dans la même Inbox, passent par la même quarantaine et se rangent dans les mêmes dossiers. Une décision, un groupe ou un filtre vaut pour tous à la fois. La touche @ isole un compte quand vous en avez besoin.',
+          text: 'Perso, pro, association : vos comptes arrivent dans la même Inbox, passent par la même quarantaine et se rangent dans les mêmes dossiers — chacun avec sa couleur si vous le souhaitez. Une décision, un groupe ou un filtre vaut pour tous à la fois. La touche @ isole un compte quand vous en avez besoin.',
         },
         {
           title: 'L’Inbox ne contient que ce que vous voulez y voir',

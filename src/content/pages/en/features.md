@@ -78,7 +78,7 @@ Some email clients end up looking like Christmas trees. NiceMailer has a clean, 
 
 ### Your look, your rules
 
-Four themes come built in: **Clean**, the default; **Regular**, a Mac window with a toolbar, as in Mail; **Geek**, for those who live in their code editor; and **Minimal**, Clean in a monospaced font, with emails as text. The list shows one line per email, or three as in Mail: sender and date, subject, the beginning of the email. Make your own from them in the Settings, with a live preview of the window: every color, font and size, the blocks of the bar dragged into place. The keys and features are the same in all of them.
+Four themes come built in: **Clean**, the default; **Regular**, a Mac window with a toolbar, as in Mail; **Geek**, for those who live in their code editor; and **Minimal**, Clean in a monospaced font, with emails as text. Pair any of them with one of **13 built-in color palettes** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), chosen separately for light and dark mode or switched in an instant with <kbd>v</kbd> <kbd>p</kbd>. The list shows one line per email, or three as in Mail: sender and date, subject, the beginning of the email; each account can have its own color (left bar, background or text), and folders can show their icons. Make your own themes and palettes in the Settings, with a live preview of the window: every color, font and size, the blocks of the bar dragged into place. The keys and features are the same in all of them.
 
 ## Trust
 

@@ -62,6 +62,8 @@ Les dossiers de NiceMailer sont des dossiers ordinaires sur votre serveur. Ce qu
 
 Ajoutez autant de comptes que vous voulez. Le sélecteur de compte, <kbd>@</kbd>, montre un compte ou tous ensemble. Faites glisser les comptes dans les Réglages pour changer leur ordre.
 
+Vous pouvez attribuer une **couleur** (avec opacité) à chaque compte dans **Réglages › Comptes**, dans `accounts.toml` (`color = "#RRGGBB"` ou `"#RRGGBBAA"`), ou depuis le Terminal avec `nicemailer account set --color`. Elle apparaît dans la liste des comptes des Réglages, dans le sélecteur <kbd>@</kbd> et dans la liste des mails. La façon dont elle s'affiche dans la liste (barre à gauche, fond ou texte ; vues unifiées ou toujours, avec ou sans le nom du compte) se règle dans **Réglages › Apparence** : voir [Couleurs des comptes et icônes de dossiers](/fr/docs/themes/#couleurs-des-comptes-et-icônes-de-dossiers).
+
 ## Adresses et signatures
 
 Dans **Réglages › Comptes**, sous un compte, **Adresses et signatures** liste son adresse principale et les autres adresses que reçoit sa boîte : alias, autres domaines qui y arrivent. **Ajouter une adresse** en ajoute une, avec le nom affiché dans « De » et sa propre signature. Votre serveur de mail doit autoriser l'envoi depuis ces adresses : NiceMailer ne peut pas le vérifier, et une adresse qu'il refuse échoue à l'envoi.
@@ -97,7 +99,7 @@ Depuis le Terminal, `nicemailer config-sync status` dit où en est le partage, e
 
 ## Le fichier des comptes
 
-Tout ce que vous réglez pour vos comptes dans les Réglages (serveurs, noms, adresses et signatures, actif ou inactif) est aussi écrit dans `~/.config/nicemailer/accounts.toml`. Vous pouvez modifier ce fichier à la main si besoin : NiceMailer l'applique dès que vous l'enregistrez, et s'il n'arrive pas à le lire, un bandeau en haut des Réglages dit pourquoi. Vos mots de passe n'y sont pas : ils restent dans le trousseau de macOS.
+Tout ce que vous réglez pour vos comptes dans les Réglages (serveurs, noms, couleur, adresses et signatures, actif ou inactif) est aussi écrit dans `~/.config/nicemailer/accounts.toml`. Vous pouvez modifier ce fichier à la main si besoin : NiceMailer l'applique dès que vous l'enregistrez, et s'il n'arrive pas à le lire, un bandeau en haut des Réglages dit pourquoi. Vos mots de passe n'y sont pas : ils restent dans le trousseau de macOS.
 
 ### Supprimer un compte
 

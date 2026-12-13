@@ -78,7 +78,7 @@ Certains clients mail finissent par ressembler à des sapins de Noël. NiceMaile
 
 ### À votre goût
 
-Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre de Mac avec barre d'outils, comme dans Mail ; **Geek**, pour ceux qui vivent dans leur éditeur de code ; et **Minimal**, Clean en police à chasse fixe, avec les mails en texte. La liste affiche une ligne par mail, ou trois comme dans Mail : expéditeur et date, objet, début du mail. Créez les vôtres à partir d'eux dans les Réglages, avec un aperçu de la fenêtre en direct : chaque couleur, police et taille, les blocs de la barre glissés à leur place. Les touches et les fonctionnalités sont les mêmes dans tous.
+Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre de Mac avec barre d'outils, comme dans Mail ; **Geek**, pour ceux qui vivent dans leur éditeur de code ; et **Minimal**, Clean en police à chasse fixe, avec les mails en texte. Associez-les à l'une des **13 palettes de couleurs intégrées** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), choisies séparément pour le mode clair et le mode sombre ou changées en un instant avec <kbd>v</kbd> <kbd>p</kbd>. La liste affiche une ligne par mail, ou trois comme dans Mail : expéditeur et date, objet, début du mail ; chaque compte peut recevoir sa propre couleur (barre à gauche, fond ou texte), et les dossiers leurs icônes. Créez vos propres thèmes et palettes dans les Réglages, avec un aperçu de la fenêtre en direct : chaque couleur, police et taille, les blocs de la barre glissés à leur place. Les touches et les fonctionnalités sont les mêmes dans tous.
 
 ## Sécurisant
 

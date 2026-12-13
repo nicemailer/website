@@ -62,6 +62,8 @@ NiceMailer's folders are ordinary folders on your server. Whatever you file in N
 
 Add as many accounts as you like. The account picker, <kbd>@</kbd>, shows one account or all of them together. Drag the accounts in the Settings to change their order.
 
+You can assign an optional **color** (with opacity) to each account in **Settings › Accounts**, in `accounts.toml` (`color = "#RRGGBB"` or `"#RRGGBBAA"`), or from the Terminal with `nicemailer account set --color`. It appears in the Settings account list, the <kbd>@</kbd> account picker and the message list. How it appears in the list (left bar, background or text; unified views or always, with or without the account name) is configured in **Settings › Appearance**: see [Account colors and folder icons](/docs/themes/#account-colors-and-folder-icons).
+
 ## Addresses and signatures
 
 In **Settings › Accounts**, under an account, **Addresses and signatures** lists its main address and the other addresses its mailbox receives: aliases, other domains delivered to it. **Add an address** adds one, with the name people see in "From" and its own signature. Your mail server must allow sending from these addresses: NiceMailer can't check it, and an address it refuses fails at sending.
@@ -97,7 +99,7 @@ From the Terminal, `nicemailer config-sync status` says where the sharing stands
 
 ## The accounts file
 
-Everything you set for your accounts in the Settings (servers, names, addresses and signatures, active or inactive) is also written in `~/.config/nicemailer/accounts.toml`. You can edit that file by hand if you need to: NiceMailer applies it as soon as you save it, and if it can't read it, a banner at the top of the Settings says why. Your passwords are not in it: they stay in the macOS Keychain.
+Everything you set for your accounts in the Settings (servers, names, color, addresses and signatures, active or inactive) is also written in `~/.config/nicemailer/accounts.toml`. You can edit that file by hand if you need to: NiceMailer applies it as soon as you save it, and if it can't read it, a banner at the top of the Settings says why. Your passwords are not in it: they stay in the macOS Keychain.
 
 ### Removing an account
 

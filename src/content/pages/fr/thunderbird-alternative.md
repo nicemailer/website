@@ -49,7 +49,7 @@ NiceMailer n'est pas un portage multiplateforme ni une application web emballée
 
 Thunderbird accumule vingt ans de barres d'outils, d'onglets, de volets et de modules (agenda, chat, flux RSS). NiceMailer fait l'inverse : tout ce qui ne sert pas à lire, trouver et répondre disparaît, sans sacrifier le contrôle.
 
-- **Quatre thèmes intégrés.** **Clean** (sobre et proportionnel), **Regular** (fenêtre Mac avec barre d'outils en haut), **Geek** (police à chasse fixe, une ligne par mail, barre d'état avec raccourcis, ouverture en texte) et **Minimal** (sans animations, en texte). Tous sont personnalisables. Voir [Thèmes](/fr/docs/themes/).
+- **Quatre thèmes intégrés et 13 palettes de couleurs.** **Clean** (sobre et proportionnel), **Regular** (fenêtre Mac avec barre d'outils en haut), **Geek** (police à chasse fixe, une ligne par mail, barre d'état avec raccourcis, ouverture en texte) et **Minimal** (sans animations, en texte), combinables avec 13 palettes (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox…) en clair comme en sombre. Tous sont personnalisables. Voir [Thèmes](/fr/docs/themes/).
 - **Conversations lisibles.** L'historique cité en fin de réponse, les signatures répétées et les « Envoyé de mon iPhone » sont repliés automatiquement (<kbd>T</kbd> révèle tout).
 - **Quarantaine par expéditeur.** Au lieu d'entretenir des dizaines de règles de filtrage manuelles, les inconnus attendent en [Quarantaine](/fr/docs/workflow/) : une touche les classe définitivement dans Inbox, Newsletter, Paperwork ou Banned, avec vérification anti-phishing (SPF/DKIM/DMARC).
 - **100 % clavier, inspiré de Vim.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> pour archiver, <kbd>/</kbd> pour chercher partout, <kbd>f</kbd> pour empiler et inverser des filtres précis, et toutes les touches personnalisables dans **Réglages › Raccourcis**.
@@ -61,7 +61,7 @@ Thunderbird accumule vingt ans de barres d'outils, d'onglets, de volets et de mo
 | --- | --- | --- |
 | **Licence & télémétrie** | Libre (MPL 2.0), télémétrie activable | **Libre (GNU AGPLv3), zéro télémétrie** |
 | **Intégration macOS** | Moteur multiplateforme (Gecko) | **Natif macOS** (Trousseau, Contacts, Coup d'œil, Continuité) |
-| **Interface** | Chargée (mail, agenda, tâches, RSS, chat) | **Épurée, dédiée au mail**, 4 thèmes (Clean, Regular, Geek, Minimal) |
+| **Interface** | Chargée (mail, agenda, tâches, RSS, chat) | **Épurée, dédiée au mail**, 4 thèmes et 13 palettes de couleurs |
 | **Vitesse sur grosses boîtes** | Variable, compactage `mbox` nécessaire | **2 ms sur 400 000 mails**, aucun compactage |
 | **Stockage local & sauvegardes** | Gros fichiers `mbox` réécrits aux sauvegardes | **Fichiers bruts immuables** (un par mail, Time Machine incrémental) |
 | **Tags IMAP** | Mots-clés IMAP standards | **Mots-clés IMAP standards** (compatibles) |

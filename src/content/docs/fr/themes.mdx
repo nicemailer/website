@@ -1,6 +1,6 @@
 ---
 title: Thèmes
-description: Choisir l'apparence de NiceMailer, la modifier, ou créer la vôtre.
+description: Choisir l'apparence et la palette de couleurs de NiceMailer, les modifier, ou créer les vôtres.
 order: 7.5
 ---
 
@@ -52,6 +52,22 @@ Dans tous les thèmes, <kbd>v</kbd> <kbd>l</kbd> affiche la liste sur une ligne 
 ## Les touches dans la barre d'état
 
 Le thème Geek affiche la touche de chaque bloc de la barre d'état ; les autres non. <kbd>v</kbd> <kbd>?</kbd> (Afficher › Afficher les touches, ou Masquer les touches) les affiche ou les masque, quel que soit le thème. NiceMailer retient votre choix, dans tous les thèmes.
+
+## Palettes de couleurs
+
+Les couleurs sont séparées de la mise en page : vous pouvez associer n'importe quel thème à l'une des **13 palettes fournies** (dont GitHub, Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, One, Rosé Pine, Dracula et Sepia), avec un choix distinct pour le mode clair et le mode sombre.
+
+- **Changer vite.** Appuyez sur <kbd>v</kbd> <kbd>p</kbd> (Afficher › Palette…) pour changer de palette au clavier. <kbd>↩</kbd> l'applique aux deux apparences ; <kbd>⌘</kbd> <kbd>↩</kbd> ne change que l'apparence actuelle (clair ou sombre).
+- **Choisir visuellement.** Dans **Réglages › Apparence**, choisissez une palette en voyant l'aperçu en direct. Vous pouvez toujours retoucher des couleurs précises dans votre thème ; changer de palette réinitialise ces retouches pour partir proprement.
+- **Ajouter vos palettes.** Déposez vos fichiers `.toml` (personnels ou partagés) dans `~/.config/nicemailer/palettes/` pour les retrouver dans la liste.
+
+## Couleurs des comptes et icônes de dossiers
+
+Dans **Réglages › Apparence** (ou dans le fichier de votre thème), vous pouvez aussi régler l'affichage de la liste et de la colonne des dossiers :
+
+- **Couleurs des comptes** : une fois une couleur attribuée à un compte dans **Réglages › Comptes** (voir [Plusieurs comptes](/fr/docs/add-an-account/#plusieurs-comptes)), choisissez quand elle apparaît dans la liste (`layout.account_colors` : désactivé, vues unifiées, ou toujours) et sous quelle forme (`layout.account_color_style` : barre à gauche, fond, ou texte).
+- **Nom du compte** : affichez ou masquez indépendamment le nom du compte sur les lignes des vues unifiées (`layout.show_account_name`).
+- **Icônes de dossiers** : affichez les icônes des dossiers à côté de leur nom dans la colonne des dossiers, et à la place du nom dans Tout (`layout.folder_icons`).
 
 ## Créer le vôtre
 

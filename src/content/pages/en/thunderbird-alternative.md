@@ -49,7 +49,7 @@ NiceMailer is not a cross-platform toolkit or a wrapped web app. It integrates w
 
 Thunderbird carries twenty years of toolbars, tabs, panes, and bolted-on modules (calendar, chat, RSS). NiceMailer strips away everything that does not help you read, find, and answer email, while keeping full power-user control:
 
-- **Four built-in themes.** **Clean** (rounded, proportional, HTML), **Regular** (a classic Mac window with a top toolbar), **Geek** (monospaced, one line per email, shortcut hints in the status bar, plain text), and **Minimal** (no animations, plain text). All four are customizable. See [Themes](/docs/themes/).
+- **Four built-in themes and 13 color palettes.** **Clean** (rounded, proportional, HTML), **Regular** (a classic Mac window with a top toolbar), **Geek** (monospaced, one line per email, shortcut hints in the status bar, plain text), and **Minimal** (no animations, plain text), paired with 13 palettes (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox…) for light and dark mode. All are customizable. See [Themes](/docs/themes/).
 - **Readable conversations.** Trailing quoted history, repeated signatures, and "Sent from my iPhone" fold away automatically (<kbd>T</kbd> expands everything).
 - **Per-sender Quarantine.** Instead of maintaining dozens of brittle filter rules, unknown senders wait in [Quarantine](/docs/workflow/): one key routes every past and future email from that sender to Inbox, Newsletter, Paperwork, or Banned, backed by SPF/DKIM/DMARC spoofing checks.
 - **100% keyboard-driven, Vim-inspired.** <kbd>j</kbd>/<kbd>k</kbd>, <kbd>d</kbd> to archive, <kbd>/</kbd> to search everywhere, <kbd>f</kbd> to combine and invert precise filters, and every keybinding customizable in **Settings › Shortcuts**.
@@ -61,7 +61,7 @@ Thunderbird carries twenty years of toolbars, tabs, panes, and bolted-on modules
 | --- | --- | --- |
 | **License & telemetry** | Open source (MPL 2.0), optional telemetry | **Open source (GNU AGPLv3), zero telemetry** |
 | **macOS integration** | Cross-platform engine (Gecko) | **Native macOS** (Keychain, Contacts, Quick Look, Continuity) |
-| **Interface** | Dense (mail, calendar, tasks, RSS, chat) | **Uncluttered, mail-only**, 4 themes (Clean, Regular, Geek, Minimal) |
+| **Interface** | Dense (mail, calendar, tasks, RSS, chat) | **Uncluttered, mail-only**, 4 themes and 13 color palettes |
 | **Speed on large mailboxes** | Varies; requires `mbox` compaction | **2 ms across 400,000 emails**, no compaction |
 | **Local storage & backups** | Large `mbox` files rewritten on backup | **Immutable raw files** (one per email, incremental Time Machine) |
 | **IMAP tags** | Standard IMAP keywords | **Standard IMAP keywords** (compatible) |

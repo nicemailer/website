@@ -97,7 +97,7 @@ export default {
         },
         {
           title: 'All your accounts, one workflow',
-          text: 'Personal, work, side projects: your accounts land in the same Inbox, go through the same Quarantine and file into the same folders. A decision, a group or a filter applies to all of them at once. The @ key narrows down to one account when you need it.',
+          text: 'Personal, work, side projects: your accounts land in the same Inbox, go through the same Quarantine and file into the same folders — each with its own color if you like. A decision, a group or a filter applies to all of them at once. The @ key narrows down to one account when you need it.',
         },
         {
           title: 'Your Inbox holds only what you want to see',
