@@ -64,7 +64,7 @@ App passwords need a plan that includes access from other apps (IMAP): the Basic
 
 Many other providers work the same way when two-factor authentication is on: Yahoo, AOL, GMX, Zoho and others. Look for "app password" in the security settings of your account, or in its help pages.
 
-Outlook.com, Hotmail and Microsoft 365 don't accept app passwords for email apps any more: they only allow Microsoft's sign-in (OAuth), which NiceMailer does not support yet.
+Outlook.com, Hotmail, Live and Microsoft 365 don't use app passwords: NiceMailer signs you in directly on Microsoft's page in your browser. See [Outlook.com and Microsoft 365](/docs/add-an-account/#outlookcom-and-microsoft-365).
 
 ## Revoke the access
 

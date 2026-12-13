@@ -9,7 +9,7 @@ order: 2
 NiceMailer works with any provider that offers **IMAP**: Gmail, iCloud, Infomaniak, Fastmail, Outlook.com, Microsoft 365, your company's or your host's mail server, and most others.
 
 - **Gmail, iCloud, Infomaniak and Fastmail** ask for an **app password**, created in your account's settings, instead of your usual password: see [Gmail, iCloud, Infomaniak, Fastmail](/docs/app-passwords/) for each, step by step.
-- **Outlook.com and Microsoft 365** sign in through your browser, on Microsoft's page: NiceMailer never sees your password (see below).
+- **Outlook.com and Microsoft 365** sign in through your browser, on Microsoft's page: NiceMailer never sees your password. See [Outlook.com and Microsoft 365](#outlookcom-and-microsoft-365).
 
 ## Add the account
 
@@ -23,11 +23,20 @@ To change it later, for example after a new app password, open the account's pag
 
 When an account cannot connect (a refused password, most often), the window's bar says so in red until it connects again. A click there opens its settings, to type the password again.
 
-### Outlook.com and Microsoft 365
+## Outlook.com and Microsoft 365
 
 Microsoft no longer accepts passwords from mail apps. As soon as you type an Outlook.com, Hotmail, Live or Microsoft 365 address, the password field is replaced by a **Sign in with Microsoft** button. Click it, sign in on Microsoft's page in your browser, and the adding resumes where it stopped.
 
+The authorization returns straight to NiceMailer locally on your Mac, with no server in between. NiceMailer keeps that token in the macOS Keychain and never sees your password.
+
 If Microsoft later asks you to sign in again (after you changed your password, say), the account's page in the Settings has a **Sign in again** button. From the Terminal, `nicemailer account add` and `nicemailer account login <account>` open the same page in your browser.
+
+Good to know:
+
+- **Company domain on Microsoft 365** (`name@company.com`): NiceMailer detects the server through DNS; if it asks for the IMAP server, enter `outlook.office365.com`.
+- **Admin approval**: if your organization restricts third-party apps, Microsoft may show a screen asking your IT administrator to approve NiceMailer before you can sign in.
+- **IMAP and SMTP AUTH**: NiceMailer connects over IMAP and sends over SMTP (using OAuth2). On a work or school Microsoft 365 account, your administrator needs to leave IMAP — and SMTP AUTH for sending — enabled on your mailbox.
+- **Revoking access**: to remove NiceMailer's authorization on Microsoft's side, open [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (personal Outlook.com, Hotmail or Live account) or [myapplications.microsoft.com](https://myapplications.microsoft.com) (work or school Microsoft 365 account).
 
 ## Look first, decide later
 
@@ -104,4 +113,4 @@ nicemailer account remove <account>
 
 - If you already deleted the account's lines by hand, the command says it does not know the account: put them back first.
 - The downloaded email files are deleted within the hour; `nicemailer raw gc` deletes them at once.
-- For an Outlook.com or Microsoft 365 account, NiceMailer forgets its access, but Microsoft still lists the authorization: revoke it in the Apps page of your Microsoft account.
+- For an Outlook.com or Microsoft 365 account, NiceMailer forgets its access, but Microsoft still lists the authorization: revoke it in [account.microsoft.com/privacy/app-access](https://account.microsoft.com/privacy/app-access) (personal account) or [myapplications.microsoft.com](https://myapplications.microsoft.com) (work or school account).

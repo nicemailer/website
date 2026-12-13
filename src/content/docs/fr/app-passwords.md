@@ -64,7 +64,7 @@ Les mots de passe d'application demandent une formule qui inclut l'accès depuis
 
 Beaucoup d'autres fournisseurs fonctionnent de la même façon quand la double authentification est activée : Yahoo, AOL, GMX, Zoho et d'autres. Cherchez « mot de passe d'application » dans les réglages de sécurité de votre compte, ou dans son aide.
 
-Outlook.com, Hotmail et Microsoft 365 n'acceptent plus les mots de passe d'application pour les applications de mail : ils n'autorisent que la connexion Microsoft (OAuth), que NiceMailer ne prend pas encore en charge.
+Outlook.com, Hotmail, Live et Microsoft 365 n'utilisent pas de mot de passe d'application : NiceMailer vous connecte directement sur la page de Microsoft dans votre navigateur. Voir [Outlook.com et Microsoft 365](/fr/docs/add-an-account/#outlookcom-et-microsoft-365).
 
 ## Révoquer l'accès
 
