@@ -1,11 +1,11 @@
 ---
-title: Gmail, iCloud, Fastmail
-seoTitle: "Mots de passe d'application Gmail, iCloud, Fastmail"
-description: Créer en quelques minutes le mot de passe d'application que demandent Gmail, iCloud et Fastmail.
+title: Gmail, iCloud, Infomaniak, Fastmail
+seoTitle: "Mots de passe d'application Gmail, iCloud, Infomaniak, Fastmail"
+description: Créer en quelques minutes le mot de passe d'application que demandent Gmail, iCloud, Infomaniak et Fastmail.
 order: 2.5
 ---
 
-Gmail, iCloud et Fastmail ne laissent pas une application de mail utiliser le mot de passe avec lequel vous vous connectez à leur site. Ils demandent un **mot de passe d'application** : un mot de passe réservé à une application, que vous créez dans les réglages de sécurité de votre compte et que vous pouvez révoquer à tout moment sans changer votre mot de passe principal.
+Gmail, iCloud, Infomaniak et Fastmail ne laissent pas une application de mail utiliser le mot de passe avec lequel vous vous connectez à leur site. Ils demandent un **mot de passe d'application** : un mot de passe réservé à une application, que vous créez dans les réglages de sécurité de votre compte et que vous pouvez révoquer à tout moment sans changer votre mot de passe principal.
 
 NiceMailer ne peut pas se connecter avec votre mot de passe principal chez ces fournisseurs : si vous le tapez, les réglages du compte disent que le serveur **a refusé le mot de passe**. Créez un mot de passe d'application comme ci-dessous, collez-le dans le champ du mot de passe, puis cliquez à nouveau sur **Ajouter le compte**. NiceMailer utilise le même mot de passe pour envoyer.
 
@@ -35,6 +35,21 @@ Il faut que l'**identification à deux facteurs** soit activée sur votre compte
 4. Copiez le mot de passe qu'affiche Apple, de la forme `abcd-efgh-ijkl-mnop`, dans NiceMailer, avec ses tirets.
 
 Tapez dans NiceMailer votre **adresse iCloud** (`…@icloud.com`, `…@me.com` ou `…@mac.com`), même si vous vous connectez à Apple avec une autre adresse.
+
+## Infomaniak
+
+Infomaniak l'appelle **mot de passe d'appareil**, lié à l'adresse mail plutôt qu'à votre compte Infomaniak. Il est demandé même sans double authentification.
+
+1. Ouvrez [ksuite.infomaniak.com/mail](https://ksuite.infomaniak.com/mail) et connectez-vous.
+2. Cliquez sur le menu **⋮** à droite de votre adresse mail, puis sur **Paramètres de l'adresse**.
+3. Cliquez sur **Gérer le mot de passe**, puis sur **Ajouter un appareil**, et confirmez avec votre mot de passe Infomaniak si demandé.
+4. Choisissez **Nouvel appareil**, nommez-le `NiceMailer`, ouvrez l'onglet **IMAP / SMTP** et générez le mot de passe. Copiez-le dans NiceMailer.
+
+Bon à savoir :
+
+- Si vous gérez un Service Mail sur votre propre domaine, vous pouvez aussi ajouter et révoquer des appareils depuis [manager.infomaniak.com](https://manager.infomaniak.com), dans **Service Mail › votre domaine › votre adresse › Appareils**.
+- N'utilisez pas la page **Mots de passe d'application** des réglages de sécurité de votre profil Infomaniak : ils servent aux agendas, contacts et à kDrive (CalDAV/CardDAV/WebDAV), pas au mail.
+- Si votre adresse utilise votre propre domaine et que NiceMailer demande le serveur, saisissez `mail.infomaniak.com`, avec votre adresse complète comme identifiant.
 
 ## Fastmail
 

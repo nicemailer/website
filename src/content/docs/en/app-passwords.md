@@ -1,11 +1,11 @@
 ---
-title: Gmail, iCloud, Fastmail
-seoTitle: "App Passwords for Gmail, iCloud & Fastmail"
-description: Create the app password that Gmail, iCloud and Fastmail ask for, in a few minutes.
+title: Gmail, iCloud, Infomaniak, Fastmail
+seoTitle: "App Passwords for Gmail, iCloud, Infomaniak & Fastmail"
+description: Create the app password that Gmail, iCloud, Infomaniak and Fastmail ask for, in a few minutes.
 order: 2.5
 ---
 
-Gmail, iCloud and Fastmail don't let an email app use the password you sign in with on their website. They ask for an **app password**: a password made for one app, that you create in the security settings of your account and can revoke at any time without changing your main password.
+Gmail, iCloud, Infomaniak and Fastmail don't let an email app use the password you sign in with on their website. They ask for an **app password**: a password made for one app, that you create in the security settings of your account and can revoke at any time without changing your main password.
 
 NiceMailer can't sign in with your main password at these providers: if you type it, the account settings say that the server **refused the password**. Create an app password as below, paste it in the password field, and click **Add Account** again. NiceMailer uses the same password to send.
 
@@ -35,6 +35,21 @@ You need **two-factor authentication** on your Apple Account. It is on for almos
 4. Copy the password Apple shows, of the form `abcd-efgh-ijkl-mnop`, into NiceMailer, with its hyphens.
 
 Type your **iCloud address** (`…@icloud.com`, `…@me.com` or `…@mac.com`) in NiceMailer, even if you sign in to Apple with another address.
+
+## Infomaniak
+
+Infomaniak calls it a **device password**, tied to the email address rather than your Infomaniak account. It is needed even if two-factor authentication is off.
+
+1. Open [ksuite.infomaniak.com/mail](https://ksuite.infomaniak.com/mail) and sign in.
+2. Click the **⋮** menu next to your email address, then **Address settings**.
+3. Click **Manage password**, then **Add a device**, and confirm with your Infomaniak password if asked.
+4. Pick **New device**, name it `NiceMailer`, open the **IMAP / SMTP** tab, and generate the password. Copy it into NiceMailer.
+
+Good to know:
+
+- If you manage a Mail Service on your own domain, you can also add and revoke devices from [manager.infomaniak.com](https://manager.infomaniak.com), under **Mail Service › your domain › your address › Devices**.
+- Don't use the **Application passwords** page in your Infomaniak profile's security settings: those are for calendars, contacts and kDrive (CalDAV/CardDAV/WebDAV), not for email.
+- If your address uses your own domain and NiceMailer asks for the server, enter `mail.infomaniak.com`, with your full email address as the username.
 
 ## Fastmail
 

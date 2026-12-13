@@ -35,7 +35,7 @@
 - [Documentation Index](https://nicemailer.org/docs/): All pages of the user guide.
 - [Install NiceMailer](https://nicemailer.org/docs/install/): Download, Homebrew installation, first launch, and updates.
 - [Add your account](https://nicemailer.org/docs/add-an-account/): Connect an IMAP mailbox, including read-only "Only look for now" mode.
-- [Gmail, iCloud, Fastmail](https://nicemailer.org/docs/app-passwords/): Creating app passwords for two-factor accounts.
+- [Gmail, iCloud, Infomaniak, Fastmail](https://nicemailer.org/docs/app-passwords/): Creating app passwords for two-factor accounts and Infomaniak device passwords.
 - [Moving to NiceMailer](https://nicemailer.org/docs/moving-to-nicemailer/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
 - [The workflow](https://nicemailer.org/docs/workflow/): Quarantine, Inbox, Archive, Todo, Waiting, and deciding once per sender.
 - [Keyboard shortcuts](https://nicemailer.org/docs/keyboard/): Vim-inspired daily shortcuts.

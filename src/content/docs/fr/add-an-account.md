@@ -6,9 +6,9 @@ order: 2
 
 ## Les fournisseurs pris en charge
 
-NiceMailer fonctionne avec tout fournisseur qui propose **l'IMAP** : Gmail, iCloud, Fastmail, Outlook.com, Microsoft 365, le serveur de votre entreprise ou de votre hébergeur, et la plupart des autres.
+NiceMailer fonctionne avec tout fournisseur qui propose **l'IMAP** : Gmail, iCloud, Infomaniak, Fastmail, Outlook.com, Microsoft 365, le serveur de votre entreprise ou de votre hébergeur, et la plupart des autres.
 
-- **Gmail, iCloud et Fastmail** demandent un **mot de passe d'application**, à créer dans les réglages de sécurité de votre compte, à la place de votre mot de passe habituel : voir [Gmail, iCloud, Fastmail](/fr/docs/app-passwords/), pas à pas pour chacun.
+- **Gmail, iCloud, Infomaniak et Fastmail** demandent un **mot de passe d'application**, à créer dans les réglages de votre compte, à la place de votre mot de passe habituel : voir [Gmail, iCloud, Infomaniak, Fastmail](/fr/docs/app-passwords/), pas à pas pour chacun.
 - **Outlook.com et Microsoft 365** se connectent dans votre navigateur, sur la page de Microsoft : NiceMailer ne voit jamais votre mot de passe (voir plus bas).
 
 ## Ajouter le compte
