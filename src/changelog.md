@@ -1,3 +1,22 @@
+## 0.4.3 — 2026-12-14
+
+HTML mails now blend into your theme's palette, quotes are told apart from forwarded mails, and the people you accepted are shared between your Macs. If you use NiceMailer on several Macs, update each of them.
+
+### Changed
+
+- **Reading:** The white, pale grey or cream backgrounds of HTML mails now give way to your theme's palette, in cards and framed notes laid on a color too. Colored banners and buttons keep their colors.
+
+### Fixed
+
+- **Reading:** Forwarded mails and newsletters are no longer hidden as if they were quotes. A quote is hidden when the conversation already holds it; when it answers a mail you don't have, a "···" line says so, and a click shows it.
+- **Reading:** A conversation now opens with its images when you chose `images` for the sender, even if the latest mail has none, and the files you sent are previewed too.
+- **Reading:** A mail you sent keeps showing its attached images once you file it out of Sent, in Waiting for instance, when you chose `images` for your own address. `i` no longer says that you are not authenticated.
+- **Reading:** The text of a message with a long web address or a wide signature stays under its subject instead of starting far to the left.
+- **Reading:** Mails that claim a dark mode but stay white are now adapted to the dark theme like the others.
+- **Several Macs:** The people you wrote to are now accepted on all your Macs, even when the mail you sent them is in an archive or a mailbox only one Mac has.
+- **Several Macs:** A decision taken on an address before it first wrote to a shared mailbox now reaches the other Macs, with its first mail.
+- **Several Macs:** Choosing Inbox for someone NiceMailer accepted by itself now counts as your own decision, shared with your other Macs.
+
 ## 0.4.2 — 2026-12-13
 
 Themes now support reusable Light and Dark color palettes with instant live preview from `v` `p`, accounts can be distinguished by color in the list and picker, and folder icons can be enabled per theme. Nothing to do: existing themes and accounts keep working as before.
