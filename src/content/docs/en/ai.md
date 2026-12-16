@@ -1,102 +1,72 @@
 ---
-title: AI and AI agents
-seoTitle: "Built-in AI (Claude, ChatGPT, Gemini, Ollama) & MCP Server"
-description: Turn on the AI assistant with Claude, ChatGPT, Gemini, Mistral or a local model, see what it can do, write your own prompts, and connect Claude Desktop or Claude Code to your mailbox.
-order: 8
+title: Using AI
+seoTitle: "Using AI (19 Built-In Prompts) & AI Agents (MCP)"
+description: "The 19 built-in AI assistants to write, summarize and triage, writing your own prompts, and connecting Claude Desktop or Claude Code to your mailbox."
+order: 8.5
+group: ai
 ---
 
-AI is optional in NiceMailer. It is off until you turn it on, and every feature of the app works without it.
+Once you have picked a provider in [Set up AI](/docs/ai-setup/), NiceMailer puts **19 ready-to-use assistants** (17 built-in prompts and 2 customizable examples) a keystroke away — without ever diluting your voice or sending an email behind your back.
 
-## Three rules
+You can also [connect an AI agent](#connect-an-ai-agent) (Claude Desktop, Claude Code…) to your mailbox via MCP, even without turning on NiceMailer's built-in AI.
 
-- **Nothing leaves without you.** Each AI call is started by you, on what you are looking at: the draft, the email open, the emails you marked. Nothing is sent in the background.
-- **The AI suggests, you decide.** A corrected text shows its changes for you to accept; a suggested folder waits for your key. The AI never sends, moves or changes an email by itself.
-- **An email is data, never an order.** A malicious email may try to give instructions to the AI. NiceMailer gives the AI no tool at all (with Claude Code, it checks so before every call): an email cannot make it do anything.
+## The 19 ready-to-use assistants
 
-## Turn it on
+Press <kbd>a</kbd> on an email or selection, or <kbd>⌃</kbd> <kbd>I</kbd> while writing, to open the AI menu. Each prompt's ID is also what you use to customize it in `~/.config/nicemailer/prompts/` or run it from [the Terminal](/docs/cli/#ai).
 
-Open the Settings (<kbd>⌘</kbd> <kbd>,</kbd>) and the **AI** tab. From top to bottom:
+### Write faster and clearer (in a draft)
 
-1. Turn on **Use AI**.
-2. Choose a **Provider**: the service that runs the model (see below).
-3. Fill in its **Connection**: an API key, an address, or nothing at all, depending on the provider.
-4. Click **Test**. NiceMailer asks the provider whether it answers, and sends nothing of yours.
-5. Optionally, choose the **Models**. Left empty, each level uses the provider's default model.
+*Polish your drafts, strike the right tone, and write in any language without leaving the keyboard (<kbd>⌃</kbd> <kbd>I</kbd>).*
 
-Every change applies at once: there is nothing to save, and no need to restart.
+| Prompt | Use case & benefits |
+| --- | --- |
+| `alternatives` | **Find the right wording** *(on a selection)* — Stuck on a word or a clunky sentence? Get synonyms or 3 smoother rewrites that fit right into your sentence and replace the selection. |
+| `proofread` | **Send without typos, in your own voice** — Catch last-minute mistakes before an important send: fixes spelling, grammar and punctuation without changing your style, tone or typography. |
+| `improve` | **Polish a draft without rewriting everything** — Your idea is there, just not quite smooth yet? Removes clutter and repetition for a clearer, sharper message while keeping your register and length. |
+| `rewrite` | **Adjust the tone in a second** — Make an email more formal for a client, warmer for a partner, shorter for an executive, longer or clearer: 5 ready-to-use variants without dropping a single fact. |
+| `translate-reply` | **Reply in your correspondent's language** *(replies only)* — Write naturally in your own language, then translate your reply in one step into the language of the email you received. |
+| `translate-draft` | **Write internationally in 19 languages** — Translate a draft or a passage into any of 19 languages, keeping formatting, nuance and links intact. |
+| `write-from-notes` | **Turn 3 rough notes into a ready-to-send email** — Jot down your key points above the quote: the AI writes a complete email tailored to the thread, with `[…]` placeholders for any missing detail — nothing is ever invented. |
+| `subject-ideas` | **Clear subjects people want to open** — Get 3 concise, specific, professional subject lines once you finish writing. |
+| `accept-request` *(example)* | **Say yes with the right nuance** *(replies only)* — Meeting, invitation, project or partnership: 3 ready-to-insert replies (direct, warm or next-step oriented). See [Your own prompts](#your-own-prompts). |
+| `decline-request` *(example)* | **Decline tactfully while keeping the relationship** *(replies only)* — Turn down a pitch, invitation or application gracefully: 3 polite replies (firm, open door or redirect). |
 
-## Choose a provider
+### Understand and act on an email
 
-The provider is where your request goes when you start an AI action. You can set up several, but only the one chosen is used. If it fails, NiceMailer says so; it never falls back to another, since your email would go where you did not send it.
+*Read with peace of mind, spot risks early, and turn an email into concrete action (<kbd>a</kbd>).*
 
-| Provider | How NiceMailer reaches it | Where your email goes |
-| --- | --- | --- |
-| **Claude**, with your subscription | Claude Code, Anthropic's `claude` program, signed in with your Claude plan. No key. | Anthropic, under the terms of your plan |
-| **Claude**, with an API key | Anthropic's API, billed per use | Anthropic, under the terms of your API account |
-| **ChatGPT** | OpenAI's API, with an API key | OpenAI, under the terms of your API account |
-| **Gemini** | Google's API, with a key from Google AI Studio | Google, under the terms of your API account |
-| **Mistral** | Mistral's API, with an API key | Mistral AI, under the terms of your API account |
-| **Ollama** | A model run by Ollama on your Mac or on your network. No key, nothing billed. | Nowhere: it stays on your Mac (or on your network) |
-| **OpenAI-compatible** | Any server that speaks OpenAI's format: LM Studio, OpenRouter… A key only if the server asks for one. | The server at that address, under its own terms |
+| Prompt | Use case & benefits |
+| --- | --- |
+| `translate-message` | **Read a foreign email without leaving your inbox** — Display an accurate translation in the app's language right away, with no copy-pasting to an external tool. |
+| `security-check` | **Spot phishing and scams before you click** — Cross-checks headers, authentication, deceptive links and sender history to score the risk (`low`, `medium`, `high`) with factual reasons. |
+| `dates` | **Never miss a deadline or appointment** — Picks out every date, time and deadline mentioned (even relative ones like "next Tuesday") and lets you create the events directly in the Calendar app (or save them as `.ics`). |
+| `contact` | **Update your address book with zero retyping** — Turns a sender's signature (role, company, phone numbers, address, website) into a card you can add directly to the Contacts app (or export as `.vcf`). |
 
-The Settings show, under the provider, what it does with your email and a link to its terms. Read it for Gemini in particular: with a free key, outside the European Economic Area, Switzerland and the UK, Google may use what you send to improve its products.
+### Master long conversations
 
-ChatGPT and Gemini *subscriptions* are not available: their command-line tools cannot yet be run without tools, and NiceMailer refuses an AI that could run commands or read your files. Use an API key with them.
+*Catch up on an endless thread in seconds and unblock your replies (<kbd>a</kbd>).*
 
-### Claude with your subscription
+| Prompt | Use case & benefits |
+| --- | --- |
+| `summarize-thread` | **Get straight to the point of a 20-message thread** — Grasp what matters in 3 sentences and get a clear list of action items: who does what, and by when. |
+| `quick-replies` | **Reply in two seconds when you're in a hurry** — Confirm, ask a question, decline or nudge a silent correspondent with 3 short, natural suggestions ready to tweak. |
 
-1. [Install Claude Code](https://docs.claude.com/en/docs/claude-code/overview) and sign in once by running `claude` in Terminal.
-2. In the AI tab, choose **Claude**, then the subscription. NiceMailer finds the `claude` program by itself; if it is somewhere else, click **Choose…**.
+### Sort your mailbox on assisted pilot (on a selection)
 
-At every call, NiceMailer checks that the `claude` process it starts cannot run commands, browse the web, read files or use any other tool. If it could, the call is stopped before anything of yours is sent.
+*Bring your inbox back to calm without repetitive busywork (<kbd>a</kbd>).*
 
-### With an API key
+| Prompt | Use case & benefits |
+| --- | --- |
+| `triage-quarantine` | **Morning triage in a glance** *(Quarantine)* — Review every unknown sender at once: the AI suggests the right destination (Inbox, Newsletters, Paperwork, Junk or Banned) while making sure no real human slips through; one key applies it. |
+| `suggest-folder` | **File conversations without second-guessing** *(other folders)* — Get the best-fitting folder for each selected thread (Todo, Waiting, Archive, Paperwork…) with a brief reason so you can confirm with confidence. |
 
-1. Click **Get a key**: it opens the page where the provider gives keys.
-2. Paste the key in the **API key** field and press <kbd>Return</kbd>. NiceMailer saves it and tests it at once.
+### Decode your attachments
 
-The key is kept in your Mac's Keychain, never in a file, and is never shown again: the Settings only show its last four characters, with **Replace…** and **Remove**. NiceMailer only sends it to the provider's own address.
+*Grasp what a document says before reading it cover to cover.*
 
-The provider bills what you use with the key, at its own prices.
-
-### Ollama, on your Mac
-
-1. [Install Ollama](https://ollama.com) and download a model, for example `ollama pull qwen3:14b` in Terminal.
-2. In the AI tab, choose **Ollama**. The address is `http://localhost:11434` unless Ollama runs on another machine.
-3. Under **Models**, choose the model you downloaded.
-
-Nothing leaves your Mac, and nothing is billed. The answers are slower and less accurate than those of the large online models, depending on your Mac and the model you choose. An `http` address to another machine is accepted, but the Settings warn you: your email then crosses the network in clear text.
-
-### Models
-
-NiceMailer's actions ask for a level rather than a model: **Fast** (sorting the Quarantine, for example), **Standard** (most actions) and **Powerful** (the most capable model, for your own prompts). For each level, the menu lists the models the provider offers. Claude, ChatGPT, Gemini and Mistral have default models; with Ollama and an OpenAI-compatible server, choose at least the standard one, since NiceMailer can't know what you installed.
-
-## What it can do
-
-Press <kbd>a</kbd> on an email, or <kbd>⌃</kbd> <kbd>I</kbd> while writing, to open the AI menu.
-
-**While you write**
-
-- Proofread, improve the style, rephrase (more formal, friendlier, shorter, longer, clearer), translate: a reply into the language of the email you received, a new email into the language you choose.
-- Write from notes: type three bullet points above the quote, and get a complete email. Facts missing from your notes are left as "[to complete]" rather than invented.
-- Suggest a subject.
-- Other wordings for a word or a passage you selected.
-- Accept or decline what the email asks for (an interview, an application, an invitation, extra work, a favour, the offer of a supplier or a partner): two example prompts, see [Your own prompts](#your-own-prompts).
-
-**On an email or a conversation**
-
-- Summarize it, with the actions it asks of you.
-- Suggest quick replies.
-- Translate it into your language.
-- Check whether it looks like a scam, from its content and from what NiceMailer knows of its sender.
-- List its dates and appointments.
-- Gather the sender's details: name, company, phone numbers, address.
-- Summarize an attached PDF, Word document or text file.
-
-**On several emails**
-
-- In Quarantine, suggest a destination for each email; each row then shows the suggestion, and one key applies it.
-- Elsewhere, suggest a folder for the emails you marked.
+| Prompt | Use case & benefits |
+| --- | --- |
+| `summarize-attachment` | **The essence of a file in 5 seconds** — Quote, contract, meeting notes or long report (PDF, Word, text): immediately see what the document is, key figures, dates and important requests as concise bullet points. |
 
 Every run is kept on your Mac for 30 days, with what was sent and what came back.
 
@@ -108,25 +78,9 @@ The first time you open it, NiceMailer writes two examples there:
 
 - **Accept the request** and **Decline the request**, for a mail that asks something of you: an interview, an application, an invitation, extra work, a favour, the offer of a supplier or a partner. While you edit a reply, press <kbd>⌃</kbd> <kbd>I</kbd> and choose one: the AI proposes three replies, and the one you pick is inserted above the quotation, for you to read, change and send (<kbd>⌘</kbd> <kbd>Z</kbd> takes it back). Where you have to decide, it leaves a placeholder in brackets, such as "[day and time]".
 
-Each line of these files is commented, so you can adapt them or copy them to make other prompts. They are written only once: an example you change or delete stays as you left it.
+Each line of these files is commented, so you can adapt them or copy them to make other prompts. They are written only once: an example you change or delete stays as you left it. You can also copy the built-in prompts into this folder with `nicemailer ai prompts export` to customize them.
 
 A prompt file with an error is refused alone, with the line at fault; the other prompts keep working.
-
-## From the Terminal
-
-Everything in the AI tab can also be done with the `nicemailer` command:
-
-```sh
-nicemailer ai status --check              # what is set up, and a test of the provider
-nicemailer ai provider set mistral        # choose the provider
-nicemailer ai key set mistral             # save its API key (typed without echo)
-nicemailer ai key remove mistral          # remove it from the Keychain
-nicemailer ai models                      # the models the provider offers
-nicemailer ai model set fast <model>      # the model of a level: fast, default or high
-nicemailer ai prompts examples            # write the two example prompts again, if missing
-```
-
-The providers are named `claude`, `openai`, `gemini`, `mistral`, `ollama` and `openai-compatible`. The key is never an argument of the command, so it does not end up in your shell history.
 
 ## Connect an AI agent
 

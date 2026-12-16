@@ -3,6 +3,7 @@ title: Gmail, iCloud, Outlook, Infomaniak, Fastmail
 seoTitle: "Gmail, iCloud, Outlook, Microsoft 365, Infomaniak, Fastmail"
 description: "Comment connecter Gmail, iCloud, Outlook.com, Microsoft 365, Infomaniak et Fastmail : mot de passe d'application ou connexion Microsoft, pas à pas."
 order: 2.5
+group: start
 ---
 
 La plupart des grands fournisseurs ne laissent pas une application de mail utiliser le mot de passe avec lequel vous vous connectez à leur site.

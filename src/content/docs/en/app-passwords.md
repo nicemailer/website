@@ -3,6 +3,7 @@ title: Gmail, iCloud, Outlook, Infomaniak, Fastmail
 seoTitle: "Gmail, iCloud, Outlook, Microsoft 365, Infomaniak & Fastmail"
 description: "How to connect Gmail, iCloud, Outlook.com, Microsoft 365, Infomaniak and Fastmail: app passwords or Microsoft sign-in, step by step."
 order: 2.5
+group: start
 ---
 
 Most major providers don't let an email app use the password you sign in with on their website.

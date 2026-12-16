@@ -2,6 +2,7 @@
 title: Reading and writing
 description: Readable conversations, everything an email holds in one key, privacy while you read, and sending without regrets.
 order: 7
+group: daily
 ---
 
 ## Conversations that read simply

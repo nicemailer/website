@@ -3,6 +3,7 @@ title: Search and filters
 seoTitle: "Instant Email Search & Multi-Account Filters"
 description: Find any email instantly by its content, its attributes, or both.
 order: 6
+group: daily
 ---
 
 ## Search everywhere

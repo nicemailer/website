@@ -3,6 +3,7 @@ title: La ligne de commande
 seoTitle: "Ligne de commande (CLI nicemailer) : comptes, sync, thèmes, sauvegardes"
 description: "Piloter NiceMailer depuis le Terminal : sauvegardes automatisées, diagnostic IMAP, dotfiles, règles de tri, thèmes, IA et scripts."
 order: 11
+group: advanced
 ---
 
 Vous n'avez jamais besoin du Terminal pour utiliser NiceMailer au quotidien. Mais dès que vous voulez **automatiser une sauvegarde, diagnostiquer un serveur récalcitrant, configurer un second Mac en quelques secondes, versionner vos thèmes et raccourcis dans Git, ou scripter vos règles de tri**, la commande `nicemailer` pilote le même noyau que l'application — proprement, sans toucher aux fichiers internes à la main.
@@ -245,7 +246,7 @@ nicemailer ai prompts examples
 nicemailer ai prompts check
 ```
 
-Fournisseurs acceptés : `claude`, `openai`, `gemini`, `mistral`, `ollama`, `openai-compatible`. (`ai key remove <fournisseur>`, `ai prompts list` et `ai prompts export` sont aussi disponibles.) Voir [L'IA et les agents IA](/fr/docs/ai/).
+Fournisseurs acceptés : `claude`, `openai`, `gemini`, `mistral`, `ollama`, `openai-compatible`. (`ai key remove <fournisseur>`, `ai prompts list` et `ai prompts export` sont aussi disponibles.) Voir [Configurer l'IA](/fr/docs/ai-setup/) et [Utiliser l'IA](/fr/docs/ai/).
 
 ## Noyau, maintenance et sauvegardes
 

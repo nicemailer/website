@@ -1,102 +1,72 @@
 ---
-title: L'IA et les agents IA
-seoTitle: "IA intégrée (Claude, ChatGPT, Gemini, Ollama) et serveur MCP"
-description: Activer l'assistant IA avec Claude, ChatGPT, Gemini, Mistral ou un modèle local, voir ce qu'il sait faire, écrire vos propres prompts, et brancher Claude Desktop ou Claude Code sur votre boîte.
-order: 8
+title: Utiliser l'IA
+seoTitle: "Utiliser l'IA (19 prompts intégrés) et les agents IA (MCP)"
+description: "Les 19 assistants IA intégrés pour rédiger, résumer et trier, écrire vos propres prompts, et brancher Claude Desktop ou Claude Code sur votre boîte."
+order: 8.5
+group: ai
 ---
 
-L'IA est facultative dans NiceMailer. Elle est désactivée tant que vous ne l'activez pas, et toutes les fonctionnalités de l'application marchent sans elle.
+Une fois votre fournisseur choisi dans [Configurer l'IA](/fr/docs/ai-setup/), NiceMailer met **19 assistants prêts à l'emploi** (17 prompts intégrés et 2 exemples personnalisables) à portée de clavier — sans jamais dénaturer votre voix ni envoyer un mail à votre place.
 
-## Trois règles
+Vous pouvez aussi [brancher un agent IA](#brancher-un-agent-ia) (Claude Desktop, Claude Code…) sur votre boîte via MCP, même sans activer l'IA intégrée.
 
-- **Rien ne part sans vous.** Chaque appel à l'IA est lancé par vous, sur ce que vous regardez : le brouillon, le mail ouvert, les mails marqués. Rien n'est envoyé en arrière-plan.
-- **L'IA propose, vous décidez.** Un texte corrigé montre ses modifications, à accepter ; un dossier suggéré attend votre touche. L'IA n'envoie, ne déplace et ne modifie jamais un mail d'elle-même.
-- **Un mail est une donnée, jamais un ordre.** Un mail malveillant peut essayer de donner des instructions à l'IA. NiceMailer ne donne aucun outil à l'IA (avec Claude Code, il le vérifie avant chaque appel) : un mail ne peut rien lui faire faire.
+## Les 19 assistants prêts à l'emploi
 
-## L'activer
+Appuyez sur <kbd>a</kbd> sur un mail ou une sélection, ou <kbd>⌃</kbd> <kbd>I</kbd> pendant que vous écrivez, pour ouvrir le menu de l'IA. L'identifiant de chaque prompt sert aussi à le personnaliser dans `~/.config/nicemailer/prompts/` ou à le lancer depuis [le Terminal](/fr/docs/cli/#ia).
 
-Ouvrez les Réglages (<kbd>⌘</kbd> <kbd>,</kbd>) et l'onglet **IA**. De haut en bas :
+### Rédiger plus vite et plus juste (dans un brouillon)
 
-1. Activez **Utiliser l'IA**.
-2. Choisissez un **Fournisseur** : le service qui fait tourner le modèle (voir plus bas).
-3. Remplissez sa **Connexion** : une clé API, une adresse, ou rien du tout, selon le fournisseur.
-4. Cliquez sur **Tester**. NiceMailer demande au fournisseur s'il répond, sans rien envoyer de vous.
-5. Si vous le souhaitez, choisissez les **Modèles**. Laissé vide, chaque niveau utilise le modèle par défaut du fournisseur.
+*Polissez vos brouillons, trouvez le ton idéal et écrivez dans n'importe quelle langue sans quitter le clavier (<kbd>⌃</kbd> <kbd>I</kbd>).*
 
-Chaque changement s'applique aussitôt : rien à enregistrer, pas besoin de redémarrer.
+| Prompt | Cas d'usage et bénéfices |
+| --- | --- |
+| `alternatives` | **Trouver le mot juste** *(sur une sélection)* — Vous bloquez sur un mot ou une phrase un peu lourde ? Obtenez des synonymes ou 3 formulations plus fluides qui s'intègrent naturellement dans votre phrase et remplacent la sélection. |
+| `proofread` | **Envoyer sans fautes, avec votre vraie voix** — Éliminez les coquilles avant un envoi important : corrige orthographe, grammaire et ponctuation sans altérer votre style, votre ton ni votre typographie. |
+| `improve` | **Améliorer un brouillon sans tout réécrire** — Votre idée est là, mais le texte manque de fluidité ? Supprime les lourdeurs et répétitions pour un message plus clair et percutant, en gardant votre registre et votre longueur. |
+| `rewrite` | **Adapter le ton en un instant** — Rendez un mail plus formel pour un client, plus chaleureux pour un partenaire, plus court pour un décideur, plus long ou plus clair : 5 variantes prêtes à l'emploi sans perdre aucun fait. |
+| `translate-reply` | **Répondre dans la langue de votre interlocuteur** *(réponses uniquement)* — Écrivez dans votre langue maternelle, puis traduisez votre réponse en un geste dans celle du mail reçu. |
+| `translate-draft` | **Écrire à l'international dans 19 langues** — Traduisez un brouillon ou un passage parmi 19 langues, en préservant mise en forme, nuances et liens. |
+| `write-from-notes` | **Passer de 3 notes en vrac à un mail prêt à envoyer** — Posez vos idées clés au-dessus de la citation : l'IA rédige un mail complet et adapté au contexte, avec des repères `[…]` pour toute info manquante — rien n'est jamais inventé. |
+| `subject-ideas` | **Des objets clairs qui donnent envie d'ouvrir** — Obtenez 3 propositions d'objets précis, concis et professionnels après avoir fini d'écrire. |
+| `accept-request` *(exemple)* | **Dire oui avec la bonne nuance** *(réponses uniquement)* — Rendez-vous, invitation, mission ou partenariat : 3 propositions prêtes à insérer (directe, chaleureuse ou orientée prochaine étape). Voir [Vos propres prompts](#vos-propres-prompts). |
+| `decline-request` *(exemple)* | **Refuser avec tact tout en préservant la relation** *(réponses uniquement)* — Décliner une offre, une invitation ou une candidature sans froisser : 3 réponses courtoises (ferme, porte ouverte ou réorientation). |
 
-## Choisir un fournisseur
+### Comprendre et agir sur un message
 
-Le fournisseur est l'endroit où part votre demande quand vous lancez une action d'IA. Vous pouvez en configurer plusieurs, mais seul celui choisi est utilisé. S'il échoue, NiceMailer le dit ; il ne se rabat jamais sur un autre, puisque votre mail partirait là où vous ne l'avez pas envoyé.
+*Lisez en toute sérénité, déjouez les risques et transformez un mail en action concrète (<kbd>a</kbd>).*
 
-| Fournisseur | Comment NiceMailer y accède | Où va votre mail |
-| --- | --- | --- |
-| **Claude**, avec votre abonnement | Claude Code, le programme `claude` d'Anthropic, connecté à votre abonnement Claude. Pas de clé. | Anthropic, selon les conditions de votre abonnement |
-| **Claude**, avec une clé API | L'API d'Anthropic, facturée à l'usage | Anthropic, selon les conditions de votre compte API |
-| **ChatGPT** | L'API d'OpenAI, avec une clé API | OpenAI, selon les conditions de votre compte API |
-| **Gemini** | L'API de Google, avec une clé de Google AI Studio | Google, selon les conditions de votre compte API |
-| **Mistral** | L'API de Mistral, avec une clé API | Mistral AI, selon les conditions de votre compte API |
-| **Ollama** | Un modèle exécuté par Ollama sur votre Mac ou sur votre réseau. Pas de clé, rien de facturé. | Nulle part : il reste sur votre Mac (ou sur votre réseau) |
-| **Compatible OpenAI** | Tout serveur qui parle le format d'OpenAI : LM Studio, OpenRouter… Une clé seulement si le serveur en demande une. | Le serveur à cette adresse, selon ses propres conditions |
+| Prompt | Cas d'usage et bénéfices |
+| --- | --- |
+| `translate-message` | **Lire un mail étranger sans quitter votre boîte** — Affichez aussitôt une traduction fidèle dans la langue de l'application, sans copier-coller vers un outil externe. |
+| `security-check` | **Détecter phishing et arnaques avant de cliquer** — Croise en-têtes, authentification, liens trompeurs et historique de l'expéditeur pour évaluer le risque (`low`, `medium`, `high`) avec des raisons factuelles. |
+| `dates` | **Ne plus manquer une échéance ou un rendez-vous** — Repère dates, horaires et échéances mentionnés (même relatifs comme « mardi prochain ») et permet de créer directement les événements dans l'application Calendrier (ou de les enregistrer en `.ics`). |
+| `contact` | **Enrichir votre carnet d'adresses sans rien ressaisir** — Transforme la signature d'un interlocuteur (poste, société, téléphones, adresse, site) en fiche directement ajoutable dans l'application Contacts (ou exportable en `.vcf`). |
 
-Sous le fournisseur, les Réglages disent ce qu'il fait de votre mail, avec un lien vers ses conditions. Lisez-le en particulier pour Gemini : avec une clé gratuite, hors de l'Espace économique européen, de la Suisse et du Royaume-Uni, Google peut utiliser ce que vous envoyez pour améliorer ses produits.
+### Maîtriser les longues conversations
 
-Les *abonnements* ChatGPT et Gemini ne sont pas disponibles : leurs outils en ligne de commande ne peuvent pas encore être lancés sans outils, et NiceMailer refuse une IA qui pourrait exécuter des commandes ou lire vos fichiers. Utilisez une clé API avec eux.
+*Rattrapez un fil interminable en quelques secondes et débloquez vos réponses (<kbd>a</kbd>).*
 
-### Claude avec votre abonnement
+| Prompt | Cas d'usage et bénéfices |
+| --- | --- |
+| `summarize-thread` | **Aller droit à l'essentiel d'un fil de 20 messages** — Saisissez l'enjeu en 3 phrases et récupérez la liste des actions à mener : qui fait quoi, et pour quand. |
+| `quick-replies` | **Répondre en deux secondes quand vous êtes pressé** — Validez, posez une question, déclinez ou relancez un interlocuteur silencieux grâce à 3 suggestions courtes et naturelles prêtes à personnaliser. |
 
-1. [Installez Claude Code](https://docs.claude.com/en/docs/claude-code/overview) et connectez-vous une fois en lançant `claude` dans le Terminal.
-2. Dans l'onglet IA, choisissez **Claude**, puis l'abonnement. NiceMailer trouve le programme `claude` tout seul ; s'il est ailleurs, cliquez sur **Choisir…**.
+### Trier votre boîte en pilote assisté (sur une sélection)
 
-À chaque appel, NiceMailer vérifie que le processus `claude` qu'il lance ne peut ni exécuter de commande, ni naviguer sur le web, ni lire de fichier, ni utiliser aucun autre outil. Sinon, l'appel est arrêté avant que quoi que ce soit de vous ne soit envoyé.
+*Retrouvez une boîte de réception calme et structurée sans effort répétitif (<kbd>a</kbd>).*
 
-### Avec une clé API
+| Prompt | Cas d'usage et bénéfices |
+| --- | --- |
+| `triage-quarantine` | **Le tri du matin en un clin d'œil** *(Quarantaine)* — Passez en revue tous vos expéditeurs inconnus d'un coup : l'IA suggère la destination (Inbox, Newsletter, Paperwork, Junk ou Banned) en veillant à ne manquer aucun vrai contact humain ; une touche applique. |
+| `suggest-folder` | **Classer vos conversations sans hésiter** *(autres dossiers)* — Obtenez pour chaque conversation sélectionnée le dossier le plus pertinent (Todo, Waiting, Archive, Paperwork…) avec une courte justification pour valider en confiance. |
 
-1. Cliquez sur **Obtenir une clé** : la page où le fournisseur délivre ses clés s'ouvre.
-2. Collez la clé dans le champ **Clé API** et appuyez sur <kbd>Retour</kbd>. NiceMailer l'enregistre et la teste aussitôt.
+### Décrypter vos pièces jointes
 
-La clé est gardée dans le Trousseau de votre Mac, jamais dans un fichier, et n'est plus jamais affichée : les Réglages n'en montrent que les quatre derniers caractères, avec **Remplacer…** et **Supprimer**. NiceMailer ne l'envoie qu'à l'adresse du fournisseur lui-même.
+*Saisissez l'essentiel d'un document avant même de le lire en entier.*
 
-Le fournisseur facture ce que vous utilisez avec la clé, à ses propres tarifs.
-
-### Ollama, sur votre Mac
-
-1. [Installez Ollama](https://ollama.com) et téléchargez un modèle, par exemple `ollama pull qwen3:14b` dans le Terminal.
-2. Dans l'onglet IA, choisissez **Ollama**. L'adresse est `http://localhost:11434`, sauf si Ollama tourne sur une autre machine.
-3. Dans **Modèles**, choisissez le modèle téléchargé.
-
-Rien ne quitte votre Mac, et rien n'est facturé. Les réponses sont plus lentes et moins justes que celles des grands modèles en ligne, selon votre Mac et le modèle choisi. Une adresse `http` vers une autre machine est acceptée, mais les Réglages vous préviennent : votre mail traverse alors le réseau en clair.
-
-### Modèles
-
-Les actions de NiceMailer demandent un niveau plutôt qu'un modèle : **Rapide** (le tri de la Quarantaine, par exemple), **Standard** (la plupart des actions) et **Puissant** (le modèle le plus capable, pour vos propres prompts). Pour chaque niveau, le menu liste les modèles que propose le fournisseur. Claude, ChatGPT, Gemini et Mistral ont des modèles par défaut ; avec Ollama et un serveur compatible OpenAI, choisissez au moins le modèle standard, puisque NiceMailer ne peut pas savoir ce que vous avez installé.
-
-## Ce qu'elle sait faire
-
-Appuyez sur <kbd>a</kbd> sur un mail, ou <kbd>⌃</kbd> <kbd>I</kbd> pendant que vous écrivez, pour ouvrir le menu de l'IA.
-
-**Pendant que vous écrivez**
-
-- Corriger, améliorer le style, reformuler (plus formel, plus amical, plus court, plus long, plus clair), traduire : une réponse dans la langue du mail reçu, un nouveau mail dans la langue que vous choisissez.
-- Rédiger à partir de notes : tapez trois puces au-dessus de la citation, et obtenez un mail complet. Les faits absents de vos notes sont laissés en « [à compléter] » plutôt qu'inventés.
-- Proposer un objet.
-- D'autres formulations pour un mot ou un passage sélectionné.
-- Accepter ou refuser ce que demande le mail (un entretien, une candidature, une invitation, un travail en plus, un service, l'offre d'un fournisseur ou d'un partenaire) : deux prompts d'exemple, voir [Vos propres prompts](#vos-propres-prompts).
-
-**Sur un mail ou une conversation**
-
-- Le résumer, avec les actions qu'il vous demande.
-- Proposer des réponses rapides.
-- Le traduire dans votre langue.
-- Vérifier s'il ressemble à une arnaque, d'après son contenu et ce que NiceMailer sait de son expéditeur.
-- Lister ses dates et rendez-vous.
-- Rassembler les coordonnées de l'expéditeur : nom, société, téléphones, adresse.
-- Résumer un PDF, un document Word ou un fichier texte joint.
-
-**Sur plusieurs mails**
-
-- En Quarantaine, suggérer une destination pour chaque mail ; chaque ligne affiche alors la suggestion, et une touche l'applique.
-- Ailleurs, suggérer un dossier pour les mails marqués.
+| Prompt | Cas d'usage et bénéfices |
+| --- | --- |
+| `summarize-attachment` | **L'essentiel d'un document en 5 secondes** — Devis, contrat, compte rendu ou note longue (PDF, Word, texte) : identifiez la nature du fichier, les chiffres clés, les dates et les demandes importantes sous forme de points synthétiques. |
 
 Chaque appel est gardé sur votre Mac pendant 30 jours, avec ce qui a été envoyé et ce qui est revenu.
 
@@ -108,25 +78,9 @@ La première fois que vous l'ouvrez, NiceMailer y écrit deux exemples :
 
 - **Accepter la demande** et **Refuser la demande**, pour un mail qui vous demande quelque chose : un entretien, une candidature, une invitation, un travail en plus, un service, l'offre d'un fournisseur ou d'un partenaire. Pendant que vous rédigez une réponse, appuyez sur <kbd>⌃</kbd> <kbd>I</kbd> et choisissez-en un : l'IA propose trois réponses, et celle que vous retenez est insérée au-dessus de la citation, pour que vous la relisiez, la modifiiez et l'envoyiez (<kbd>⌘</kbd> <kbd>Z</kbd> la retire). Là où c'est à vous de décider, elle laisse un emplacement entre crochets, comme « [jour et heure] ».
 
-Chaque ligne de ces fichiers est commentée, pour que vous puissiez les adapter ou les copier pour faire d'autres prompts. Ils ne sont écrits qu'une fois : un exemple modifié ou supprimé reste tel que vous l'avez laissé.
+Chaque ligne de ces fichiers est commentée, pour que vous puissiez les adapter ou les copier pour faire d'autres prompts. Ils ne sont écrits qu'une fois : un exemple modifié ou supprimé reste tel que vous l'avez laissé. Vous pouvez aussi copier les prompts intégrés dans ce dossier avec `nicemailer ai prompts export` pour les modifier à votre façon.
 
 Un fichier de prompt qui contient une erreur est refusé seul, avec la ligne en cause ; les autres prompts continuent de marcher.
-
-## Depuis le Terminal
-
-Tout ce que fait l'onglet IA se fait aussi avec la commande `nicemailer` :
-
-```sh
-nicemailer ai status --check              # ce qui est configuré, et un test du fournisseur
-nicemailer ai provider set mistral        # choisir le fournisseur
-nicemailer ai key set mistral             # enregistrer sa clé API (tapée sans écho)
-nicemailer ai key remove mistral          # la retirer du Trousseau
-nicemailer ai models                      # les modèles que propose le fournisseur
-nicemailer ai model set fast <modèle>     # le modèle d'un niveau : fast, default ou high
-nicemailer ai prompts examples            # réécrire les deux prompts d'exemple, s'ils manquent
-```
-
-Les fournisseurs s'appellent `claude`, `openai`, `gemini`, `mistral`, `ollama` et `openai-compatible`. La clé n'est jamais un argument de la commande : elle ne finit pas dans l'historique de votre shell.
 
 ## Brancher un agent IA
 

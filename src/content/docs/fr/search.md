@@ -3,6 +3,7 @@ title: Recherche et filtres
 seoTitle: "Recherche instantanée et filtres multi-comptes"
 description: Retrouver n'importe quel mail immédiatement par son contenu, ses attributs, ou les deux.
 order: 6
+group: daily
 ---
 
 ## Chercher partout

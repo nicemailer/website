@@ -140,4 +140,4 @@ claude mcp add --scope user nicemailer -- \
     /Applications/NiceMailer.app/Contents/Helpers/nicemailer-mcp
 ```
 
-Une fois connecté, vous pouvez interroger 400 000 mails en quelques millisecondes et retrouver des brouillons prêts à relire dans Drafts — en gardant le dernier mot sur chaque envoi. Voir le guide [L'IA et les agents IA](/fr/docs/ai/) et la documentation technique (`docs/mcp.md`, `crates/nm-daemon/src/rights.rs`, `crates/nm-daemon/src/signing.rs` et `crates/nm-daemon/src/limits.rs`).
+Une fois connecté, vous pouvez interroger 400 000 mails en quelques millisecondes et retrouver des brouillons prêts à relire dans Drafts — en gardant le dernier mot sur chaque envoi. Voir le guide [Utiliser l'IA](/fr/docs/ai/#brancher-un-agent-ia) et la documentation technique (`docs/mcp.md`, `crates/nm-daemon/src/rights.rs`, `crates/nm-daemon/src/signing.rs` et `crates/nm-daemon/src/limits.rs`).

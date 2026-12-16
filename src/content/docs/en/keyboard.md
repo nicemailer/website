@@ -3,6 +3,7 @@ title: Keyboard shortcuts
 seoTitle: "Vim-Inspired Keyboard Shortcuts for Email"
 description: The shortcuts you will use every day. Press ? in the app to see all of them.
 order: 5
+group: daily
 ---
 
 You don't need to learn any of this: everything has a menu item or a click. But each key you learn saves a trip to the mouse, many times a day. In the app, <kbd>?</kbd> shows every key, grouped by use.

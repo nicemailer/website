@@ -42,7 +42,8 @@
 - [Reading and writing](https://nicemailer.org/docs/reading-and-writing/): Folded quotes/signatures, one-key extraction, tracker removal, and composing.
 - [Attachments](https://nicemailer.org/docs/attachments/): Unified attachment browser, Quick Look previews, and batch zip export.
 - [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal), 13 built-in color palettes (separate light/dark), per-account colors, folder icons, configurable reader title-line buttons, message cards/initials, separate email text color, transparent HTML backgrounds, and full live-preview customization.
-- [AI and AI agents](https://nicemailer.org/docs/ai/): Optional AI assistant and built-in MCP server for Claude Desktop and Claude Code.
+- [Set up AI](https://nicemailer.org/docs/ai-setup/): Turn on the optional AI assistant with Claude (subscription or API), ChatGPT, Gemini, Mistral, Ollama, or OpenAI-compatible servers.
+- [Using AI](https://nicemailer.org/docs/ai/): 19 built-in AI prompts for writing, summarizing and triage, custom prompts, and the built-in MCP server for Claude Desktop and Claude Code.
 - [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.
 - [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
 - [The command line](https://nicemailer.org/docs/cli/): Driving NiceMailer from the Terminal (`nicemailer` CLI): accounts, IMAP sync, multi-Mac config-sync, screening rules, mbox import, themes, palettes, keymap, AI, backups, and JSON-RPC scripting.

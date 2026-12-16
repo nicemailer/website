@@ -41,7 +41,7 @@ Your request goes straight to the provider you chose, without passing through us
 
 **What is sent**: the text concerned, with its sender, recipients, date and subject. Depending on the action, your addresses, the private title of the conversation and what NiceMailer knows of the sender are added: your decision, the number of emails received, whether you have written to them. This helps to spot a scam, for example.
 
-**To keep everything on your Mac**, choose Ollama, installed on that Mac. See [Choose a provider](/docs/ai/#choose-a-provider).
+**To keep everything on your Mac**, choose Ollama, installed on that Mac. See [Choose a provider](/docs/ai-setup/#choose-a-provider).
 
 The AI has no tools: it can't run commands, browse the web or read your files. With `claude`, Anthropic's tool that uses your subscription, NiceMailer checks so at every call.
 

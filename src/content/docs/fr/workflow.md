@@ -3,6 +3,7 @@ title: Le workflow
 seoTitle: "Quarantaine et workflow mail apaisé (IMAP)"
 description: Où va le mail, et pourquoi. Quarantaine, Inbox, Archive, Todo, Waiting, et une décision par expéditeur.
 order: 4
+group: daily
 ---
 
 Le workflow commence une fois votre compte [activé](/fr/docs/add-an-account/) sans l'option **Seulement regarder pour l'instant**.

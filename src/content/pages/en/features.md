@@ -118,7 +118,7 @@ NiceMailer uses your Claude subscription, an API key (Anthropic, OpenAI, Google,
 
 Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. It can ask to send a draft: NiceMailer shows you the email as it would leave, and <mark>nothing goes out until you click Send.</mark> If you allow it in the Settings, it can also file your email: move, flag, tag, mark as read.
 
-It never lets an unknown sender into your Inbox, and it can undo its own moves, not yours. <mark>These rules are enforced by NiceMailer itself, not left to the AI</mark>, and NiceMailer's core only answers apps that carry its own code signature. The History shows everything it did. See [AI and AI agents](/docs/ai/#what-an-agent-may-do).
+It never lets an unknown sender into your Inbox, and it can undo its own moves, not yours. <mark>These rules are enforced by NiceMailer itself, not left to the AI</mark>, and NiceMailer's core only answers apps that carry its own code signature. The History shows everything it did. See [Using AI](/docs/ai/#what-an-agent-may-do).
 
 ### See who did what
 

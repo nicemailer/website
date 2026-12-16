@@ -140,4 +140,4 @@ claude mcp add --scope user nicemailer -- \
     /Applications/NiceMailer.app/Contents/Helpers/nicemailer-mcp
 ```
 
-Once connected, your agent can search 400,000 emails in milliseconds and leave ready-to-review replies in Drafts — while you keep final say over everything that leaves your mailbox. See the [AI and AI agents](/docs/ai/) guide and the technical documentation (`docs/mcp.md`, `crates/nm-daemon/src/rights.rs`, `crates/nm-daemon/src/signing.rs`, and `crates/nm-daemon/src/limits.rs`).
+Once connected, your agent can search 400,000 emails in milliseconds and leave ready-to-review replies in Drafts — while you keep final say over everything that leaves your mailbox. See the [Using AI](/docs/ai/#connect-an-ai-agent) guide and the technical documentation (`docs/mcp.md`, `crates/nm-daemon/src/rights.rs`, `crates/nm-daemon/src/signing.rs`, and `crates/nm-daemon/src/limits.rs`).

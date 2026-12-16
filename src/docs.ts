@@ -1,6 +1,9 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { href, type Lang } from './i18n';
 
+export const DOC_GROUPS = ['start', 'daily', 'ai', 'advanced'] as const;
+export type DocGroup = (typeof DOC_GROUPS)[number];
+
 /**
  * The pages of the user guide of a language, in reading order.
  *
@@ -10,7 +13,18 @@ import { href, type Lang } from './i18n';
  */
 export async function docsOf(lang: Lang): Promise<CollectionEntry<'docs'>[]> {
   const all = await getCollection('docs', (e) => e.id.startsWith(`${lang}/`));
-  return all.sort((a, b) => a.data.order - b.data.order);
+  return all.sort(
+    (a, b) =>
+      DOC_GROUPS.indexOf(a.data.group) - DOC_GROUPS.indexOf(b.data.group) ||
+      a.data.order - b.data.order,
+  );
+}
+
+export function groupDocs(list: CollectionEntry<'docs'>[]): { group: DocGroup; entries: CollectionEntry<'docs'>[] }[] {
+  return DOC_GROUPS.map((group) => ({
+    group,
+    entries: list.filter((e) => e.data.group === group),
+  })).filter((g) => g.entries.length > 0);
 }
 
 export function slugOf(entry: CollectionEntry<'docs'>): string {

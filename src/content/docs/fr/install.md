@@ -2,6 +2,7 @@
 title: Installer NiceMailer
 description: Télécharger l'application, la lancer une première fois et la garder à jour.
 order: 1
+group: start
 ---
 
 ## Ce qu'il vous faut

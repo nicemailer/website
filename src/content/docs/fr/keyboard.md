@@ -3,6 +3,7 @@ title: Les raccourcis clavier
 seoTitle: "Raccourcis clavier inspirés de Vim"
 description: Les raccourcis de tous les jours. Appuyez sur ? dans l'application pour les voir tous.
 order: 5
+group: daily
 ---
 
 Vous n'avez rien à apprendre : tout a son article de menu ou son clic. Mais chaque touche apprise vous épargne un aller-retour vers la souris, des dizaines de fois par jour. Dans l'application, <kbd>?</kbd> affiche toutes les touches, regroupées par usage.

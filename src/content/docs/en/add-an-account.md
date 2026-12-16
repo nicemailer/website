@@ -2,6 +2,7 @@
 title: Add your account
 description: Connect your mailbox, look at it without changing anything, then organize it when you are ready, and share its settings between your Macs.
 order: 2
+group: start
 ---
 
 ## Providers that work

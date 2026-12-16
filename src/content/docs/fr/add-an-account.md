@@ -2,6 +2,7 @@
 title: Ajouter votre compte
 description: Connecter votre boîte, la regarder sans rien changer, puis l'organiser quand vous êtes prêt, et partager ses réglages entre vos Mac.
 order: 2
+group: start
 ---
 
 ## Les fournisseurs pris en charge

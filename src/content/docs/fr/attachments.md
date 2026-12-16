@@ -2,6 +2,7 @@
 title: Pièces jointes
 description: Des fichiers d'un mail à tous les fichiers de votre boîte. Les lister, les prévisualiser, les enregistrer, et retrouver n'importe lequel en quelques secondes.
 order: 7.2
+group: daily
 ---
 
 Ce devis qu'on vous a envoyé au printemps dernier : dans quel mail était-il ? Avec NiceMailer, inutile de s'en souvenir. Depuis le mail que vous lisez, trois touches listent ses fichiers, les prévisualisent et les enregistrent. Une de plus vous emmène dans **Fichiers**, un écran qui rassemble tous les fichiers de votre boîte, reçus ou envoyés, pour retrouver n'importe lequel par son nom, son type, sa date ou la personne avec qui vous l'avez échangé.

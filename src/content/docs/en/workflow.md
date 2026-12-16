@@ -3,6 +3,7 @@ title: The workflow
 seoTitle: "Quarantine & Calm Email Workflow for IMAP"
 description: Where email goes, and why. Quarantine, Inbox, Archive, Todo, Waiting, and a decision once per sender.
 order: 4
+group: daily
 ---
 
 The workflow starts once your account is [activated](/docs/add-an-account/) without the **Only look for now** option.

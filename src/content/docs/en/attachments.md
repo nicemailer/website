@@ -2,6 +2,7 @@
 title: Attachments
 description: From the files of one email to every file of your mailbox. List them, preview them, save them, and find any of them again in seconds.
 order: 7.2
+group: daily
 ---
 
 That quote someone sent you last spring: which email was it in? With NiceMailer, you don't need to remember. From the email you are reading, three keys list its files, preview them and save them. One more takes you to **Files**, a screen that gathers every file of your mailbox, received or sent, so you can find any of them by its name, its kind, its date or the person you exchanged it with.

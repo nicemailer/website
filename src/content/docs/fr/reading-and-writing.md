@@ -2,6 +2,7 @@
 title: Lire et écrire
 description: Des conversations lisibles, tout ce que contient un mail en une touche, votre vie privée pendant la lecture, et des envois sans regret.
 order: 7
+group: daily
 ---
 
 ## Des conversations qui se lisent simplement

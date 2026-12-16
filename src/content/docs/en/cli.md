@@ -3,6 +3,7 @@ title: The command line
 seoTitle: "Command-Line Interface (nicemailer CLI): Accounts, Sync, Themes & Backups"
 description: "Drive NiceMailer from the Terminal: automated backups, IMAP diagnostics, dotfiles, screening rules, themes, AI, and scripts."
 order: 11
+group: advanced
 ---
 
 You never need the Terminal to use NiceMailer day to day. Yet whenever you want to **automate backups, diagnose a stubborn mail server, set up a second Mac in seconds, keep your themes and shortcuts in Git, or script screening rules**, the `nicemailer` command talks to the same background core as the app — cleanly, without touching internal files by hand.
@@ -245,7 +246,7 @@ nicemailer ai prompts examples
 nicemailer ai prompts check
 ```
 
-Accepted providers: `claude`, `openai`, `gemini`, `mistral`, `ollama`, `openai-compatible`. (`ai key remove <provider>`, `ai prompts list`, and `ai prompts export` are also available.) See [AI and AI agents](/docs/ai/).
+Accepted providers: `claude`, `openai`, `gemini`, `mistral`, `ollama`, `openai-compatible`. (`ai key remove <provider>`, `ai prompts list`, and `ai prompts export` are also available.) See [Set up AI](/docs/ai-setup/) and [Using AI](/docs/ai/).
 
 ## Core, maintenance and backups
 

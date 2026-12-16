@@ -3,6 +3,7 @@ title: Your data and backups
 seoTitle: "Local Email Storage & Time Machine Backups"
 description: Where your email lives on your Mac, how to back it up, and how to open another mailbox.
 order: 9
+group: advanced
 ---
 
 ## Where it is

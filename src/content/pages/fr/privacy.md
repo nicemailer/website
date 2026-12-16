@@ -41,7 +41,7 @@ Votre demande va directement au fournisseur choisi, sans passer par nous, et jam
 
 **Ce qui est envoyé** : le texte concerné, avec ses expéditeur, destinataires, date et objet. Selon l'action, s'y ajoutent vos adresses, le titre privé de la conversation et ce que NiceMailer sait de l'expéditeur : votre décision, le nombre de mails reçus, si vous lui avez déjà écrit. Cela sert par exemple à repérer une arnaque.
 
-**Pour que rien ne sorte de votre Mac**, choisissez Ollama installé sur celui-ci. Voir [Choisir un fournisseur](/fr/docs/ai/#choisir-un-fournisseur).
+**Pour que rien ne sorte de votre Mac**, choisissez Ollama installé sur celui-ci. Voir [Choisir un fournisseur](/fr/docs/ai-setup/#choisir-un-fournisseur).
 
 L'IA n'a aucun outil : elle ne peut ni lancer de commande, ni naviguer sur le web, ni lire vos fichiers. Avec `claude`, l'outil d'Anthropic qui utilise votre abonnement, NiceMailer le vérifie à chaque appel.
 

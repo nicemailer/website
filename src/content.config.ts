@@ -12,6 +12,7 @@ const docs = defineCollection({
     seoTitle: z.string().optional(),
     description: z.string(),
     order: z.number(),
+    group: z.enum(['start', 'daily', 'ai', 'advanced']),
   }),
 });
 

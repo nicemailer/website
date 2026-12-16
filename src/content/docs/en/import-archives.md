@@ -3,6 +3,7 @@ title: Import archives
 seoTitle: "Import Mail from Apple Mail, Gmail & Thunderbird"
 description: Recover all your email, from your current accounts and from the archives of the ones you closed.
 order: 10
+group: advanced
 ---
 
 Moving to NiceMailer doesn't mean leaving anything behind. There are three cases, from the simplest to the rarest.

@@ -2,6 +2,7 @@
 title: Install NiceMailer
 description: Download the app, open it for the first time, and keep it up to date.
 order: 1
+group: start
 ---
 
 ## What you need
