@@ -2,7 +2,7 @@
 title: Importer des archives
 seoTitle: "Importer vos mails (Apple Mail, Gmail, mbox)"
 description: Récupérer tous vos mails, ceux de vos comptes actuels et les archives de ceux que vous avez fermés.
-order: 3
+order: 10
 ---
 
 Passer à NiceMailer ne veut pas dire laisser quoi que ce soit derrière vous. Il y a trois cas, du plus simple au plus rare.

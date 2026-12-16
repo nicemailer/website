@@ -49,6 +49,10 @@ Ajoutez autant de comptes que vous voulez. Le sélecteur de compte, <kbd>@</kbd>
 
 Vous pouvez attribuer une **couleur** (avec opacité) à chaque compte dans **Réglages › Comptes**, dans `accounts.toml` (`color = "#RRGGBB"` ou `"#RRGGBBAA"`), ou depuis le Terminal avec `nicemailer account set --color`. Elle apparaît dans la liste des comptes des Réglages, dans le sélecteur <kbd>@</kbd> et dans la liste des mails. La façon dont elle s'affiche dans la liste (barre à gauche, fond ou texte ; vues unifiées ou toujours, avec ou sans le nom du compte) se règle dans **Réglages › Apparence** : voir [Couleurs des comptes et icônes de dossiers](/fr/docs/themes/#couleurs-des-comptes-et-icônes-de-dossiers).
 
+## Comptes d'archive
+
+Pour un ancien compte dont le serveur a fermé, un export **mbox** (Apple Mail, Gmail, Thunderbird, HEY) ou toute une bibliothèque Apple Mail, NiceMailer importe vos mails dans un compte d'archive local, sans serveur : tout reste consultable et cherchable sur votre Mac comme vos autres comptes. Voir [Importer des archives](/fr/docs/import-archives/).
+
 ## Adresses et signatures
 
 Dans **Réglages › Comptes**, sous un compte, **Adresses et signatures** liste son adresse principale et les autres adresses que reçoit sa boîte : alias, autres domaines qui y arrivent. **Ajouter une adresse** en ajoute une, avec le nom affiché dans « De » et sa propre signature. Votre serveur de mail doit autoriser l'envoi depuis ces adresses : NiceMailer ne peut pas le vérifier, et une adresse qu'il refuse échoue à l'envoi.
@@ -56,10 +60,6 @@ Dans **Réglages › Comptes**, sous un compte, **Adresses et signatures** liste
 Quand vous écrivez, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> choisit l'adresse, et le mail prend sa signature. Voir [Signatures](/fr/docs/reading-and-writing/#signatures).
 
 Un mail envoyé depuis un alias, ou reçu sur l'un d'eux, le dit : « via compta » après son objet dans la liste, « via compta@… » à côté de ses destinataires quand vous l'ouvrez, même si l'alias était en Cci. Votre réponse part de ce même alias, sans que vous ayez à le choisir.
-
-## Tout est-il synchronisé ?
-
-Sur la page d'un compte actif dans les Réglages, **État de la synchronisation…** montre sa connexion, les changements pas encore envoyés au serveur, les mails dont le texte reste à télécharger, et le dossier du serveur utilisé pour chaque rôle. **Actualiser** relit cet état. Depuis le Terminal, `nicemailer sync status` dit la même chose.
 
 ## Plusieurs Mac
 
@@ -81,6 +81,10 @@ Pour arrêter le partage sur un Mac, désactivez l'interrupteur : les autres con
 Les noms sont déclarés par chaque Mac, pas prouvés : refuser un Mac protège des erreurs d'un collègue, pas de quelqu'un qui peut déjà écrire dans votre boîte.
 
 Depuis le Terminal, `nicemailer config-sync status` dit où en est le partage, et `nicemailer config-sync push` envoie et lit les changements tout de suite.
+
+## Tout est-il synchronisé ?
+
+Sur la page d'un compte actif dans les Réglages, **État de la synchronisation…** montre sa connexion, les changements pas encore envoyés au serveur, les mails dont le texte reste à télécharger, et le dossier du serveur utilisé pour chaque rôle. **Actualiser** relit cet état. Depuis le Terminal, `nicemailer sync status` dit la même chose.
 
 ## Le fichier des comptes
 

@@ -49,6 +49,10 @@ Add as many accounts as you like. The account picker, <kbd>@</kbd>, shows one ac
 
 You can assign an optional **color** (with opacity) to each account in **Settings › Accounts**, in `accounts.toml` (`color = "#RRGGBB"` or `"#RRGGBBAA"`), or from the Terminal with `nicemailer account set --color`. It appears in the Settings account list, the <kbd>@</kbd> account picker and the message list. How it appears in the list (left bar, background or text; unified views or always, with or without the account name) is configured in **Settings › Appearance**: see [Account colors and folder icons](/docs/themes/#account-colors-and-folder-icons).
 
+## Archive accounts
+
+For an old account whose server closed, an **mbox** export (Apple Mail, Gmail, Thunderbird, HEY), or an entire Apple Mail library, NiceMailer imports your email into a local archive account with no server: everything stays browsable and searchable on your Mac alongside your other accounts. See [Import archives](/docs/import-archives/).
+
 ## Addresses and signatures
 
 In **Settings › Accounts**, under an account, **Addresses and signatures** lists its main address and the other addresses its mailbox receives: aliases, other domains delivered to it. **Add an address** adds one, with the name people see in "From" and its own signature. Your mail server must allow sending from these addresses: NiceMailer can't check it, and an address it refuses fails at sending.
@@ -56,10 +60,6 @@ In **Settings › Accounts**, under an account, **Addresses and signatures** lis
 When you write, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd> chooses the address, and the email takes its signature. See [Signatures](/docs/reading-and-writing/#signatures).
 
 An email sent from an alias or received on one says so: "via billing" after its subject in the list, "via billing@…" next to its recipients when you open it, even when the alias was in Bcc. Your reply leaves from that same alias, without you having to choose it.
-
-## Is everything in sync?
-
-On the page of an active account in the Settings, **Synchronization status…** shows its connection, the changes not yet sent to the server, the emails whose text is still to download, and the server folder used for each role. **Refresh** reads it again. From the Terminal, `nicemailer sync status` says the same.
 
 ## Several Macs
 
@@ -81,6 +81,10 @@ To stop sharing on one Mac, turn the switch off: the others keep sharing. To sto
 The names are declared by each Mac, not proven: refusing a Mac guards against a colleague's mistakes, not against someone who can already write in your mailbox.
 
 From the Terminal, `nicemailer config-sync status` says where the sharing stands, and `nicemailer config-sync push` sends and reads the changes at once.
+
+## Is everything in sync?
+
+On the page of an active account in the Settings, **Synchronization status…** shows its connection, the changes not yet sent to the server, the emails whose text is still to download, and the server folder used for each role. **Refresh** reads it again. From the Terminal, `nicemailer sync status` says the same.
 
 ## The accounts file
 

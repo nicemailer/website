@@ -36,7 +36,6 @@
 - [Install NiceMailer](https://nicemailer.org/docs/install/): Download, Homebrew installation, first launch, and updates.
 - [Add your account](https://nicemailer.org/docs/add-an-account/): Connect an IMAP mailbox, use read-only "Only look for now" mode, configure aliases, and share settings between Macs.
 - [Gmail, iCloud, Outlook, Infomaniak, Fastmail](https://nicemailer.org/docs/app-passwords/): App passwords for Gmail, iCloud, Infomaniak (device passwords) and Fastmail, and browser sign-in for Outlook.com and Microsoft 365.
-- [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
 - [The workflow](https://nicemailer.org/docs/workflow/): Quarantine, Inbox, Archive, Todo, Waiting, and deciding once per sender.
 - [Keyboard shortcuts](https://nicemailer.org/docs/keyboard/): Vim-inspired daily shortcuts.
 - [Search and filters](https://nicemailer.org/docs/search/): Instant full-text and attribute filtering across accounts.
@@ -45,3 +44,4 @@
 - [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal), 13 built-in color palettes (separate light/dark), per-account colors, folder icons, and customization.
 - [AI and AI agents](https://nicemailer.org/docs/ai/): Optional AI assistant and built-in MCP server for Claude Desktop and Claude Code.
 - [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.
+- [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
