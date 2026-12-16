@@ -79,7 +79,7 @@ Thunderbird accumule vingt ans de barres d'outils, d'onglets, de volets et de mo
     --account archives-thunderbird --address moi@exemple.fr
 ```
 
-Un export de 10 Go et 45 000 mails s'importe en 36 secondes, et relancer la commande n'ajoute que les messages manquants. Voir [Passer à NiceMailer](/fr/docs/moving-to-nicemailer/).
+Un export de 10 Go et 45 000 mails s'importe en 36 secondes, et relancer la commande n'ajoute que les messages manquants. Voir [Importer des archives](/fr/docs/import-archives/).
 
 ## Quand rester sur Thunderbird
 

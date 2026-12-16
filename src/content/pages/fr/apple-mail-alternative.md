@@ -112,7 +112,7 @@ Un export de 10 Go et 45 000 mails s'importe en 36 secondes. Relancer la command
 
 ### 3. Récupérer toute votre bibliothèque Apple Mail d'un coup
 
-Apple Mail garde souvent sur votre Mac des copies d'anciens comptes dont le serveur a fermé — des comptes sur lesquels son propre export `mbox` échoue parfois. Deux scripts fournis dans le [code source](https://github.com/nicemailer/nicemailer) (`scripts/export-apple-mail.py` et `scripts/import-mail-export.py`) lisent votre bibliothèque Apple Mail sans la modifier et importent chaque compte et chaque dossier local d'un bloc, pièces jointes comprises. Voir [Passer à NiceMailer](/fr/docs/moving-to-nicemailer/).
+Apple Mail garde souvent sur votre Mac des copies d'anciens comptes dont le serveur a fermé — des comptes sur lesquels son propre export `mbox` échoue parfois. Deux scripts fournis dans le [code source](https://github.com/nicemailer/nicemailer) (`scripts/export-apple-mail.py` et `scripts/import-mail-export.py`) lisent votre bibliothèque Apple Mail sans la modifier et importent chaque compte et chaque dossier local d'un bloc, pièces jointes comprises. Voir [Importer des archives](/fr/docs/import-archives/).
 
 ## Ce qu'il faut savoir avant de changer
 

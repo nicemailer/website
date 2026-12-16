@@ -79,7 +79,7 @@ Thunderbird carries twenty years of toolbars, tabs, panes, and bolted-on modules
     --account thunderbird-archive --address me@example.com
 ```
 
-A 10 GB archive of 45,000 emails imports in 36 seconds, and running the command again only adds missing messages. See [Moving to NiceMailer](/docs/moving-to-nicemailer/).
+A 10 GB archive of 45,000 emails imports in 36 seconds, and running the command again only adds missing messages. See [Import archives](/docs/import-archives/).
 
 ## When to stick with Thunderbird
 

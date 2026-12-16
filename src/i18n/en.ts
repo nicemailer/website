@@ -149,7 +149,7 @@ export default {
   migration: {
     title: 'Bring all your email with you',
     text: 'Add your accounts and NiceMailer downloads all their mail. Archives of closed accounts come in too: an mbox export from Apple Mail, Gmail, Thunderbird or HEY is imported in minutes, and running it again only adds what is missing.',
-    link: 'Moving to NiceMailer',
+    link: 'Import archives',
   },
   openSource: {
     title: 'Open source, so you can check',

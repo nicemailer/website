@@ -150,7 +150,7 @@ const fr: Strings = {
   migration: {
     title: 'Gardez tout votre historique',
     text: 'Ajoutez vos comptes : NiceMailer télécharge tout leur mail. Les archives des comptes fermés suivent aussi : un export mbox d’Apple Mail, Gmail, Thunderbird ou HEY s’importe en quelques minutes, et le relancer n’ajoute que ce qui manque.',
-    link: 'Passer à NiceMailer',
+    link: 'Importer des archives',
   },
   openSource: {
     title: 'Libre, pour que vous puissiez vérifier',

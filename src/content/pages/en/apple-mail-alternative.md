@@ -112,7 +112,7 @@ A 10 GB archive of 45,000 emails imports in 36 seconds. Running the command agai
 
 ### 3. Bring over your entire Apple Mail library at once
 
-Apple Mail often keeps local copies of old accounts whose servers were shut down — accounts where Apple Mail's own `mbox` export can fail. Two scripts in the [source code](https://github.com/nicemailer/nicemailer) (`scripts/export-apple-mail.py` and `scripts/import-mail-export.py`) read your Apple Mail library without modifying it and import every account and local mailbox in one go, attachments included. See [Moving to NiceMailer](/docs/moving-to-nicemailer/).
+Apple Mail often keeps local copies of old accounts whose servers were shut down — accounts where Apple Mail's own `mbox` export can fail. Two scripts in the [source code](https://github.com/nicemailer/nicemailer) (`scripts/export-apple-mail.py` and `scripts/import-mail-export.py`) read your Apple Mail library without modifying it and import every account and local mailbox in one go, attachments included. See [Import archives](/docs/import-archives/).
 
 ## What to know before switching
 

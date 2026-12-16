@@ -81,7 +81,7 @@ If you have been using HEY and want to keep your entire archive searchable along
     --account hey --address me@hey.com
 ```
 
-Everything stays locally on your Mac in an instantly searchable archive account. Threads are rebuilt automatically (including conversations that continued on your new address), and people you wrote to in HEY are remembered so their future emails go straight to your Inbox. See [Moving to NiceMailer](/docs/moving-to-nicemailer/).
+Everything stays locally on your Mac in an instantly searchable archive account. Threads are rebuilt automatically (including conversations that continued on your new address), and people you wrote to in HEY are remembered so their future emails go straight to your Inbox. See [Import archives](/docs/import-archives/).
 
 ## What HEY does that NiceMailer does not
 

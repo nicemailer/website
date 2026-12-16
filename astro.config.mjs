@@ -13,6 +13,10 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
   build: { format: 'directory' },
+  redirects: {
+    '/docs/moving-to-nicemailer': '/docs/import-archives/',
+    '/fr/docs/moving-to-nicemailer': '/fr/docs/import-archives/',
+  },
   // `npm run dev` and `npm run preview` open the site in the browser.
   server: { open: true },
   // MDX: a page of the guide that shows screenshots (themes.mdx) uses the

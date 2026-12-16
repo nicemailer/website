@@ -81,7 +81,7 @@ Si vous avez utilisé HEY et voulez récupérer tout votre historique sans rien 
     --account hey --address moi@hey.com
 ```
 
-Tout reste sur votre Mac dans un compte d'archive consultable instantanément. Les conversations sont reconstituées (y compris si un échange a continué sur votre nouvelle adresse), et les personnes à qui vous aviez écrit dans HEY sont automatiquement reconnues pour arriver directement dans votre Inbox. Voir [Passer à NiceMailer](/fr/docs/moving-to-nicemailer/).
+Tout reste sur votre Mac dans un compte d'archive consultable instantanément. Les conversations sont reconstituées (y compris si un échange a continué sur votre nouvelle adresse), et les personnes à qui vous aviez écrit dans HEY sont automatiquement reconnues pour arriver directement dans votre Inbox. Voir [Importer des archives](/fr/docs/import-archives/).
 
 ## Ce que HEY fait et que NiceMailer ne fait pas
 
