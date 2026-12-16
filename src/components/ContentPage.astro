@@ -109,6 +109,23 @@ const jsonLd = {
     margin-top: 4rem;
     letter-spacing: -0.03em;
   }
+  .page :global(.prose:has(mark) p),
+  .page :global(.prose:has(mark) li) {
+    color: var(--ink-2);
+  }
+  .page :global(.prose:has(mark) strong) {
+    color: var(--ink);
+  }
+  .page :global(.prose mark) {
+    background: color-mix(in srgb, var(--leaf) 18%, transparent);
+    color: var(--ink);
+    font-weight: 600;
+    padding: 0.06em 0.26em;
+    margin-inline: -0.06em;
+    border-radius: 4px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
   .page-faq {
     margin-top: 4rem;
   }
