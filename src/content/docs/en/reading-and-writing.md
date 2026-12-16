@@ -13,7 +13,7 @@ When you open a conversation, each message shows only what it adds. NiceMailer f
 - "Sent from my iPhone" and confidentiality notices;
 - text copied from an earlier message.
 
-Quotes inside an answer, which give the context of point-by-point replies, stay. Nothing is removed: each folded part shows a line such as "··· 24 quoted lines", and <kbd>T</kbd> shows everything at once. Older messages you have read are folded to one line; the latest one and the unread ones are open.
+Quotes inside an answer, which give the context of point-by-point replies, stay. Nothing is removed: each folded part shows a line such as "··· 24 quoted lines", and <kbd>T</kbd> (or the matching button on the title line, shown whenever something is folded) shows everything at once. Older messages you have read are folded to one line; the latest one and the unread ones are open.
 
 A message always comes after the one it answers. When it answers an email that is not in NiceMailer, it says so.
 
@@ -23,7 +23,7 @@ When a subject says nothing ("Re: next steps"), <kbd>⌃</kbd> <kbd>r</kbd> give
 
 This is what turns **Todo** into a real to-do list. A subject says what the email is about; your title says what you have to do. Name each conversation you move to Todo by its next action ("Send the signed quote to Alice", "Book the hotel for Lyon"), and the list reads as a list of tasks, each one ready to act on: open it, do it, file it.
 
-The lists show the title with a small pencil, and the reader shows it above the subject. It stays on your Mac: replies, forwards and saved PDFs keep the subject of the email. <kbd>/</kbd> finds a conversation by its title, <kbd>z</kbd> undoes it, and an empty title gives the subject back.
+The lists show the title with a small pencil, and the reader shows it above the subject (or large, with the subject smaller above it, in a [theme's](/docs/themes/#the-reader) settings). It stays on your Mac: replies, forwards and saved PDFs keep the subject of the email. <kbd>/</kbd> finds a conversation by its title, <kbd>z</kbd> undoes it, and an empty title gives the subject back.
 
 ## Everything an email holds, in one key
 
@@ -49,7 +49,7 @@ The Save menu, <kbd>s</kbd>, saves the email as .eml, text, Markdown or PDF, in 
 
 ## Text or HTML
 
-Whether an email first opens as clean text or as HTML depends on the [theme](/docs/themes/): HTML in Clean and Regular, text in Geek and Minimal. The switch at the top of the email, **text | html | images**, or <kbd>h</kbd>, goes from one to the other. The HTML version is the one designed by the sender, without its scripts, and in dark mode even if it was made for a white page. NiceMailer remembers your choice for each sender, whatever the theme. HTML emails follow the text size (<kbd>⌘</kbd> <kbd>+</kbd> <kbd>⌘</kbd> <kbd>−</kbd>) like the rest of the window.
+Whether an email first opens as clean text or as HTML depends on the [theme](/docs/themes/): HTML in Clean and Regular, text in Geek and Minimal. The switch at the top of the email, **text | html | images**, or <kbd>h</kbd>, goes from one to the other. The HTML version is the one designed by the sender, without its scripts: its white background gives way to your theme's palette, in light and dark mode alike (configurable in **Settings › Appearance**, see [The reader](/docs/themes/#the-reader)). NiceMailer remembers your choice for each sender, whatever the theme. HTML emails follow the text size (<kbd>⌘</kbd> <kbd>+</kbd> <kbd>⌘</kbd> <kbd>−</kbd>) like the rest of the window.
 
 ## Images and trackers
 
@@ -59,7 +59,7 @@ The **images** mode (<kbd>i</kbd>) also previews the attached photos and documen
 
 ## Write and send
 
-<kbd>r</kbd> replies to all, <kbd>R</kbd> to the sender only, <kbd>F</kbd> forwards, <kbd>c</kbd> writes a new email; the title line of the email has the same actions as buttons, with flag. The commands of a reply (send, attach, from, format…) are buttons under its subject. The reply opens in place of the email, in a text field that behaves like any Mac text field, with your usual editing shortcuts. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> switches between plain and formatted text, for this reply and the next ones, until you press it again. In formatted text, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> inserts a link. Attach files by dropping them on the reply, by pasting files copied in the Finder, or with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Your text is saved as you type: a crash loses at most half a second of it.
+<kbd>r</kbd> replies to all, <kbd>R</kbd> to the sender only, <kbd>F</kbd> forwards, <kbd>c</kbd> writes a new email; the title line of the email has these actions as buttons, along with flagging and moving to Todo, Waiting or Archive (all configurable in your [theme](/docs/themes/#the-reader); in one column, a ‹ button before the subject goes back to the list). The commands of a reply (send, attach, from, format…) are buttons under its subject. The reply opens in place of the email, in a text field that behaves like any Mac text field, with your usual editing shortcuts. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> switches between plain and formatted text, for this reply and the next ones, until you press it again. In formatted text, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> inserts a link. Attach files by dropping them on the reply, by pasting files copied in the Finder, or with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Your text is saved as you type: a crash loses at most half a second of it.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> sends, after five seconds: the status bar says "Sending in 5 s", and <kbd>z</kbd> brings the reply back if you change your mind. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> first asks where the conversation should go once sent: Archive, Waiting, Todo.
 

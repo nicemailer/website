@@ -13,7 +13,7 @@ Quand vous ouvrez une conversation, chaque message ne montre que ce qu'il apport
 - les « Envoyé de mon iPhone » et les mentions de confidentialité ;
 - le texte recopié d'un message précédent.
 
-Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse point par point, restent. Rien n'est supprimé : chaque partie repliée affiche une ligne comme « ··· 24 lignes citées », et <kbd>T</kbd> montre tout d'un coup. Les messages plus anciens déjà lus sont repliés sur une ligne ; le dernier et les non lus sont ouverts.
+Les citations au milieu d'une réponse, qui donnent le contexte d'une réponse point par point, restent. Rien n'est supprimé : chaque partie repliée affiche une ligne comme « ··· 24 lignes citées », et <kbd>T</kbd> (ou le bouton correspondant sur la ligne de titre, affiché dès qu'une partie est repliée) montre tout d'un coup. Les messages plus anciens déjà lus sont repliés sur une ligne ; le dernier et les non lus sont ouverts.
 
 Un message vient toujours après celui auquel il répond. Quand il répond à un mail absent de NiceMailer, il le dit.
 
@@ -23,7 +23,7 @@ Quand un objet ne dit rien (« Re: suite »), <kbd>⌃</kbd> <kbd>r</kbd> donne 
 
 C'est ce qui fait de **Todo** une vraie liste de choses à faire. Un objet dit de quoi parle le mail ; votre titre dit ce que vous avez à faire. Nommez chaque conversation que vous rangez dans Todo par sa prochaine action (« Envoyer le devis signé à Alice », « Réserver l'hôtel pour Lyon »), et la liste se lit comme une liste de tâches, chacune prête à être traitée : vous l'ouvrez, vous la faites, vous la rangez.
 
-Les listes affichent le titre avec un petit crayon, et le lecteur l'affiche au-dessus de l'objet. Il reste sur votre Mac : les réponses, les transferts et les PDF enregistrés gardent l'objet du mail. <kbd>/</kbd> retrouve une conversation par son titre, <kbd>z</kbd> l'annule, et un titre vide rend l'objet.
+Les listes affichent le titre avec un petit crayon, et le lecteur l'affiche au-dessus de l'objet (ou en grand, avec l'objet plus petit au-dessus, dans les réglages d'un [thème](/fr/docs/themes/#le-lecteur)). Il reste sur votre Mac : les réponses, les transferts et les PDF enregistrés gardent l'objet du mail. <kbd>/</kbd> retrouve une conversation par son titre, <kbd>z</kbd> l'annule, et un titre vide rend l'objet.
 
 ## Tout ce que contient un mail en une touche
 
@@ -49,7 +49,7 @@ Le menu Enregistrer, <kbd>s</kbd>, enregistre le mail en .eml, texte, Markdown o
 
 ## Texte ou HTML
 
-Qu'un mail s'ouvre d'abord en texte propre ou en HTML dépend du [thème](/fr/docs/themes/) : en HTML dans Clean et Regular, en texte dans Geek et Minimal. Le sélecteur en haut du mail, **text | html | images**, ou <kbd>h</kbd>, passe de l'un à l'autre. La version HTML est celle conçue par l'expéditeur, sans ses scripts, et en mode sombre même si elle a été faite pour une page blanche. NiceMailer retient votre choix pour chaque expéditeur, quel que soit le thème. Les mails en HTML suivent la taille du texte (<kbd>⌘</kbd> <kbd>+</kbd> <kbd>⌘</kbd> <kbd>−</kbd>) comme le reste de la fenêtre.
+Qu'un mail s'ouvre d'abord en texte propre ou en HTML dépend du [thème](/fr/docs/themes/) : en HTML dans Clean et Regular, en texte dans Geek et Minimal. Le sélecteur en haut du mail, **text | html | images**, ou <kbd>h</kbd>, passe de l'un à l'autre. La version HTML est celle conçue par l'expéditeur, sans ses scripts : son fond blanc s'efface au profit de la palette de votre thème, en clair comme en sombre (réglable dans **Réglages › Apparence**, voir [Le lecteur](/fr/docs/themes/#le-lecteur)). NiceMailer retient votre choix pour chaque expéditeur, quel que soit le thème. Les mails en HTML suivent la taille du texte (<kbd>⌘</kbd> <kbd>+</kbd> <kbd>⌘</kbd> <kbd>−</kbd>) comme le reste de la fenêtre.
 
 ## Images et pisteurs
 
@@ -59,7 +59,7 @@ Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et document
 
 ## Écrire et envoyer
 
-<kbd>r</kbd> répond à tous, <kbd>R</kbd> à l'expéditeur seul, <kbd>F</kbd> transfère, <kbd>c</kbd> écrit un nouveau mail ; la ligne de titre du mail propose les mêmes actions en boutons, avec le drapeau. Les commandes d'une réponse (envoyer, joindre, expéditeur, format…) sont des boutons sous son objet. La réponse s'ouvre à la place du mail, dans un champ de texte qui se comporte comme n'importe quel champ de texte du Mac, avec vos raccourcis d'édition habituels. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> bascule entre texte seul et texte mis en forme, pour cette réponse et les suivantes, jusqu'à ce que vous appuyiez de nouveau. En texte mis en forme, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> insère un lien. Joignez des fichiers en les déposant sur la réponse, en collant des fichiers copiés dans le Finder, ou avec <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Votre texte est enregistré pendant que vous tapez : un plantage en perd au plus une demi-seconde.
+<kbd>r</kbd> répond à tous, <kbd>R</kbd> à l'expéditeur seul, <kbd>F</kbd> transfère, <kbd>c</kbd> écrit un nouveau mail ; la ligne de titre du mail propose ces actions en boutons, avec le drapeau et les déplacements vers Todo, Waiting ou Archive (tous configurables dans votre [thème](/fr/docs/themes/#le-lecteur) ; en une colonne, un bouton ‹ avant l'objet revient à la liste). Les commandes d'une réponse (envoyer, joindre, expéditeur, format…) sont des boutons sous son objet. La réponse s'ouvre à la place du mail, dans un champ de texte qui se comporte comme n'importe quel champ de texte du Mac, avec vos raccourcis d'édition habituels. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> bascule entre texte seul et texte mis en forme, pour cette réponse et les suivantes, jusqu'à ce que vous appuyiez de nouveau. En texte mis en forme, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> insère un lien. Joignez des fichiers en les déposant sur la réponse, en collant des fichiers copiés dans le Finder, ou avec <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>A</kbd>. Votre texte est enregistré pendant que vous tapez : un plantage en perd au plus une demi-seconde.
 
 <kbd>⌘</kbd> <kbd>↩</kbd> envoie, après cinq secondes : la barre d'état affiche « Envoi dans 5 s », et <kbd>z</kbd> fait revenir la réponse si vous changez d'avis. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> demande d'abord où ranger la conversation une fois envoyée : Archive, Waiting, Todo.
 

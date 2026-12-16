@@ -74,11 +74,13 @@ Les longues conversations sont un mur de citations répétées, de signatures et
 
 ### Apaisant pour les yeux
 
-Certains clients mail finissent par ressembler à des sapins de Noël. NiceMailer a une interface sobre et calme : sa force tient à la vitesse avec laquelle il vous laisse trouver, lire, répondre et ranger. Et un vrai mode sombre assombrit même le fond blanc de votre newsletter préférée.
+Certains clients mail finissent par ressembler à des sapins de Noël. NiceMailer a une interface sobre et calme : sa force tient à la vitesse avec laquelle il vous laisse trouver, lire, répondre et ranger. Le fond blanc des newsletters s'efface même au profit de votre palette, en mode sombre comme sur un thème sépia — et vous choisissez quand dans les réglages.
 
 ### À votre goût
 
-Quatre thèmes sont fournis : **Clean**, par défaut ; **Regular**, une fenêtre de Mac avec barre d'outils, comme dans Mail ; **Geek**, pour ceux qui vivent dans leur éditeur de code ; et **Minimal**, Clean en police à chasse fixe, avec les mails en texte. Associez-les à l'une des **13 palettes de couleurs intégrées** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), choisies séparément pour le mode clair et le mode sombre ou changées en un instant avec <kbd>v</kbd> <kbd>p</kbd>. La liste affiche une ligne par mail, ou trois comme dans Mail : expéditeur et date, objet, début du mail ; chaque compte peut recevoir sa propre couleur (barre à gauche, fond ou texte), et les dossiers leurs icônes. Créez vos propres thèmes et palettes dans les Réglages, avec un aperçu de la fenêtre en direct : chaque couleur, police et taille, les blocs de la barre glissés à leur place. Les touches et les fonctionnalités sont les mêmes dans tous.
+Créez un environnement de travail propice à une concentration efficace. Choisissez l'un des quatre thèmes fournis — **Clean** par défaut, **Regular** avec sa barre d'outils Mac comme dans Mail, **Geek** pour ceux qui vivent dans leur éditeur de code, ou **Minimal** — et associez-le à l'une des **13 palettes de couleurs** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), en clair comme en sombre, ou changez-en d'une touche avec <kbd>v</kbd> <kbd>p</kbd>.
+
+Tout s'ajuste ensuite dans les Réglages, avec un aperçu en direct : liste sur une ou trois lignes, couleur par compte, icônes de dossiers, couleur du texte des mails, blocs de la barre et boutons du lecteur. Les touches et les fonctionnalités restent les mêmes dans tous les thèmes. Voir [Thèmes](/fr/docs/themes/).
 
 ## Sécurisant
 

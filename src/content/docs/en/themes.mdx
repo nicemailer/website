@@ -24,7 +24,7 @@ A Mac window with a toolbar at the top, as in Mail. The folder is its title, a m
 
 ### Geek
 
-For those who live in their code editor: a monospaced font, a status bar with the key of each block, emails as text.
+For those who live in their code editor: a monospaced font, a status bar with the key of each block (with the window buttons tucked into it to save a line), emails as text.
 
 <Shot lang="en" name="inbox" theme="geek" alt="The Inbox in the Geek theme: a monospaced font, one line per email, the key of each block in the status bar." />
 
@@ -69,12 +69,21 @@ In **Settings › Appearance** (or in your theme file), you can also tune how ac
 - **Account name**: independently show or hide the account name on unified rows (`layout.show_account_name`).
 - **Folder icons**: show folder icons beside folder names in the folder column, and in place of folder names in Everything (`layout.folder_icons`).
 
+## The reader
+
+In **Settings › Appearance**, the reader section lets you tune how an open email and its title line look:
+
+- **Title line buttons**: choose which buttons appear (moves to Todo, Waiting or Archive, replies, the whole conversation…), in what order, with spaces between groups and a spring that keeps what comes before it next to the subject. Pick small, medium or large buttons, and show them always, dimmed, or only while the pointer is over the title. Move buttons show only where the move is allowed, and the whole-conversation button only when something is folded.
+- **Main title**: show the private title of a conversation large with the subject of the email small above it, instead of the other way round.
+- **Messages in cards and initials**: frame each message of a conversation in a rounded card and show its sender's initials before it (both on by default in the Regular theme).
+- **Text of the mails and transparent background**: give email text its own color, apart from the interface (handy to soften it in dark mode; until set, it follows the theme's text color), and choose when the white background of newsletters gives way to your palette: always, in dark mode only, or never.
+
 ## Make your own
 
 The four built-in themes can't be changed: you make your own from them. Open **Settings › Appearance**, or choose **Edit Themes…**, the last row of <kbd>v</kbd> <kbd>t</kbd>. The built-in themes come first in the list, then yours.
 
 - **Start one.** **+** makes a theme from the one you choose, **Duplicate** copies the one selected, and a built-in theme selected offers **Create a Theme from …**. A new theme is not applied until you click **Use This Theme**.
-- **Change its values.** Each value has its control: a slider for a size or a duration, a switch, a menu of fonts, a swatch for a color (one color, one for light and one for dark, or a color of macOS), and the blocks of the status bar, dragged into place. A dot marks the values your theme sets itself, and ↺ gives back the value of the theme it comes from. Search a value by its name, or keep only the modified ones.
+- **Change its values.** Each value has its control: a slider for a size or a duration, a switch, a menu of fonts, a swatch for a color (one color, one for light and one for dark, or a color of macOS), and the blocks of the status bar or the reader's buttons, dragged into place. Point at an option's name to see what it does, where it shows in the window and what each choice does. A dot marks the values your theme sets itself, and ↺ gives back the value of the theme it comes from. Sections start folded when the editor opens (click a section title to unfold it; searching unfolds them all), and you can keep only the modified values.
 - **See it at once.** On the right, the NiceMailer window and one of its menus are drawn in your theme, in light or dark, and follow each change while you make it. The emails there are invented: nothing of your mailbox is shown.
 - **Nothing to save.** Each change is written at once, and <kbd>⌘</kbd> <kbd>Z</kbd> undoes it. The **⋯** menu renames, deletes (the file goes to the Trash), shows the file in the Finder, exports and imports; a `.toml` file dropped on the list is imported too.
 

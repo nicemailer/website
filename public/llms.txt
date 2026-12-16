@@ -41,7 +41,7 @@
 - [Search and filters](https://nicemailer.org/docs/search/): Instant full-text and attribute filtering across accounts.
 - [Reading and writing](https://nicemailer.org/docs/reading-and-writing/): Folded quotes/signatures, one-key extraction, tracker removal, and composing.
 - [Attachments](https://nicemailer.org/docs/attachments/): Unified attachment browser, Quick Look previews, and batch zip export.
-- [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal), 13 built-in color palettes (separate light/dark), per-account colors, folder icons, and customization.
+- [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal), 13 built-in color palettes (separate light/dark), per-account colors, folder icons, configurable reader title-line buttons, message cards/initials, separate email text color, transparent HTML backgrounds, and full live-preview customization.
 - [AI and AI agents](https://nicemailer.org/docs/ai/): Optional AI assistant and built-in MCP server for Claude Desktop and Claude Code.
 - [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.
 - [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.

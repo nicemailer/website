@@ -24,7 +24,7 @@ Une fenêtre de Mac avec une barre d'outils en haut, comme dans Mail. Le dossier
 
 ### Geek
 
-Pour ceux qui vivent dans leur éditeur de code : police à chasse fixe, barre d'état qui rappelle la touche de chaque bloc, mails en texte.
+Pour ceux qui vivent dans leur éditeur de code : police à chasse fixe, barre d'état qui rappelle la touche de chaque bloc (avec les boutons de fenêtre intégrés pour gagner une ligne), mails en texte.
 
 <Shot lang="fr" name="inbox" theme="geek" alt="L'Inbox dans le thème Geek : une police à chasse fixe, une ligne par mail, la touche de chaque bloc dans la barre d'état." />
 
@@ -69,12 +69,21 @@ Dans **Réglages › Apparence** (ou dans le fichier de votre thème), vous pouv
 - **Nom du compte** : affichez ou masquez indépendamment le nom du compte sur les lignes des vues unifiées (`layout.show_account_name`).
 - **Icônes de dossiers** : affichez les icônes des dossiers à côté de leur nom dans la colonne des dossiers, et à la place du nom dans Tout (`layout.folder_icons`).
 
+## Le lecteur
+
+Dans **Réglages › Apparence**, la section du lecteur permet d'adapter l'affichage d'un mail ouvert et de sa ligne de titre :
+
+- **Boutons de la ligne de titre** : choisissez quels boutons apparaissent (déplacer vers Todo, Waiting ou Archive, répondre, afficher la conversation complète…), dans quel ordre, avec des espaces entre groupes et un ressort qui garde ce qui précède près de l'objet. Réglez leur taille (petits, moyens ou grands) et leur visibilité : toujours affichés, atténués, ou seulement au survol du titre. Les boutons de déplacement ne s'affichent que là où le déplacement est possible, et celui de la conversation complète seulement lorsqu'une partie est repliée.
+- **Titre principal** : affichez le titre privé d'une conversation en grand avec l'objet du mail en petit au-dessus, plutôt que l'inverse.
+- **Messages en cartes et initiales** : encadrez chaque message d'une conversation dans une carte arrondie et affichez les initiales de son expéditeur (actifs par défaut dans le thème Regular).
+- **Texte des mails et fond transparent** : donnez au texte des mails sa propre couleur, distincte de celle de l'interface (pratique pour l'adoucir en mode sombre ; sinon il suit le texte du thème), et choisissez quand le fond blanc des newsletters s'efface au profit de votre palette : toujours, en mode sombre seulement, ou jamais.
+
 ## Créer le vôtre
 
 Les quatre thèmes fournis ne se modifient pas : vous créez les vôtres à partir d'eux. Ouvrez **Réglages › Apparence**, ou choisissez **Modifier les thèmes…**, la dernière ligne de <kbd>v</kbd> <kbd>t</kbd>. La liste montre d'abord les thèmes fournis, puis les vôtres.
 
 - **Partir d'un thème.** **+** crée un thème à partir de celui que vous choisissez, **Dupliquer** copie celui qui est sélectionné, et un thème fourni sélectionné propose **Créer un thème à partir de …**. Un nouveau thème ne s'applique que lorsque vous cliquez sur **Utiliser ce thème**.
-- **Changer ses valeurs.** Chaque valeur a sa commande : un curseur pour une taille ou une durée, un interrupteur, un menu des polices, une pastille pour une couleur (une seule, une pour le clair et une pour le sombre, ou une couleur de macOS), et les blocs de la barre d'état, que l'on fait glisser à leur place. Un point signale les valeurs que votre thème fixe lui-même, et ↺ reprend la valeur du thème dont il hérite. Cherchez une valeur par son nom, ou gardez seulement celles qui sont modifiées.
+- **Changer ses valeurs.** Chaque valeur a sa commande : un curseur pour une taille ou une durée, un interrupteur, un menu des polices, une pastille pour une couleur (une seule, une pour le clair et une pour le sombre, ou une couleur de macOS), et les blocs de la barre d'état ou les boutons du lecteur, que l'on fait glisser à leur place. Survolez le nom d'une option pour voir ce qu'elle fait, où elle agit dans la fenêtre et l'effet de chaque choix. Un point signale les valeurs que votre thème fixe lui-même, et ↺ reprend la valeur du thème dont il hérite. Les sections sont repliées à l'ouverture (un clic déplie une section ; une recherche les déplie toutes), et vous pouvez ne garder que les valeurs modifiées.
 - **Voir tout de suite.** À droite, la fenêtre de NiceMailer et l'un de ses menus sont dessinés dans votre thème, en clair ou en sombre, et suivent chaque changement pendant que vous le faites. Les mails y sont inventés : rien de votre boîte n'y apparaît.
 - **Rien à enregistrer.** Chaque changement est écrit aussitôt, et <kbd>⌘</kbd> <kbd>Z</kbd> l'annule. Le menu **⋯** renomme, supprime (le fichier part à la Corbeille), montre le fichier dans le Finder, exporte et importe ; un fichier `.toml` déposé sur la liste est importé lui aussi.
 

@@ -74,11 +74,13 @@ Long threads are a wall of repeated quotes, signatures and "Sent from my iPhone"
 
 ### Easy on your eyes
 
-Some email clients end up looking like Christmas trees. NiceMailer has a clean, quiet interface: its power lies in how quickly it lets you find, read, reply to and file your email. And a real dark mode darkens even the white background of your favorite newsletter.
+Some email clients end up looking like Christmas trees. NiceMailer has a clean, quiet interface: its power lies in how quickly it lets you find, read, reply to and file your email. Even the white background of newsletters gives way to your palette, in dark mode or on a sepia theme — and you choose when in Settings.
 
 ### Your look, your rules
 
-Four themes come built in: **Clean**, the default; **Regular**, a Mac window with a toolbar, as in Mail; **Geek**, for those who live in their code editor; and **Minimal**, Clean in a monospaced font, with emails as text. Pair any of them with one of **13 built-in color palettes** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), chosen separately for light and dark mode or switched in an instant with <kbd>v</kbd> <kbd>p</kbd>. The list shows one line per email, or three as in Mail: sender and date, subject, the beginning of the email; each account can have its own color (left bar, background or text), and folders can show their icons. Make your own themes and palettes in the Settings, with a live preview of the window: every color, font and size, the blocks of the bar dragged into place. The keys and features are the same in all of them.
+Create a workspace built for calm, effective focus. Pick one of the four built-in themes — **Clean** by default, **Regular** with its Mac toolbar like Mail, **Geek** for those who live in their code editor, or **Minimal** — and pair it with any of the **13 built-in color palettes** (Catppuccin, Nord, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Dracula, Sepia…), in light or dark mode, or switch in an instant with <kbd>v</kbd> <kbd>p</kbd>.
+
+Everything else adjusts in the Settings with a live preview: one or three lines per email, per-account colors, folder icons, email text color, status bar blocks and reader buttons. Keys and features stay the same in every theme. See [Themes](/docs/themes/).
 
 ## Trust
 

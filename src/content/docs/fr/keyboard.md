@@ -99,7 +99,7 @@ Voir [Thèmes](/fr/docs/themes/).
 
 ## La souris
 
-Tout fonctionne aussi à la souris. Un clic sélectionne une conversation, <kbd>⌘</kbd>-clic la marque ou la démarque, <kbd>⇧</kbd>-clic marque une plage. Les blocs de la barre d'état (ou les boutons de la barre d'outils, dans le thème Regular) ouvrent les mêmes menus que leurs touches, et les boutons d'un mail ouvert et d'une réponse affichent leur touche au survol.
+Tout fonctionne aussi à la souris. Un clic sélectionne une conversation, <kbd>⌘</kbd>-clic la marque ou la démarque, <kbd>⇧</kbd>-clic marque une plage. Les blocs de la barre d'état (ou les boutons de la barre d'outils, dans le thème Regular) ouvrent les mêmes menus que leurs touches ; sur un mail ouvert, la ligne de titre propose les boutons de réponse, de rangement (Todo, Waiting, Archive), de conversation complète — et en une colonne un bouton ‹ pour revenir à la liste — chacun affichant sa touche au survol (voir [Le lecteur](/fr/docs/themes/#le-lecteur) pour les personnaliser).
 
 ## Changer les touches
 

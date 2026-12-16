@@ -99,7 +99,7 @@ See [Themes](/docs/themes/).
 
 ## The mouse
 
-Everything works with the mouse too. A click selects a conversation, <kbd>⌘</kbd>-click marks or unmarks one, <kbd>⇧</kbd>-click marks a range. The blocks of the status bar (or the buttons of the toolbar, in the Regular theme) open the same menus as their keys, and the buttons of an open email and of a reply show their key when you hover them.
+Everything works with the mouse too. A click selects a conversation, <kbd>⌘</kbd>-click marks or unmarks one, <kbd>⇧</kbd>-click marks a range. The blocks of the status bar (or the buttons of the toolbar, in the Regular theme) open the same menus as their keys; on an open email, the title line has buttons to reply, file (Todo, Waiting, Archive), show the whole conversation — and in one column a ‹ button to go back to the list — each showing its key on hover (see [The reader](/docs/themes/#the-reader) to customize them).
 
 ## Change the keys
 
