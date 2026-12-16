@@ -23,7 +23,7 @@ L'application est signée et notarisée par Apple : macOS l'ouvre sans avertisse
 brew install --cask nicemailer/tap/nicemailer
 ```
 
-Homebrew choisit seul la version de votre Mac, et installe aussi la commande `nicemailer`, pour utiliser NiceMailer depuis le Terminal.
+Homebrew choisit seul la version de votre Mac, et installe aussi la commande `nicemailer`, pour utiliser NiceMailer depuis le Terminal (voir [La ligne de commande](/fr/docs/cli/)).
 
 ## Le premier lancement
 

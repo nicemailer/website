@@ -45,3 +45,4 @@
 - [AI and AI agents](https://nicemailer.org/docs/ai/): Optional AI assistant and built-in MCP server for Claude Desktop and Claude Code.
 - [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.
 - [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
+- [The command line](https://nicemailer.org/docs/cli/): Driving NiceMailer from the Terminal (`nicemailer` CLI): accounts, IMAP sync, multi-Mac config-sync, screening rules, mbox import, themes, palettes, keymap, AI, backups, and JSON-RPC scripting.
