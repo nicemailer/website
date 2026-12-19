@@ -230,6 +230,7 @@ export default {
     compare: 'Compare',
     project: 'Project',
     appleMailAlternative: 'vs Apple Mail',
+    gmailAlternative: 'vs Gmail & webmails',
     heyAlternative: 'vs HEY',
     superhumanAlternative: 'vs Superhuman, Mimestream, Spark',
     thunderbirdAlternative: 'vs Thunderbird',

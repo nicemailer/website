@@ -21,7 +21,7 @@ Une ancienne adresse professionnelle, un fournisseur que vous avez quitté : si 
 | Depuis | Comment obtenir le fichier mbox |
 | --- | --- |
 | Apple Mail | Sélectionnez une boîte, **Boîte aux lettres › Exporter la boîte aux lettres…** : le fichier s'appelle `mbox`, dans le dossier exporté |
-| Gmail | [Google Takeout](https://takeout.google.com), Mail seulement : vous obtenez un fichier `.mbox` |
+| Gmail | [Google Takeout](https://takeout.google.com), Mail seulement : vous obtenez un fichier `.mbox` (voir aussi [Alternative à Gmail](/fr/gmail-alternative/)) |
 | Thunderbird | Chaque dossier local est un fichier mbox ; le module ImportExportTools NG exporte les autres (voir aussi [Alternative à Thunderbird](/fr/thunderbird-alternative/)) |
 | HEY | Exportez votre mail depuis les réglages de votre compte HEY (voir aussi [Alternative à HEY](/fr/hey-alternative/)) |
 

@@ -15,6 +15,7 @@ function sourcesFor(lang: Lang, path: string): string[] {
   if (path === '/features/') return [`src/content/pages/${lang}/features.md`];
   if (path === '/privacy/') return [`src/content/pages/${lang}/privacy.md`];
   if (path === '/apple-mail-alternative/') return [`src/content/pages/${lang}/apple-mail-alternative.md`];
+  if (path === '/gmail-alternative/') return [`src/content/pages/${lang}/gmail-alternative.md`];
   if (path === '/hey-alternative/') return [`src/content/pages/${lang}/hey-alternative.md`];
   if (path === '/superhuman-mimestream-spark-alternative/')
     return [`src/content/pages/${lang}/superhuman-mimestream-spark-alternative.md`];
@@ -34,6 +35,7 @@ export const GET: APIRoute = async ({ site }) => {
     '/',
     '/features/',
     '/apple-mail-alternative/',
+    '/gmail-alternative/',
     '/hey-alternative/',
     '/superhuman-mimestream-spark-alternative/',
     '/thunderbird-alternative/',

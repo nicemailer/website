@@ -231,6 +231,7 @@ const fr: Strings = {
     compare: 'Comparer',
     project: 'Projet',
     appleMailAlternative: 'vs Apple Mail',
+    gmailAlternative: 'vs Gmail et webmails',
     heyAlternative: 'vs HEY',
     superhumanAlternative: 'vs Superhuman, Mimestream, Spark',
     thunderbirdAlternative: 'vs Thunderbird',
@@ -264,7 +265,7 @@ const fr: Strings = {
     groupLeads: {
       start: 'Téléchargez NiceMailer sur Mac (Apple Silicon ou Intel) et connectez vos boîtes IMAP — Gmail, iCloud, Outlook, Microsoft 365, Infomaniak ou Fastmail — sans rien modifier sur le serveur tant que vous n’êtes pas prêt.',
       daily: 'Prenez en main la Quarantaine anti-bruit, les raccourcis clavier inspirés de Vim, la recherche instantanée multi-comptes, l’explorateur de pièces jointes et les thèmes personnalisables.',
-      ai: 'Activez si vous le souhaitez l’IA pour classer, résumer ou répondre à vos mails grâce aux 19 prompts intégrés utilisables avec le fournisseur de votre choix. Ajoutez vos propres prompts ou connectez votre agent à votre boîte mail via MCP pour les tâches encore plus ambitieuses.',
+      ai: 'Activez si vous le souhaitez l’IA pour classer, résumer ou répondre à vos mails grâce aux 19 assistants intégrés utilisables avec le fournisseur de votre choix. Ajoutez vos propres prompts ou connectez votre agent à votre boîte mail via MCP pour les tâches encore plus ambitieuses.',
       advanced: 'Sauvegardez vos mails stockés en local sur Mac (Time Machine, rsync), importez vos archives mbox ou votre bibliothèque Apple Mail, et automatisez NiceMailer depuis le Terminal.',
     },
   },
