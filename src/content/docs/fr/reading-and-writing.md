@@ -10,7 +10,7 @@ group: daily
 Quand vous ouvrez une conversation, chaque message ne montre que ce qu'il apporte. NiceMailer replie :
 
 - l'historique cité à la fin d'une réponse (« Le lundi, Alice a écrit : … ») ;
-- les signatures : celles qu'un expéditeur répète dans chaque message, et le bloc qui termine le mail d'une personne (nom, fonction, société, téléphones, logo), même dans son premier mail ;
+- les signatures : celles qu'un expéditeur répète dans chaque message, et le bloc qui termine le mail d'une personne (nom, fonction, société, téléphones, logo), même dans son premier mail (les lignes que répètent les mails automatiques, comme les avis d'une banque ou le suivi d'un colis, restent visibles) ;
 - les « Envoyé de mon iPhone » et les mentions de confidentialité ;
 - le texte recopié d'un message précédent.
 
@@ -54,7 +54,7 @@ Qu'un mail s'ouvre d'abord en texte propre ou en HTML dépend du [thème](/fr/do
 
 ## Images et pisteurs
 
-Beaucoup de mails contiennent des pixels espions, des images invisibles qui disent à l'expéditeur quand et où vous les avez ouverts. NiceMailer les retire à l'arrivée, et la ligne de titre du mail en indique le nombre. Les autres images distantes ne se chargent que si vous choisissez **images** (ou <kbd>v</kbd> <kbd>i</kbd>), pour ce mail ou pour cet expéditeur désormais.
+Beaucoup de mails contiennent des pixels espions, des images invisibles qui disent à l'expéditeur quand et où vous les avez ouverts. NiceMailer les retire à l'arrivée, et la ligne de titre du mail en indique le nombre. Les autres images distantes ne se chargent que si vous choisissez **images** (ou <kbd>v</kbd> <kbd>i</kbd>), pour ce mail ou pour cet expéditeur désormais. Un [thème à vous](/fr/docs/themes/#le-lecteur) peut afficher les images jointes, ou toutes les images, sans rien demander.
 
 Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et documents joints : voir [Pièces jointes](/fr/docs/attachments/#i-pour-les-prévisualiser).
 
@@ -65,6 +65,17 @@ Le mode **images** (<kbd>i</kbd>) affiche aussi l'aperçu des photos et document
 <kbd>⌘</kbd> <kbd>↩</kbd> envoie, après cinq secondes : la barre d'état affiche « Envoi dans 5 s », et <kbd>z</kbd> fait revenir la réponse si vous changez d'avis. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> demande d'abord où ranger la conversation une fois envoyée : Archive, Waiting, Todo.
 
 <kbd>Échap</kbd> ferme la réponse et garde le brouillon, dans Drafts (<kbd>;</kbd> <kbd>r</kbd>) et sur votre serveur. Si vous avez changé l'adresse d'envoi (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), le brouillon va dans les Drafts du compte de cette adresse.
+
+### Les réponses pas encore envoyées
+
+Une réponse commencée s'affiche dans sa conversation, avec la mention **Brouillon** et deux boutons :
+
+- **Continuer** (<kbd>Entrée</kbd>) la rouvre là où vous l'aviez laissée ;
+- **Abandonner** (<kbd>⌘</kbd> <kbd>Échap</kbd>) la supprime, et <kbd>z</kbd> la fait revenir. Cela marche aussi sur un brouillon écrit ailleurs, sur votre téléphone par exemple : celui-là part dans Deleted.
+
+Une réponse préparée par [votre agent IA](/fr/docs/ai/#brancher-un-agent-ia) porte la mention **Écrit par un agent IA**, et son premier bouton est **Relire** : lisez-la avant de l'envoyer. Elle apparaît aussitôt, même si la conversation est déjà ouverte.
+
+Dans la liste, une icône avant l'objet signale les conversations où une réponse est commencée : celle de Drafts pour la vôtre, des étincelles pour celle d'un agent IA.
 
 ### Signatures
 

@@ -8,7 +8,7 @@ group: ai
 
 L'IA est facultative dans NiceMailer. Elle est désactivée tant que vous ne l'activez pas, et toutes les fonctionnalités de l'application marchent sans elle.
 
-Une fois configurée, voir [Utiliser l'IA](/fr/docs/ai/) pour découvrir les 19 assistants prêts à l'emploi, écrire vos propres prompts ou brancher un agent IA (MCP).
+Une fois configurée, voir [Utiliser l'IA](/fr/docs/ai/) pour découvrir les 20 assistants prêts à l'emploi, écrire vos propres prompts ou brancher un agent IA (MCP).
 
 ## Trois règles
 
@@ -18,15 +18,18 @@ Une fois configurée, voir [Utiliser l'IA](/fr/docs/ai/) pour découvrir les 19 
 
 ## L'activer
 
-Ouvrez les Réglages (<kbd>⌘</kbd> <kbd>,</kbd>) et l'onglet **IA**. De haut en bas :
+Ouvrez les Réglages (<kbd>⌘</kbd> <kbd>,</kbd>) et l'onglet **IA** :
 
-1. Activez **Utiliser l'IA**.
-2. Choisissez un **Fournisseur** : le service qui fait tourner le modèle (voir plus bas).
-3. Remplissez sa **Connexion** : une clé API, une adresse, ou rien du tout, selon le fournisseur.
+1. Activez **Utiliser l'IA dans NiceMailer**.
+2. Choisissez un **Fournisseur** : le service qui fait tourner le modèle (voir plus bas). L'onglet indique s'il est déjà configuré.
+3. Cliquez sur **Configurer…** et remplissez sa **Connexion** : une clé API, une adresse, ou rien du tout, selon le fournisseur.
 4. Cliquez sur **Tester**. NiceMailer demande au fournisseur s'il répond, sans rien envoyer de vous.
 5. Si vous le souhaitez, choisissez les **Modèles**. Laissé vide, chaque niveau utilise le modèle par défaut du fournisseur.
+6. Cliquez sur **Terminé**.
 
-Chaque changement s'applique aussitôt : rien à enregistrer, pas besoin de redémarrer.
+Chaque changement s'applique aussitôt, sans redémarrer.
+
+Le même onglet montre, sous **Agents externes**, quels [agents IA](/fr/docs/ai/#brancher-un-agent-ia) sont connectés à votre boîte.
 
 ## Choisir un fournisseur
 
@@ -42,20 +45,20 @@ Le fournisseur est l'endroit où part votre demande quand vous lancez une action
 | **Ollama** | Un modèle exécuté par Ollama sur votre Mac ou sur votre réseau. Pas de clé, rien de facturé. | Nulle part : il reste sur votre Mac (ou sur votre réseau) |
 | **Compatible OpenAI** | Tout serveur qui parle le format d'OpenAI : LM Studio, OpenRouter… Une clé seulement si le serveur en demande une. | Le serveur à cette adresse, selon ses propres conditions |
 
-Sous le fournisseur, les Réglages disent ce qu'il fait de votre mail, avec un lien vers ses conditions. Lisez-le en particulier pour Gemini : avec une clé gratuite, hors de l'Espace économique européen, de la Suisse et du Royaume-Uni, Google peut utiliser ce que vous envoyez pour améliorer ses produits.
+**Configurer…** montre ce que le fournisseur fait de votre mail, avec un lien vers ses conditions. Lisez-le en particulier pour Gemini : avec une clé gratuite, hors de l'Espace économique européen, de la Suisse et du Royaume-Uni, Google peut utiliser ce que vous envoyez pour améliorer ses produits.
 
 Les *abonnements* ChatGPT et Gemini ne sont pas disponibles : leurs outils en ligne de commande ne peuvent pas encore être lancés sans outils, et NiceMailer refuse une IA qui pourrait exécuter des commandes ou lire vos fichiers. Utilisez une clé API avec eux.
 
 ### Claude avec votre abonnement
 
 1. [Installez Claude Code](https://docs.claude.com/en/docs/claude-code/overview) et connectez-vous une fois en lançant `claude` dans le Terminal.
-2. Dans l'onglet IA, choisissez **Claude**, puis l'abonnement. NiceMailer trouve le programme `claude` tout seul ; s'il est ailleurs, cliquez sur **Choisir…**.
+2. Dans l'onglet IA, choisissez **Claude**, puis l'abonnement. NiceMailer trouve le programme `claude` tout seul ; s'il est ailleurs, cliquez sur **Configurer…**, puis sur **Choisir…**.
 
 À chaque appel, NiceMailer vérifie que le processus `claude` qu'il lance ne peut ni exécuter de commande, ni naviguer sur le web, ni lire de fichier, ni utiliser aucun autre outil. Sinon, l'appel est arrêté avant que quoi que ce soit de vous ne soit envoyé.
 
 ### Avec une clé API
 
-1. Cliquez sur **Obtenir une clé** : la page où le fournisseur délivre ses clés s'ouvre.
+1. Cliquez sur **Configurer…**, puis sur **Obtenir une clé** : la page où le fournisseur délivre ses clés s'ouvre.
 2. Collez la clé dans le champ **Clé API** et appuyez sur <kbd>Retour</kbd>. NiceMailer l'enregistre et la teste aussitôt.
 
 La clé est gardée dans le Trousseau de votre Mac, jamais dans un fichier, et n'est plus jamais affichée : les Réglages n'en montrent que les quatre derniers caractères, avec **Remplacer…** et **Supprimer**. NiceMailer ne l'envoie qu'à l'adresse du fournisseur lui-même.
@@ -66,7 +69,7 @@ Le fournisseur facture ce que vous utilisez avec la clé, à ses propres tarifs.
 
 1. [Installez Ollama](https://ollama.com) et téléchargez un modèle, par exemple `ollama pull qwen3:14b` dans le Terminal.
 2. Dans l'onglet IA, choisissez **Ollama**. L'adresse est `http://localhost:11434`, sauf si Ollama tourne sur une autre machine.
-3. Dans **Modèles**, choisissez le modèle téléchargé.
+3. Cliquez sur **Configurer…** et, dans **Modèles**, choisissez le modèle téléchargé.
 
 Rien ne quitte votre Mac, et rien n'est facturé. Les réponses sont plus lentes et moins justes que celles des grands modèles en ligne, selon votre Mac et le modèle choisi. Une adresse `http` vers une autre machine est acceptée, mais les Réglages vous préviennent : votre mail traverse alors le réseau en clair.
 

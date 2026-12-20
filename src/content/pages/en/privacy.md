@@ -12,10 +12,10 @@ NiceMailer has no telemetry: no analytics, no usage statistics, no crash reporte
 | --- | --- | --- |
 | Your mail servers (IMAP and SMTP) | All the time, for the accounts you added | What any mail client sends: your login, the changes you make, the emails you send |
 | Your DNS resolver | When you add an account | The domain of your address, to find its mail servers. The list of known providers is built into the app |
-| GitHub, for updates | Once a day, if you allowed it at the second launch, or when you choose Check for Updates… | A standard web request for the list of releases. No information about your Mac or your use of the app |
+| GitHub, for updates | Once a day, or when you choose Check for Updates… | Standard web requests for the list of releases, then for the new version if there is one. No information about your Mac or your use of the app |
 | Microsoft | Only for an Outlook.com or Microsoft 365 account: when you sign in, then to renew the access | You sign in through your browser: NiceMailer never sees your password |
 | The AI provider you chose (Anthropic, OpenAI, Google, Mistral, or the server you name) | When you run an AI action. Also when you test the connection or list its models, without any email | What the action needs: see [AI and AI agents](#ai-and-ai-agents). With Ollama on your Mac, nothing leaves it |
-| The sender's servers | Only when you ask to load the remote images of an email | The image requests, as in any browser: the sender learns that the email was opened, and your IP address |
+| The sender's servers | Only when you ask to load the remote images of an email, or if you chose a theme that shows all images | The image requests, as in any browser: the sender learns that the email was opened, and your IP address |
 | The sender's unsubscribe address | Only when you click Unsubscribe | A request with no cookie and no personal data, as the list asks (RFC 8058) |
 
 Links you open go to your browser, and phone numbers you call go to macOS and your iPhone. Neither passes through NiceMailer.
@@ -31,7 +31,7 @@ One exception, if you turn it on: [sharing between several Macs](/docs/add-an-ac
 
 ## Tracking by senders
 
-Many emails contain tracking pixels: invisible images whose only use is to tell the sender when and where you opened the email. NiceMailer removes them when the email arrives, and never loads remote images unless you ask, for this email or for every email of this sender. The title line of an email tells you how many trackers were removed.
+Many emails contain tracking pixels: invisible images whose only use is to tell the sender when and where you opened the email. NiceMailer removes them when the email arrives, and never loads remote images unless you ask, for this email, for every email of this sender, or for all of them with the **All images** setting of a [theme](/docs/themes/#the-reader), which is off by default. The title line of an email tells you how many trackers were removed.
 
 ## AI and AI agents
 

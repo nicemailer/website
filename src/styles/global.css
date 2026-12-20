@@ -284,6 +284,9 @@ pre code {
   padding: 0.5rem 0.8rem 0.5rem 0;
   border-bottom: 1px solid var(--line);
 }
+.prose td:first-child br + code {
+  white-space: nowrap;
+}
 .prose th {
   font-family: var(--font-display);
   font-weight: 500;

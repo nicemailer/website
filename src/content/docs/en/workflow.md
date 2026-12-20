@@ -72,7 +72,7 @@ When you move a conversation to Todo, give it a title that says what you have to
 
 <kbd>m</kbd> opens a menu of every destination allowed from the current folder. A conversation in **Waiting** comes back to your Inbox by itself when someone answers. When you reply, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> sends and files the conversation in one step, for example in Waiting.
 
-In the list, an arrow before the name ("→ Alice") means you wrote last: the conversation is waiting on the other person. The **My last word** filter (<kbd>f</kbd>) keeps exactly these conversations, the ones to follow up.
+In the list, an arrow before the name ("→ Alice") means you wrote last: the conversation is waiting on the other person. The **My last word** filter (<kbd>f</kbd>) keeps exactly these conversations, the ones to follow up. With [AI](/docs/ai/) on, <kbd>a</kbd> <kbd>f</kbd> writes the follow-up for you, in Waiting and Sent.
 
 ## Tags and groups
 

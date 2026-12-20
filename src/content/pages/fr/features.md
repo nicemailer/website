@@ -108,15 +108,15 @@ Importez une boîte entière depuis un fichier mbox : <mark>un export de 10 Go e
 
 L'IA est facultative dans NiceMailer, et désactivée tant que vous ne l'activez pas. <mark>Rien n'est envoyé à l'IA sans votre demande, et rien de ce qu'elle propose n'est appliqué sans votre accord.</mark>
 
-- **Écrire** : transformer trois puces en mail complet (elle laisse des blancs plutôt que d'inventer), corriger, améliorer le style, reformuler, traduire, proposer un objet.
+- **Écrire** : transformer trois puces en mail complet (elle laisse des blancs plutôt que d'inventer), corriger, améliorer le style, reformuler, traduire, proposer un objet, relancer un mail resté sans réponse.
 - **Lire** : résumer une conversation et ses actions à faire, résumer un PDF ou un document joint, traduire un mail, vérifier si un mail suspect est une arnaque.
-- **Trier** : suggérer où ranger chaque mail de la Quarantaine, à confirmer d'une touche.
+- **Trier** : suggérer où ranger chaque mail de la Quarantaine, à confirmer un par un, ou tous à la fois. Une touche annule tout le tri.
 
 NiceMailer utilise votre abonnement Claude, une clé API (Anthropic, OpenAI, Google, Mistral) ou un modèle local. Vos clés restent dans le trousseau de macOS. Chaque mail est traité comme une donnée, jamais comme une instruction : un mail malveillant ne peut pas prendre le contrôle de l'IA.
 
 ### Votre assistant IA, branché sur votre boîte
 
-Grâce au serveur MCP de NiceMailer, Claude Desktop, Claude Code ou une application semblable peut chercher dans votre mail, lire les conversations et les pièces jointes, répondre à « Quels sont les mails urgents ou importants à traiter en priorité ? », préparer des réponses et tenir vos groupes de contacts. Il peut demander l'envoi d'un brouillon : NiceMailer vous montre le mail tel qu'il partirait, et <mark>rien ne part tant que vous ne cliquez pas sur Envoyer.</mark> Si vous l'autorisez dans les Réglages, il peut aussi ranger vos mails : déplacer, mettre un drapeau ou un tag, marquer comme lu.
+Grâce au serveur MCP de NiceMailer, Claude Desktop, Claude Code ou une application semblable peut chercher dans votre mail, lire les conversations et les pièces jointes, répondre à « Quels sont les mails urgents ou importants à traiter en priorité ? », préparer des réponses et tenir vos groupes de contacts. Des demandes toutes prêtes couvrent le quotidien : trier mon Inbox, ce qui attend ma réponse, les relances à envoyer, le résumé de mes mails. Une réponse qu'il a écrite est signalée dans sa conversation, pour que vous la relisiez. Il peut demander l'envoi d'un brouillon : NiceMailer vous montre le mail tel qu'il partirait, et <mark>rien ne part tant que vous ne cliquez pas sur Envoyer.</mark> Si vous l'autorisez dans les Réglages, il peut aussi ranger vos mails : déplacer, mettre un drapeau ou un tag, marquer comme lu.
 
 Il ne laisse jamais entrer un inconnu dans votre Inbox, et peut annuler ses propres déplacements, pas les vôtres. <mark>Ces règles sont imposées par NiceMailer lui-même, pas laissées à l'IA</mark>, et le cœur de NiceMailer ne répond qu'aux applications qui portent sa propre signature de code. L'Historique montre tout ce qu'il a fait. Voir [Utiliser l'IA](/fr/docs/ai/#ce-quun-agent-peut-faire).
 

@@ -10,7 +10,7 @@
 - **Performance**: 2 ms to open a folder or filter 400,000 emails down to real people; 36 s to import a 10 GB / 45,000-email mbox archive (measured on a MacBook Pro M1).
 - **Privacy**: Zero telemetry, no account to create, tracking pixels stripped on arrival, remote images blocked by default, phishing checks, all mail stored locally on your Mac.
 - **Workflow**: Quarantine for unknown senders (decide once per sender: Inbox, Paperwork, Newsletters, or Ban), Inbox / Archive / Todo / Waiting, keyboard-first shortcuts inspired by Vim (every key changeable in Settings), a ⌘K command palette, custom themes with a live editor and 13 built-in color palettes, per-account colors, optional folder icons, per-address signatures, settings shared between Macs, instant multi-account filtering, unified attachment browser, deep links (`nicemailer://m/...`) for Obsidian/Notion/Apple Notes.
-- **AI & MCP**: Off by default; optional local/user-configured AI summaries, translations, reply drafts, and routing suggestions; built-in MCP server (read, drafts and contact groups; filing only if allowed in Settings, off by default; each send confirmed by the user in the app; every change in the History) for Claude Desktop and Claude Code.
+- **AI & MCP**: Off by default; optional local/user-configured AI summaries, translations, reply drafts, follow-ups, and routing suggestions; built-in MCP server (read, drafts and contact groups; ready-made requests such as Inbox triage, follow-ups and mail digest; filing only if allowed in Settings, off by default; each send confirmed by the user in the app; every change in the History) for Claude Desktop and Claude Code.
 - **Languages**: Available in 18+ languages (website in English and French).
 - **Author**: Achille Berès (independent developer in France).
 
@@ -44,7 +44,7 @@
 - [Attachments](https://nicemailer.org/docs/attachments/): Unified attachment browser, Quick Look previews, and batch zip export.
 - [Themes](https://nicemailer.org/docs/themes/): Built-in themes (Clean, Regular, Geek, Minimal), 13 built-in color palettes (separate light/dark), per-account colors, folder icons, configurable reader title-line buttons, message cards/initials, separate email text color, transparent HTML backgrounds, and full live-preview customization.
 - [Set up AI](https://nicemailer.org/docs/ai-setup/): Turn on the optional AI assistant with Claude (subscription or API), ChatGPT, Gemini, Mistral, Ollama, or OpenAI-compatible servers.
-- [Using AI](https://nicemailer.org/docs/ai/): 19 built-in AI prompts for writing, summarizing and triage, custom prompts, and the built-in MCP server for Claude Desktop and Claude Code.
+- [Using AI](https://nicemailer.org/docs/ai/): 20 built-in AI prompts for writing, following up, summarizing and triage, custom prompts, when to use the built-in AI or an AI agent, and the built-in MCP server with its ready-made requests for Claude Desktop and Claude Code.
 - [Your data and backups](https://nicemailer.org/docs/your-data/): Local storage format, Time Machine backups, and portability.
 - [Import archives](https://nicemailer.org/docs/import-archives/): Importing existing accounts and mbox archives from Apple Mail, Gmail, Thunderbird, or HEY.
 - [The command line](https://nicemailer.org/docs/cli/): Driving NiceMailer from the Terminal (`nicemailer` CLI): accounts, IMAP sync, multi-Mac config-sync, screening rules, mbox import, themes, palettes, keymap, AI, backups, and JSON-RPC scripting.

@@ -59,7 +59,7 @@ At the first call, macOS asks you to allow NiceMailer in **System Settings › P
 
 ## Updates
 
-NiceMailer updates itself. At the second launch it asks whether it may check for new versions; if you agree, it looks once a day. You can also choose **NiceMailer › Check for Updates…** at any time.
+NiceMailer updates itself. Once a day, it looks for a new version, downloads it silently in the background, and installs it when you quit the app: no window interrupts you. To check or install right away, choose **NiceMailer › Check for Updates…**.
 
 Each Mac receives the update made for its processor. An update replaces the app and its core together. If the format of your mailbox changes, NiceMailer copies it first and puts it back if anything goes wrong, so no update can lose your mail.
 

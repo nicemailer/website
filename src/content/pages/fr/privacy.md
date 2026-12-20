@@ -12,10 +12,10 @@ NiceMailer n'a aucune télémétrie : pas de statistiques, pas de mesure d'usage
 | --- | --- | --- |
 | Vos serveurs de mail (IMAP et SMTP) | En permanence, pour les comptes ajoutés | Ce qu'envoie tout client mail : votre identifiant, vos modifications, les mails que vous envoyez |
 | Votre résolveur DNS | À l'ajout d'un compte | Le domaine de votre adresse, pour trouver ses serveurs. La liste des fournisseurs connus est intégrée à l'application |
-| GitHub, pour les mises à jour | Une fois par jour, si vous l'avez accepté au deuxième lancement, ou quand vous choisissez Rechercher les mises à jour… | Une requête web ordinaire pour la liste des versions. Aucune information sur votre Mac ni sur votre usage |
+| GitHub, pour les mises à jour | Une fois par jour, ou quand vous choisissez Rechercher les mises à jour… | Des requêtes web ordinaires pour la liste des versions, puis pour la nouvelle version s'il y en a une. Aucune information sur votre Mac ni sur votre usage |
 | Microsoft | Seulement pour un compte Outlook.com ou Microsoft 365 : à la connexion, puis pour renouveler l'accès | Votre connexion se fait dans votre navigateur : NiceMailer ne voit jamais votre mot de passe |
 | Le fournisseur d'IA que vous avez choisi (Anthropic, OpenAI, Google, Mistral, ou le serveur que vous indiquez) | Quand vous lancez une action d'IA. Aussi quand vous testez la connexion ou affichez ses modèles, sans aucun mail | Ce dont l'action a besoin : voir [L'IA et les agents IA](#lia-et-les-agents-ia). Avec Ollama sur votre Mac, rien ne sort |
-| Les serveurs de l'expéditeur | Seulement quand vous demandez les images distantes d'un mail | Les requêtes des images, comme dans un navigateur : l'expéditeur apprend que le mail a été ouvert, et votre adresse IP |
+| Les serveurs de l'expéditeur | Seulement quand vous demandez les images distantes d'un mail, ou si vous avez choisi un thème qui affiche toutes les images | Les requêtes des images, comme dans un navigateur : l'expéditeur apprend que le mail a été ouvert, et votre adresse IP |
 | L'adresse de désabonnement de l'expéditeur | Seulement quand vous cliquez sur Se désabonner | Une requête sans cookie ni donnée personnelle, comme la liste le demande (RFC 8058) |
 
 Les liens que vous ouvrez partent dans votre navigateur, et les numéros que vous appelez vers macOS et votre iPhone. Aucun ne passe par NiceMailer.
@@ -31,7 +31,7 @@ Une exception, si vous l'activez : le [partage entre plusieurs Mac](/fr/docs/add
 
 ## Le pistage par les expéditeurs
 
-Beaucoup de mails contiennent des pixels espions : des images invisibles qui ne servent qu'à dire à l'expéditeur quand et où vous avez ouvert son mail. NiceMailer les retire à l'arrivée, et ne charge jamais les images distantes sans votre accord, pour ce mail ou pour tous les mails de cet expéditeur. La ligne de titre d'un mail indique combien de pisteurs ont été retirés.
+Beaucoup de mails contiennent des pixels espions : des images invisibles qui ne servent qu'à dire à l'expéditeur quand et où vous avez ouvert son mail. NiceMailer les retire à l'arrivée, et ne charge jamais les images distantes sans votre accord, pour ce mail, pour tous les mails de cet expéditeur, ou pour tous avec le réglage **Toutes** d'un [thème](/fr/docs/themes/#le-lecteur), désactivé par défaut. La ligne de titre d'un mail indique combien de pisteurs ont été retirés.
 
 ## L'IA et les agents IA
 

@@ -130,10 +130,10 @@ Une architecture de sécurité honnête nomme clairement son périmètre :
 
 ## Brancher Claude Desktop ou Claude Code en 10 secondes
 
-Dans le menu **NiceMailer › Agents IA** :
+Dans **NiceMailer › Réglages…**, onglet **IA**, section **Agents externes** :
 
-- **Connecter à Claude Desktop** ajoute proprement l'entrée `nicemailer` à `claude_desktop_config.json` (écriture atomique, sans toucher aux autres serveurs MCP).
-- **Copier la commande pour Claude Code** copie directement la commande à coller dans votre Terminal :
+- **Claude Desktop** : **Connecter** ajoute proprement l'entrée `nicemailer` à `claude_desktop_config.json` (écriture atomique, sans toucher aux autres serveurs MCP).
+- **Claude Code** : **Copier la commande** copie directement la commande à coller dans votre Terminal :
 
 ```sh
 claude mcp add --scope user nicemailer -- \

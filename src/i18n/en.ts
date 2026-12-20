@@ -264,7 +264,7 @@ export default {
     groupLeads: {
       start: 'Download NiceMailer for Mac (Apple Silicon or Intel) and connect your IMAP mailboxes — Gmail, iCloud, Outlook, Microsoft 365, Infomaniak or Fastmail — without changing a single byte on your server until you are ready.',
       daily: 'Master noise-free Quarantine screening, Vim-inspired keyboard shortcuts, instant multi-account search, the unified attachment browser, and customizable themes.',
-      ai: 'Turn on AI if you wish to file, summarize or reply to your email with 19 built-in prompts usable with the provider of your choice. Add your own prompts, or connect your agent to your mailbox over MCP for even more ambitious tasks.',
+      ai: 'Turn on AI if you wish to file, summarize or reply to your email with 20 built-in prompts usable with the provider of your choice. Add your own prompts, or connect your agent to your mailbox over MCP for even more ambitious tasks.',
       advanced: 'Back up your local Mac email storage (Time Machine, rsync), import mbox archives or your entire Apple Mail library, and automate NiceMailer from the Terminal.',
     },
   },

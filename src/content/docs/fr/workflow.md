@@ -72,7 +72,7 @@ Quand vous rangez une conversation dans Todo, donnez-lui un titre qui dit ce que
 
 <kbd>m</kbd> ouvre un menu de toutes les destinations permises depuis le dossier courant. Une conversation en **Waiting** revient d'elle-même dans l'Inbox quand quelqu'un répond. Quand vous répondez, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> envoie et range la conversation d'un coup, par exemple dans Waiting.
 
-Dans la liste, une flèche devant le nom (« → Alice ») signifie que vous avez écrit le dernier : la conversation attend l'autre personne. Le filtre **Mon dernier mot** (<kbd>f</kbd>) garde exactement ces conversations, celles à relancer.
+Dans la liste, une flèche devant le nom (« → Alice ») signifie que vous avez écrit le dernier : la conversation attend l'autre personne. Le filtre **Mon dernier mot** (<kbd>f</kbd>) garde exactement ces conversations, celles à relancer. Avec l'[IA](/fr/docs/ai/) activée, <kbd>a</kbd> <kbd>f</kbd> écrit la relance pour vous, dans Waiting et Sent.
 
 ## Tags et groupes
 

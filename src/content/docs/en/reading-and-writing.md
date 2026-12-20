@@ -10,7 +10,7 @@ group: daily
 When you open a conversation, each message shows only what it adds. NiceMailer folds away:
 
 - the quoted history at the end of a reply ("On Monday, Alice wrote: …");
-- signatures: those a sender repeats in every message, and the block that ends a person's email (name, title, company, phones, logo), even in their first one;
+- signatures: those a sender repeats in every message, and the block that ends a person's email (name, title, company, phones, logo), even in their first one (the lines that automatic emails repeat, such as a bank's notices or a parcel's tracking, stay in sight);
 - "Sent from my iPhone" and confidentiality notices;
 - text copied from an earlier message.
 
@@ -54,7 +54,7 @@ Whether an email first opens as clean text or as HTML depends on the [theme](/do
 
 ## Images and trackers
 
-Many emails contain tracking pixels, invisible images that tell the sender when and where you opened them. NiceMailer removes them when the email arrives, and the title line of the email shows how many. Other remote images load only when you choose **images** (or <kbd>v</kbd> <kbd>i</kbd>), for this email or for this sender from now on.
+Many emails contain tracking pixels, invisible images that tell the sender when and where you opened them. NiceMailer removes them when the email arrives, and the title line of the email shows how many. Other remote images load only when you choose **images** (or <kbd>v</kbd> <kbd>i</kbd>), for this email or for this sender from now on. A [theme of your own](/docs/themes/#the-reader) can show the attached images, or all images, without asking.
 
 The **images** mode (<kbd>i</kbd>) also previews the attached photos and documents: see [Attachments](/docs/attachments/#i-to-preview-them).
 
@@ -65,6 +65,17 @@ The **images** mode (<kbd>i</kbd>) also previews the attached photos and documen
 <kbd>⌘</kbd> <kbd>↩</kbd> sends, after five seconds: the status bar says "Sending in 5 s", and <kbd>z</kbd> brings the reply back if you change your mind. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> first asks where the conversation should go once sent: Archive, Waiting, Todo.
 
 <kbd>Esc</kbd> closes the reply and keeps the draft, in Drafts (<kbd>;</kbd> <kbd>r</kbd>) and on your server. If you changed the sending address (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>), the draft goes to the Drafts of that address's account.
+
+### Replies not sent yet
+
+A reply you started shows in its conversation, marked **Draft**, with two buttons:
+
+- **Continue** (<kbd>Return</kbd>) opens it where you left it;
+- **Discard** (<kbd>⌘</kbd> <kbd>Esc</kbd>) deletes it, and <kbd>z</kbd> brings it back. It also works on a draft written elsewhere, on your phone for instance: that one goes to Deleted.
+
+A reply prepared by [your AI agent](/docs/ai/#connect-an-ai-agent) says **Written by an AI agent**, and its first button is **Review**: read it before you send it. It appears at once, even if the conversation is already open.
+
+In the list, an icon before the subject marks the conversations with a reply started: the Drafts icon for yours, sparkles for one your AI agent wrote.
 
 ### Signatures
 

@@ -58,6 +58,8 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>v</kbd> <kbd>i</kbd> | Images: load the remote images and preview the attached photos and documents |
 | <kbd>⌃</kbd> <kbd>c</kbd> | The sender's card in Contacts |
 | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> | Every email of the sender |
+| <kbd>↩</kbd> | On a reply not sent yet: continue it |
+| <kbd>a</kbd> | The AI menu, if you [turned AI on](/docs/ai-setup/); <kbd>a</kbd> <kbd>f</kbd> writes a follow-up, in Waiting and Sent |
 
 ## Write
 
@@ -74,7 +76,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Switch between plain and formatted text |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> | Insert or edit a link, in formatted text |
 | <kbd>Esc</kbd> | Close and keep the draft |
-| <kbd>⌘</kbd> <kbd>Esc</kbd> | Discard the draft |
+| <kbd>⌘</kbd> <kbd>Esc</kbd> | Discard the draft, while writing it or from its conversation |
 
 ## Find
 

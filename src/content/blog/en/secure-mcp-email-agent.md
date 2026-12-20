@@ -130,10 +130,10 @@ Good security writing states its threat model clearly:
 
 ## Connecting Claude Desktop or Claude Code in 10 seconds
 
-Open **NiceMailer › AI Agents** in the menu bar:
+Open **NiceMailer › Settings…**, tab **AI**, section **External agents**:
 
-- **Connect to Claude Desktop** adds the `nicemailer` entry to `claude_desktop_config.json` atomically, preserving all other MCP servers.
-- **Copy Command for Claude Code** copies the exact setup command for your terminal:
+- **Claude Desktop**: **Connect** adds the `nicemailer` entry to `claude_desktop_config.json` atomically, preserving all other MCP servers.
+- **Claude Code**: **Copy Command** copies the exact setup command for your terminal:
 
 ```sh
 claude mcp add --scope user nicemailer -- \

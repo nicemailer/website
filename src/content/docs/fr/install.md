@@ -59,7 +59,7 @@ Au premier appel, macOS vous demande d'autoriser NiceMailer dans **Réglages Sys
 
 ## Mises à jour
 
-NiceMailer se met à jour tout seul. Au deuxième lancement, il vous demande s'il peut chercher les nouvelles versions ; si vous acceptez, il regarde une fois par jour. Vous pouvez aussi choisir **NiceMailer › Rechercher les mises à jour…** à tout moment.
+NiceMailer se met à jour tout seul. Une fois par jour, il cherche une nouvelle version, la télécharge discrètement en arrière-plan, et l'installe quand vous quittez l'application : aucune fenêtre ne vous interrompt. Pour vérifier ou installer tout de suite, choisissez **NiceMailer › Rechercher les mises à jour…**.
 
 Chaque Mac reçoit la mise à jour faite pour son processeur. Une mise à jour remplace l'application et son noyau ensemble. Si le format de votre boîte change, NiceMailer la copie d'abord et la remet en place en cas de problème : aucune mise à jour ne peut vous faire perdre votre mail.
 

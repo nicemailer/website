@@ -108,15 +108,15 @@ Import a whole mailbox from an mbox file: <mark>a 10 GB export of 45,000 emails 
 
 AI in NiceMailer is optional, and off until you turn it on. <mark>Nothing is sent to the AI unless you ask, and nothing it suggests is applied until you accept it.</mark>
 
-- **Write**: turn three bullet points into a complete email (it leaves blanks rather than inventing facts), proofread, improve the style, rephrase, translate, suggest subjects.
+- **Write**: turn three bullet points into a complete email (it leaves blanks rather than inventing facts), proofread, improve the style, rephrase, translate, suggest subjects, follow up on an email that got no answer.
 - **Read**: summarize a conversation and its action items, summarize an attached PDF or document, translate an email, check whether a suspicious email is a scam.
-- **Sort**: suggest where each email in Quarantine belongs, for you to confirm in one keystroke.
+- **Sort**: suggest where each email in Quarantine belongs, for you to confirm one by one, or all at once. One key undoes the whole sorting.
 
 NiceMailer uses your Claude subscription, an API key (Anthropic, OpenAI, Google, Mistral) or a local model. Your keys stay in the macOS Keychain. Every email is treated as data, never as an instruction: a malicious email cannot take control of the AI.
 
 ### Your AI assistant, connected to your mailbox
 
-Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. It can ask to send a draft: NiceMailer shows you the email as it would leave, and <mark>nothing goes out until you click Send.</mark> If you allow it in the Settings, it can also file your email: move, flag, tag, mark as read.
+Thanks to NiceMailer's MCP server, Claude Desktop, Claude Code or a similar app can search your email, read conversations and attachments, answer "which urgent or important emails should I deal with first?", prepare replies, and keep your contact groups. Ready-made requests cover the everyday ones: sort my Inbox, what waits for my reply, follow-ups to send, summary of my mail. A reply it wrote is marked as such in its conversation, for you to review. It can ask to send a draft: NiceMailer shows you the email as it would leave, and <mark>nothing goes out until you click Send.</mark> If you allow it in the Settings, it can also file your email: move, flag, tag, mark as read.
 
 It never lets an unknown sender into your Inbox, and it can undo its own moves, not yours. <mark>These rules are enforced by NiceMailer itself, not left to the AI</mark>, and NiceMailer's core only answers apps that carry its own code signature. The History shows everything it did. See [Using AI](/docs/ai/#what-an-agent-may-do).
 

@@ -58,6 +58,8 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>v</kbd> <kbd>i</kbd> | Images : charger les images distantes et l'aperçu des photos et documents joints |
 | <kbd>⌃</kbd> <kbd>c</kbd> | La fiche de l'expéditeur dans Contacts |
 | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>c</kbd> | Tous les mails de l'expéditeur |
+| <kbd>↩</kbd> | Sur une réponse pas encore envoyée : la continuer |
+| <kbd>a</kbd> | Le menu de l'IA, si vous l'avez [activée](/fr/docs/ai-setup/) ; <kbd>a</kbd> <kbd>f</kbd> écrit une relance, dans Waiting et Sent |
 
 ## Écrire
 
@@ -74,7 +76,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Passer du texte seul au texte mis en forme, et inversement |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> | Insérer ou modifier un lien, en texte mis en forme |
 | <kbd>Échap</kbd> | Fermer et garder le brouillon |
-| <kbd>⌘</kbd> <kbd>Échap</kbd> | Abandonner le brouillon |
+| <kbd>⌘</kbd> <kbd>Échap</kbd> | Abandonner le brouillon, pendant que vous l'écrivez ou depuis sa conversation |
 
 ## Trouver
 
