@@ -22,6 +22,7 @@ The search looks inside the sub-menus and the AI prompts too: `pdf` finds "Save 
 | --- | --- |
 | <kbd>j</kbd> <kbd>k</kbd>, or<br> <kbd>↓</kbd> <kbd>↑</kbd> | Next, previous conversation |
 | <kbd>⌃</kbd> <kbd>d</kbd><br><kbd>⌃</kbd> <kbd>u</kbd> | Half a page down, up |
+| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>d</kbd>, or <kbd>⌘</kbd> <kbd>↓</kbd><br><kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>u</kbd>, or <kbd>⌘</kbd> <kbd>↑</kbd> | Last, first row of the list |
 | <kbd>⌃</kbd> <kbd>j</kbd><br><kbd>⌃</kbd> <kbd>k</kbd> | Next, previous message of the conversation |
 | <kbd>;</kbd> then a letter | Go to a folder: <kbd>i</kbd> Inbox, <kbd>q</kbd> Quarantine, <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>a</kbd> Archive, <kbd>o</kbd> Work, <kbd>m</kbd> All Mail… |
 | <kbd>;</kbd> <kbd>T</kbd>, <kbd>;</kbd> <kbd>g</kbd> | The tags, the groups: <kbd>↩</kbd> opens their email, <kbd>r</kbd> renames, <kbd>d</kbd> deletes |
@@ -36,6 +37,7 @@ Actions apply to the marked conversations if there are any, otherwise to the one
 | Key | Action |
 | --- | --- |
 | <kbd>J</kbd> <kbd>K</kbd> | Mark this conversation and move, to act on several at once |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↑</kbd><br><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> | Mark everything from the cursor to the first, to the last conversation; one after the other, the whole list |
 | <kbd>d</kbd> | Done: archive (in Quarantine: delete) |
 | <kbd>m</kbd> then a letter | Move: <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>n</kbd> Newsletter, <kbd>p</kbd> Paperwork… |
 | <kbd>Delete</kbd> | Move to Deleted |

@@ -1,3 +1,22 @@
+## 0.4.7 — 2026-12-23
+
+Moving through your mail is much faster, and new keys go straight to the first or the last row of a list, or select up to it. A mail with broken HTML no longer blocks the synchronization of its account: the mails that were waiting behind it arrive by themselves after the update.
+
+### Added
+
+- **Mail list, Files, contacts, history, tags, groups:** `ctrl-shift-u` or ⌘↑ goes to the first row of the list, `ctrl-shift-d` or ⌘↓ to the last one, even in a list not loaded to its end.
+- **Mail list, Files:** ⇧⌘↑ selects from the cursor to the first row, ⇧⌘↓ to the last one; one after the other, they select the whole list.
+
+### Changed
+
+- **Mail list:** Moving through the list is much faster, above all half a page at a time (`ctrl-d` / `ctrl-u`), however many conversations are loaded.
+- **Files, contacts, history, tags, groups:** The cursor moves faster in these lists too.
+
+### Fixed
+
+- **Synchronization:** A mail with broken HTML no longer blocks the synchronization of its account while using a whole processor core; the older mails waiting behind it are downloaded again.
+- **Reading:** The mail on the right follows the selected one while you hold `j`, `k` or `ctrl-d`; mails shown as HTML stayed blank until you released the key.
+
 ## 0.4.6 — 2026-12-21
 
 Adding an IMAP account now shows how much space the mailbox will take on your Mac, and Synchronization status reports the disk space used by each folder. Text zoom is remembered across restarts, manual account setup prefills your email address as the user name, and saving or opening an attachment reuses an identical file already in your downloads folder.

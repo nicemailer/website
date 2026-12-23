@@ -22,6 +22,7 @@ La recherche regarde aussi dans les sous-menus et les prompts d'IA : `pdf` trouv
 | --- | --- |
 | <kbd>j</kbd> <kbd>k</kbd>, ou<br> <kbd>↓</kbd> <kbd>↑</kbd> | Conversation suivante, précédente |
 | <kbd>⌃</kbd> <kbd>d</kbd><br><kbd>⌃</kbd> <kbd>u</kbd> | Une demi-page plus bas, plus haut |
+| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>d</kbd>, ou <kbd>⌘</kbd> <kbd>↓</kbd><br><kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>u</kbd>, ou <kbd>⌘</kbd> <kbd>↑</kbd> | Dernière, première ligne de la liste |
 | <kbd>⌃</kbd> <kbd>j</kbd><br><kbd>⌃</kbd> <kbd>k</kbd> | Message suivant, précédent de la conversation |
 | <kbd>;</kbd> puis une lettre | Aller à un dossier : <kbd>i</kbd> Inbox, <kbd>q</kbd> Quarantaine, <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>a</kbd> Archive, <kbd>o</kbd> Travail, <kbd>m</kbd> All Mail… |
 | <kbd>;</kbd> <kbd>T</kbd>, <kbd>;</kbd> <kbd>g</kbd> | Les tags, les groupes : <kbd>↩</kbd> ouvre leurs mails, <kbd>r</kbd> renomme, <kbd>d</kbd> supprime |
@@ -36,6 +37,7 @@ Les actions s'appliquent aux conversations marquées s'il y en a, sinon à celle
 | Touche | Action |
 | --- | --- |
 | <kbd>J</kbd> <kbd>K</kbd> | Marquer cette conversation et avancer, pour agir sur plusieurs à la fois |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↑</kbd><br><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> | Marquer tout du curseur à la première, à la dernière conversation ; l'une après l'autre, toute la liste |
 | <kbd>d</kbd> | Fait : archiver (en Quarantaine : supprimer) |
 | <kbd>m</kbd> puis une lettre | Déplacer : <kbd>t</kbd> Todo, <kbd>w</kbd> Waiting, <kbd>n</kbd> Newsletter, <kbd>p</kbd> Paperwork… |
 | <kbd>Suppr</kbd> | Mettre dans Deleted |
